@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-01",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-11-29T09:28:54+01:00",
+  "revisado": "2026-11-29T09:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave es válida pero algo genérica; se entiende sola."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Lucas 10, 21-24",
+    "voces": "✅ Jesús y narrador correctos",
+    "frase_clave": "✅ literal, de Jesús, se entiende sola",
+    "reflexion": "✅ 27 palabras, doctrinal",
+    "tecnica": "✅ 84,1 s, -13,9 LUFS",
+    "audio": "✅ más lento 9,3 c/s (frag. 7, largo); más rápido 14,5 c/s",
+    "imagenes": "✅ coherentes, sin fallos; hoja de fotogramas legible",
+    "metadatos": "✅ Lucas, fecha y cita coherentes"
+  }
+}
