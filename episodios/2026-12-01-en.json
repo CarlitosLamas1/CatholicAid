@@ -1,0 +1,137 @@
+{
+  "fecha": "2026-12-01",
+  "modo": "diario",
+  "cita": "Luke 10:21-24",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/01.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 81.1,
+  "imagenes": [
+    "dias/2026-12-01_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-01_e1.jpg",
+    "biblioteca/D05",
+    "dias/2026-12-01_e2.jpg",
+    "dias/2026-12-01_e3.jpg",
+    "biblioteca/D06",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R01",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "All things have been delivered to me by my Father.",
+  "reflexion": "God reveals his greatest mysteries to simple and humble hearts. Open your soul to Jesus today, entrusting everything you carry within you to him with total surrender.",
+  "lufs": -14.0,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-01-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus stands in a sunlit green field with open arms and joyful eyes directed towards heaven in prayer.",
+      "busqueda": "Jesus praising Father",
+      "personajes": [
+        "jesus"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus sitting outdoors surrounded by simple townspeople, gesturing tenderly as he speaks of the Father.",
+      "busqueda": "Jesus teaching outdoors",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus turning intimately towards his closest disciples under an olive tree, looking at them with warmth and gladness.",
+      "busqueda": "Jesus with disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Luke.",
+  "texto_evangelio": "In that same hour, Jesus rejoiced in the Holy Spirit, and said, “I thank you, O Father, Lord of heaven and earth, that you have hidden these things from the wise and understanding, and revealed them to little children. Yes, Father, for so it was well-pleasing in your sight.” Turning to the disciples, he said, “All things have been delivered to me by my Father. No one knows who the Son is, except the Father, and who the Father is, except the Son, and he to whomever the Son desires to reveal him.” Turning to the disciples, he said privately, “Blessed are the eyes which see the things that you see, for I tell you that many prophets and kings desired to see the things which you see, and didn’t see them, and to hear the things which you hear, and didn’t hear them.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "A reading from the holy Gospel according to Luke."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.4,
+      "texto": "In that same hour, Jesus rejoiced in the Holy Spirit, and said,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 14.82,
+      "texto": "“I thank you, O Father, Lord of heaven and earth, that you have hidden these things from the wise and understanding, and revealed them to little children. Yes, Father, for so it was well-pleasing in your sight.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 29.04,
+      "texto": "Turning to the disciples, he said,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 31.79,
+      "texto": "“All things have been delivered to me by my Father. No one knows who the Son is, except the Father, and who the Father is, except the Son, and he to whomever the Son desires to reveal him.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 44.7,
+      "texto": "Turning to the disciples, he said privately,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 48.09,
+      "texto": "“Blessed are the eyes which see the things that you see, for I tell you that many prophets and kings desired to see the things which you see, and didn’t see them, and to hear the things which you hear, and didn’t hear them.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 61.62,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 64.85,
+      "texto": "God reveals his greatest mysteries to simple and humble hearts. Open your soul to Jesus today, entrusting everything you carry within you to him with total surrender.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-11-29T09:44:49+01:00",
+  "run": "46243157049",
+  "idioma": "en",
+  "libro": "Lucas",
+  "cita_es": "Lucas 10, 21-24",
+  "frase_es": "Mi Padre ha puesto todas las cosas en mis manos.",
+  "reflexion_es": "Dios revela sus mayores misterios a los corazones sencillos y humildes. Abre hoy tu alma ante Jesús y confíale con total abandono todo lo que llevas dentro.",
+  "copiado_de": "2026-11-29T09:28:54+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
