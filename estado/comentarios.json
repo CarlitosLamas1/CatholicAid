@@ -55,10 +55,13 @@
       "por": "claude"
     },
     "UgwA9OcilQuT5VrSrmV4AaABAg": {
-      "tipo": "pendiente",
+      "tipo": "ignorar",
       "publicado": "2026-11-29T06:41:16+00:00",
       "desde": "2026-11-29T08:33:06.425690+01:00",
-      "listo": "2026-11-29T10:18:16+00:00"
+      "listo": "2026-11-29T10:18:16+00:00",
+      "motivo": "Solo «Amén» con emoji",
+      "respuesta": "",
+      "por": "claude"
     }
   },
   "respondidos": [
