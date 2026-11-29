@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-11-29",
+  "idioma": "en",
+  "dias": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+  ],
+  "duracion_s": 484.6,
+  "titulo": "Gospel of the week · November 23–29, 2026 | The daily Gospels read with several voices",
+  "capitulos": [
+    "0:00 Monday 23 · Luke 21:1-4 · “this poor widow put in more than all of them”",
+    "0:51 Tuesday 24 · Luke 21:5-11 · “Watch out that you don’t get led astray”",
+    "2:14 Wednesday 25 · Luke 21:12-19 · “By your endurance you will win your lives”",
+    "3:31 Thursday 26 · Luke 21:20-28 · “look up and lift up your heads, because your redemption is near”",
+    "5:06 Friday 27 · Luke 21:29-33 · “know that God’s Kingdom is near”",
+    "6:07 Saturday 28 · Luke 21:34-36 · “So be careful, or your hearts will be loaded down”",
+    "6:57 Sunday 29 · Mark 13:33-37 · “What I tell you, I tell all: Watch!”"
+  ],
+  "youtube": {
+    "id": "79XtCAoPPs0",
+    "url": "https://youtu.be/79XtCAoPPs0",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-11-29T19:00:00Z",
+    "lista": {
+      "id": "PLbecoA0yrObk",
+      "titulo": "Gospel of the week",
+      "url": "https://www.youtube.com/playlist?list=PLbecoA0yrObk"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}

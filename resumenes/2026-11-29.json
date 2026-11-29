@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-11-29",
+  "idioma": "es",
+  "dias": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+  ],
+  "duracion_s": 501.9,
+  "titulo": "Evangelio de la semana · del 23 al 29 de noviembre de 2026 | Las lecturas del día con varias voces",
+  "capitulos": [
+    "0:00 Lunes 23 · Lucas 21,1-4 · “esta pobre viuda ha echado más que todos”",
+    "1:01 Martes 24 · Lucas 21, 5-11 · “Mirad que no os dejéis engañar”",
+    "2:28 Miércoles 25 · Lucas 21, 12-19 · “Mediante vuestra paciencia salvaréis vuestras almas”",
+    "3:51 Jueves 26 · Lucas 21, 20-28 · “abrid los ojos y alzad la cabeza, porque vuestra redención se acerca”",
+    "5:41 Viernes 27 · Lucas 21, 29-33 · “El cielo y la tierra pasarán, pero mis palabras no pasarán”",
+    "6:31 Sábado 28 · Lucas 21, 34-36 · “Velad, pues, orando en todo tiempo”",
+    "7:22 Domingo 29 · Marcos 13, 33-37 · “Estad atentos, velad, porque no sabéis cuándo llegará el momento”"
+  ],
+  "youtube": {
+    "id": "3WnluXxi7co",
+    "url": "https://youtu.be/3WnluXxi7co",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-11-29T19:00:00Z",
+    "lista": {
+      "id": "PLFAKOYIzVTzs",
+      "titulo": "Evangelio de la semana",
+      "url": "https://www.youtube.com/playlist?list=PLFAKOYIzVTzs"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}
