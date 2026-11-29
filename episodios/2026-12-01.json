@@ -1,0 +1,127 @@
+{
+  "fecha": "2026-12-01",
+  "modo": "diario",
+  "cita": "Lucas 10, 21-24",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/01.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.5-flash",
+  "voces": "gemini",
+  "peticiones_voz": 8,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 84.1,
+  "imagenes": [
+    "dias/2026-12-01_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-01_e1.jpg",
+    "biblioteca/D05",
+    "dias/2026-12-01_e2.jpg",
+    "dias/2026-12-01_e3.jpg",
+    "biblioteca/D01",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R01",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Mi Padre ha puesto todas las cosas en mis manos.",
+  "reflexion": "Dios revela sus mayores misterios a los corazones sencillos y humildes. Abre hoy tu alma ante Jesús y confíale con total abandono todo lo que llevas dentro.",
+  "lufs": -13.9,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-01.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus stands in a sunlit green field with open arms and joyful eyes directed towards heaven in prayer.",
+      "busqueda": "Jesus praying joy",
+      "personajes": [
+        "jesus"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus sitting outdoors surrounded by simple townspeople, gesturing tenderly as he speaks of the Father.",
+      "busqueda": "Jesus blessing simple",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus turning intimately towards his closest disciples under an olive tree, looking at them with warmth and gladness.",
+      "busqueda": "Jesus with disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, en aquel mismo momento, Jesús se llenó de gozo bajo la acción del Espíritu Santo y dijo: “Yo te alabo, Padre, Señor del cielo y de la tierra, porque has ocultado estas cosas a los sabios y prudentes, y las has revelado a los humildes y sencillos. Sí, Padre, porque así fue tu voluntad. Mi Padre ha puesto todas las cosas en mis manos. Nadie conoce quién es el Hijo, sino el Padre; ni quién es el Padre, sino el Hijo y aquel a quien el Hijo quiera revelárselo.” Y volviéndose a los discípulos, les dijo aparte: “Dichosos los ojos que ven lo que vosotros veis. Pues os digo que muchos profetas y reyes desearon ver lo que vosotros veis y no lo vieron, y oír lo que vosotros oís y no lo oyeron.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.01,
+      "texto": "En aquel tiempo, en aquel mismo momento, Jesús se llenó de gozo bajo la acción del Espíritu Santo y dijo:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 16.26,
+      "texto": "“Yo te alabo, Padre, Señor del cielo y de la tierra, porque has ocultado estas cosas a los sabios y prudentes, y las has revelado a los humildes y sencillos. Sí, Padre, porque así fue tu voluntad."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 32.72,
+      "texto": "Mi Padre ha puesto todas las cosas en mis manos. Nadie conoce quién es el Hijo, sino el Padre; ni quién es el Padre, sino el Hijo y aquel a quien el Hijo quiera revelárselo.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 46.64,
+      "texto": "Y volviéndose a los discípulos, les dijo aparte:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 50.37,
+      "texto": "“Dichosos los ojos que ven lo que vosotros veis. Pues os digo que muchos profetas y reyes desearon ver lo que vosotros veis y no lo vieron, y oír lo que vosotros oís y no lo oyeron.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 64.78,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 67.37,
+      "texto": "Dios revela sus mayores misterios a los corazones sencillos y humildes. Abre hoy tu alma ante Jesús y confíale con total abandono todo lo que llevas dentro.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-11-29T09:28:54+01:00",
+  "estilo_imagenes": "acuarela",
+  "reparto_visual": [],
+  "run": "46240768986",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 8,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
