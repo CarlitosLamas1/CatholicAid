@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-01",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-11-29T09:44:49+01:00",
+  "revisado": "2026-11-29T10:32:52+01:00",
+  "motivos": [],
+  "avisos": [
+    "Un fragmento corto (The Gospel of the Lord) va a 7 car/s, normal por la pausa."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a la WEB (Lc 10,21-24)",
+    "voces": "✅ Jesús y narrador correctos",
+    "frase_clave": "✅ literal, de Jesús",
+    "reflexion": "✅ fiel y breve",
+    "tecnica": "✅ 81 s, -14 LUFS",
+    "audio": "✅ 10–16 car/s; lento 7,1 (cierre corto)",
+    "imagenes": "✅ coherentes; subtítulos legibles",
+    "metadatos": "✅ cita y evangelista coherentes"
+  }
+}
