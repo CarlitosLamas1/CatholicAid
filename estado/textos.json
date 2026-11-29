@@ -1,23 +1,4 @@
 {
   "fecha": "2026-11-29",
-  "problemas": [
-    {
-      "fecha": "2026-12-04",
-      "idioma": "es",
-      "cita": "Mateo 9, 27-31",
-      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
-    },
-    {
-      "fecha": "2026-12-05",
-      "idioma": "es",
-      "cita": "Mateo 9, 35–10, 1. 6-8",
-      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
-    },
-    {
-      "fecha": "2026-12-06",
-      "idioma": "es",
-      "cita": "Marcos 1, 1-8",
-      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
-    }
-  ]
+  "problemas": []
 }

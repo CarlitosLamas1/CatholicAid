@@ -3,8 +3,8 @@
   "idiomas": {
     "es": {
       "videos": 7,
-      "visitas": 2069,
-      "gustas": 104,
+      "visitas": 2091,
+      "gustas": 105,
       "comentarios": 14,
       "mejor": {
         "fecha": "2026-11-24",
@@ -14,18 +14,18 @@
     },
     "en": {
       "videos": 7,
-      "visitas": 730,
-      "gustas": 80,
+      "visitas": 770,
+      "gustas": 85,
       "comentarios": 13,
       "mejor": {
         "fecha": "2026-11-28",
         "frase": "So be careful, or your hearts will be loaded down",
-        "visitas": 363
+        "visitas": 389
       }
     },
     "pt": {
       "videos": 7,
-      "visitas": 1154,
+      "visitas": 1184,
       "gustas": 51,
       "comentarios": 7,
       "mejor": {
@@ -47,7 +47,7 @@
       },
       "3.3": {
         "n": 4,
-        "mediana": 264
+        "mediana": 272
       },
       "3.6": {
         "n": 1,
@@ -59,7 +59,7 @@
       },
       "4.8": {
         "n": 2,
-        "mediana": 274
+        "mediana": 278
       },
       "5.0": {
         "n": 1,
