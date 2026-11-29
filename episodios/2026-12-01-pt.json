@@ -1,0 +1,131 @@
+{
+  "fecha": "2026-12-01",
+  "modo": "diario",
+  "cita": "Lucas 10,21-24",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/01.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 8,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 75.6,
+  "imagenes": [
+    "dias/2026-12-01_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-01_e1.jpg",
+    "biblioteca/D05",
+    "dias/2026-12-01_e2.jpg",
+    "dias/2026-12-01_e3.jpg",
+    "biblioteca/D08",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R01",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Todas as coisas me foram entregues por meu Pai.",
+  "reflexion": "Deus revela seus maiores mistérios aos corações simples e humildes. Abra hoje a sua alma diante de Jesus e confie a Ele, com total abandono, tudo o que você traz por dentro.",
+  "lufs": -13.8,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-01-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus stands in a sunlit green field with open arms and joyful eyes directed towards heaven in prayer.",
+      "busqueda": "Jesus praying Father",
+      "personajes": [
+        "jesus"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus sitting outdoors surrounded by simple townspeople, gesturing tenderly as he speaks of the Father.",
+      "busqueda": "Jesus teaching people",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus turning intimately towards his closest disciples under an olive tree, looking at them with warmth and gladness.",
+      "busqueda": "Jesus blessing disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Naquele tempo, Jesus exultou no Espírito Santo e disse: “Eu te dou graças, Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado. Todas as coisas me foram entregues por meu Pai. Ninguém sabe quem é o Filho, senão o Pai; nem quem é o Pai, senão o Filho e aquele a quem o Filho o quiser revelar”. E, voltando-se para os discípulos, disse em particular: “Felizes os olhos que veem o que vocês veem! Pois eu digo a vocês que muitos profetas e reis desejaram ver o que vocês veem e não viram, e ouvir o que vocês ouvem e não ouviram”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.78,
+      "texto": "Naquele tempo, Jesus exultou no Espírito Santo e disse:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 14.52,
+      "texto": "“Eu te dou graças, Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 28.01,
+      "texto": "Todas as coisas me foram entregues por meu Pai. Ninguém sabe quem é o Filho, senão o Pai; nem quem é o Pai, senão o Filho e aquele a quem o Filho o quiser revelar”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 39.24,
+      "texto": "E, voltando-se para os discípulos, disse em particular:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 42.97,
+      "texto": "“Felizes os olhos que veem o que vocês veem! Pois eu digo a vocês que muitos profetas e reis desejaram ver o que vocês veem e não viram, e ouvir o que vocês ouvem e não ouviram”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 56.14,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 59.15,
+      "texto": "Deus revela seus maiores mistérios aos corações simples e humildes. Abra hoje a sua alma diante de Jesus e confie a Ele, com total abandono, tudo o que você traz por dentro.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-11-29T09:48:30+01:00",
+  "run": "46243158763",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 10, 21-24",
+  "frase_es": "Mi Padre ha puesto todas las cosas en mis manos.",
+  "reflexion_es": "Dios revela sus mayores misterios a los corazones sencillos y humildes. Abre hoy tu alma ante Jesús y confíale con total abandono todo lo que llevas dentro.",
+  "copiado_de": "2026-11-29T09:28:54+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 8,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
