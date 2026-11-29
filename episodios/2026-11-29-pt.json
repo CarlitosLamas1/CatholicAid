@@ -181,5 +181,6 @@
     "publish_id": "v_pub_file~v2-1.7713493435546011671",
     "estado": "PUBLISH_COMPLETE",
     "privacidad": "SELF_ONLY"
-  }
+  },
+  "telegram_youtube": true
 }
