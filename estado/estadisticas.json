@@ -1,57 +1,69 @@
 {
-  "fecha": "2026-11-22",
+  "fecha": "2026-11-29",
   "idiomas": {
     "es": {
       "videos": 7,
-      "visitas": 6096,
-      "gustas": 281,
-      "comentarios": 23,
+      "visitas": 2069,
+      "gustas": 104,
+      "comentarios": 14,
       "mejor": {
-        "fecha": "2026-11-17",
-        "frase": "Hoy ha sido día de salvación para esta casa",
-        "visitas": 2159
+        "fecha": "2026-11-24",
+        "frase": "Mirad que no os dejéis engañar",
+        "visitas": 542
       }
     },
     "en": {
       "videos": 7,
-      "visitas": 1778,
-      "gustas": 112,
-      "comentarios": 9,
+      "visitas": 730,
+      "gustas": 80,
+      "comentarios": 13,
       "mejor": {
-        "fecha": "2026-11-15",
-        "frase": "he also who got the two gained another two.",
-        "visitas": 728
+        "fecha": "2026-11-28",
+        "frase": "So be careful, or your hearts will be loaded down",
+        "visitas": 363
       }
     },
     "pt": {
       "videos": 7,
-      "visitas": 654,
-      "gustas": 27,
-      "comentarios": 11,
+      "visitas": 1154,
+      "gustas": 51,
+      "comentarios": 7,
       "mejor": {
-        "fecha": "2026-11-17",
-        "frase": "Hoje a salvação entrou nesta casa",
-        "visitas": 160
+        "fecha": "2026-11-22",
+        "frase": "Venham, benditos de meu Pai, tomem posse do Reino",
+        "visitas": 351
       }
     }
   },
   "gancho": {
     "lados": {
       "1.5": {
-        "n": 6,
-        "mediana": 1119
+        "n": 3,
+        "mediana": 1138
       },
       "2.8": {
-        "n": 5,
-        "mediana": 473
+        "n": 2,
+        "mediana": 666
       },
       "3.3": {
-        "n": 1,
-        "mediana": 180
+        "n": 4,
+        "mediana": 264
       },
       "3.6": {
         "n": 1,
-        "mediana": 186
+        "mediana": 230
+      },
+      "3.9": {
+        "n": 1,
+        "mediana": 181
+      },
+      "4.8": {
+        "n": 2,
+        "mediana": 274
+      },
+      "5.0": {
+        "n": 1,
+        "mediana": 269
       }
     },
     "ganador": null
@@ -63,6 +75,10 @@
     },
     {
       "semana": "2026-W47",
+      "ganador": null
+    },
+    {
+      "semana": "2026-W48",
       "ganador": null
     }
   ]
