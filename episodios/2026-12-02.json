@@ -1,0 +1,154 @@
+{
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "cita": "Mateo 15, 29-37",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/02.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 12,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 101.1,
+  "imagenes": [
+    "dias/2026-12-02_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-02_e1.jpg",
+    "biblioteca/D06",
+    "dias/2026-12-02_e2.jpg",
+    "biblioteca/D01",
+    "dias/2026-12-02_e3.jpg",
+    "biblioteca/D08",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R02",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Me da compasión esta gente",
+  "reflexion": "Jesús nunca ignora tus necesidades ni tu cansancio. Él conoce lo que llevas en el corazón y busca nutrir tu vida. ¿Le entregas hoy lo poco que tienes para que Él lo multiplique?",
+  "lufs": -14.0,
+  "gancho_segundos": 3.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-02.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus sitting gently on a grassy hillside near the Sea of Galilee, tenderly placing his hands on the sick while a joyful crowd looks on with gratitude.",
+      "busqueda": "Jesus heals sick",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus looking with deep compassion at his disciples on the green mountain slope, speaking with them amidst the large gathered crowd.",
+      "busqueda": "Jesus and disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus lifting seven loaves of bread and small fish to give thanks, surrounded by his disciples who begin distributing the food to the seated crowd.",
+      "busqueda": "multiplication of loaves",
+      "personajes": [
+        "jesus",
+        "apostol",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "En aquel tiempo, de allí pasó Jesús a la ribera del mar de Galilea; y subiendo a un monte, se sentó en él. Y se acercaron a él muchas gentes, trayendo consigo mudos, ciegos, cojos, tullidos y otros muchos enfermos, y los pusieron a sus pies, y los curó; de manera que las gentes estaban asombradas, viendo hablar a los mudos, andar a los cojos y ver a los ciegos; y glorificaban al Dios de Israel. Entonces Jesús, convocando a sus discípulos, dijo: “Me da compasión esta gente, porque hace ya tres días que perseveran en mi compañía y no tienen qué comer; y no quiero despedirlos en ayunas, no sea que desfallezcan en el camino.” Pero sus discípulos le respondieron: “¿Cómo podremos hallar en este lugar desierto bastantes panes para saciar a tanta gente?” Jesús les dijo: “¿Cuántos panes tenéis?” Respondieron: “Siete, con algunos pececillos.” Entonces mandó a la gente que se sentase en tierra. Y él, tomando los siete panes y los peces, dadas las gracias, los partió y se los dio a sus discípulos, y los discípulos los repartieron al pueblo. Y comieron todos y quedaron satisfechos. Y de los pedazos que sobraron, llenaron siete espuertas.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.6,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 7.48,
+      "texto": "En aquel tiempo, de allí pasó Jesús a la ribera del mar de Galilea; y subiendo a un monte, se sentó en él. Y se acercaron a él muchas gentes, trayendo consigo mudos, ciegos, cojos, tullidos y otros muchos enfermos, y los pusieron a sus pies, y los curó; de manera que las gentes estaban asombradas, viendo hablar a los mudos, andar a los cojos y ver a los ciegos; y glorificaban al Dios de Israel. Entonces Jesús, convocando a sus discípulos, dijo:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 38.06,
+      "texto": "“Me da compasión esta gente, porque hace ya tres días que perseveran en mi compañía y no tienen qué comer; y no quiero despedirlos en ayunas, no sea que desfallezcan en el camino.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 50.69,
+      "texto": "Pero sus discípulos le respondieron:"
+    },
+    {
+      "personaje": "apostol",
+      "escena": 2,
+      "inicio": 53.21,
+      "texto": "“¿Cómo podremos hallar en este lugar desierto bastantes panes para saciar a tanta gente?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 59.08,
+      "texto": "Jesús les dijo:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 60.46,
+      "texto": "“¿Cuántos panes tenéis?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 62.29,
+      "texto": "Respondieron:"
+    },
+    {
+      "personaje": "apostol",
+      "escena": 2,
+      "inicio": 63.48,
+      "texto": "“Siete, con algunos pececillos.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 66.05,
+      "texto": "Entonces mandó a la gente que se sentase en tierra. Y él, tomando los siete panes y los peces, dadas las gracias, los partió y se los dio a sus discípulos, y los discípulos los repartieron al pueblo. Y comieron todos y quedaron satisfechos. Y de los pedazos que sobraron, llenaron siete espuertas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 84.29,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 86.73,
+      "texto": "Jesús nunca ignora tus necesidades ni tu cansancio. Él conoce lo que llevas en el corazón y busca nutrir tu vida. ¿Le entregas hoy lo poco que tienes para que Él lo multiplique?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-11-30T09:32:31+01:00",
+  "estilo_imagenes": "acuarela",
+  "reparto_visual": [],
+  "run": "46378471085",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 12,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
