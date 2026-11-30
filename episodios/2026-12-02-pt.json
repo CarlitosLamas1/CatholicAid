@@ -1,0 +1,173 @@
+{
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "cita": "Mateus 15,29-37",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/02.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 13,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 122.7,
+  "imagenes": [
+    "dias/2026-12-02_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-02_e1.jpg",
+    "biblioteca/D06",
+    "biblioteca/D08",
+    "dias/2026-12-02_e2.jpg",
+    "biblioteca/D07",
+    "dias/2026-12-02_e3.jpg",
+    "biblioteca/D02",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R02",
+    "biblioteca/R02",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Tenho compaixão desta multidão",
+  "reflexion": "Jesus nunca ignora suas necessidades nem seu cansaço, pois conhece seu coração e quer nutrir sua vida. Você entrega a Ele hoje o pouco que tem para que o multiplique?",
+  "lufs": -13.9,
+  "gancho_segundos": 3.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-02-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus sitting gently on a grassy hillside near the Sea of Galilee, tenderly placing his hands on the sick while a joyful crowd looks on with gratitude.",
+      "busqueda": "Jesus healing crowd",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus looking with deep compassion at his disciples on the green mountain slope, speaking with them amidst the large gathered crowd.",
+      "busqueda": "Jesus disciples crowd",
+      "personajes": [
+        "jesus",
+        "apostol",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus lifting seven loaves of bread and small fish to give thanks, surrounded by his disciples who begin distributing the food to the seated crowd.",
+      "busqueda": "multiplication loaves fishes",
+      "personajes": [
+        "jesus",
+        "apostol",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Naquele tempo, Jesus saiu dali e foi para junto do mar da Galileia; e, subindo a um monte, sentou-se ali. Então veio até ele uma grande multidão, trazendo consigo mudos, cegos, coxos, aleijados e muitos outros; colocaram-nos aos seus pés, e ele os curou. De modo que o povo ficou admirado, vendo os mudos falarem, os coxos andarem e os cegos verem; e glorificavam o Deus de Israel. Jesus chamou os seus discípulos e disse: “Tenho compaixão desta multidão, porque já faz três dias que estão comigo e não têm o que comer. Não quero despedi-los em jejum, para que não desmaiem pelo caminho”. Os discípulos lhe disseram: “Onde vamos encontrar, neste deserto, pães suficientes para saciar tão grande multidão?” Jesus lhes perguntou: “Quantos pães vocês têm?” Eles responderam: “Sete, e alguns peixinhos”. Então ele mandou que a multidão se sentasse no chão. Tomou os sete pães e os peixes, deu graças, partiu-os e os deu aos discípulos, e os discípulos os deram ao povo. Todos comeram e ficaram saciados; e, dos pedaços que sobraram, recolheram sete cestos cheios.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.6,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.91,
+      "texto": "Naquele tempo, Jesus saiu dali e foi para junto do mar da Galileia; e, subindo a um monte, sentou-se ali. Então veio até ele uma grande multidão, trazendo consigo mudos, cegos, coxos, aleijados e muitos outros; colocaram-nos aos seus pés, e ele os curou. De modo que o povo ficou admirado, vendo os mudos falarem, os coxos andarem e os cegos verem; e glorificavam o Deus de Israel."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 42.53,
+      "texto": "Jesus chamou os seus discípulos e disse:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 46.23,
+      "texto": "“Tenho compaixão desta multidão, porque já faz três dias que estão comigo e não têm o que comer. Não quero despedi-los em jejum, para que não desmaiem pelo caminho”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 57.37,
+      "texto": "Os discípulos lhe disseram:"
+    },
+    {
+      "personaje": "apostol",
+      "escena": 2,
+      "inicio": 59.6,
+      "texto": "“Onde vamos encontrar, neste deserto, pães suficientes para saciar tão grande multidão?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 65.79,
+      "texto": "Jesus lhes perguntou:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 67.54,
+      "texto": "“Quantos pães vocês têm?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 69.56,
+      "texto": "Eles responderam:"
+    },
+    {
+      "personaje": "apostol",
+      "escena": 2,
+      "inicio": 71.1,
+      "texto": "“Sete, e alguns peixinhos”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 73.71,
+      "texto": "Então ele mandou que a multidão se sentasse no chão. Tomou os sete pães e os peixes, deu graças, partiu-os e os deu aos discípulos, e os discípulos os deram ao povo. Todos comeram e ficaram saciados; e, dos pedaços que sobraram, recolheram sete cestos cheios."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 98.3,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 102.1,
+      "texto": "Jesus nunca ignora suas necessidades nem seu cansaço, pois conhece seu coração e quer nutrir sua vida. Você entrega a Ele hoje o pouco que tem para que o multiplique?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-11-30T11:10:50+01:00",
+  "run": "46393246897",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 15, 29-37",
+  "frase_es": "Me da compasión esta gente",
+  "reflexion_es": "Jesús nunca ignora tus necesidades ni tu cansancio. Él conoce lo que llevas en el corazón y busca nutrir tu vida. ¿Le entregas hoy lo poco que tienes para que Él lo multiplique?",
+  "copiado_de": "2026-11-30T09:32:31+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.7-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 13,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
