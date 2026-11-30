@@ -1,0 +1,9 @@
+{
+  "fecha": "2026-12-02",
+  "idioma": "en",
+  "modo": "diario",
+  "estado": "fallido",
+  "error": "Gemini no ha podido repartir las voces: no publico con un reparto dudoso. Se reintenta en la próxima tirada (el último intento, a las 21 UTC, usa reglas).",
+  "cupo_agotado": [],
+  "intento": "2026-11-30T11:01:07+01:00"
+}
