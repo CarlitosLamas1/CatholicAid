@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-03",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-01T09:21:32+01:00",
+  "revisado": "2026-12-01T09:45:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave «ese es el que entrará en el reino de los cielos» es literal y de Jesús, pero algo floja: empieza con «ese», que remite a lo anterior."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a texto_evangelio; cita Mateo 7, 21. 24-27 coincide con citas.json",
+    "voces": "✅ Todo lo entre comillas es de Jesús; narrador solo en título e introducción",
+    "frase_clave": "⚠️ Literal y de Jesús (9 palabras), pero depende de lo anterior",
+    "reflexion": "✅ Cálida, doctrinalmente correcta, ~27 palabras, relacionada con la lectura",
+    "tecnica": "✅ 80,3 s; -13,8 LUFS; sincronía ok",
+    "audio": "✅ Más lento: «Palabra del Señor» 7,2 car/s (corto, normal); fragmentos largos 15–16 car/s, el más rápido 16,3",
+    "imagenes": "✅ Tres escenas coherentes, devocionales; Jesús sin aparecer en las parábolas; constructores distintos y fieles a reparto_visual; subtítulos legibles en la hoja de fotogramas",
+    "metadatos": "✅ Fecha, cita y título (san Mateo) coherentes"
+  }
+}
