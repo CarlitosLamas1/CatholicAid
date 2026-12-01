@@ -164,5 +164,14 @@
     "id": "UgxKmRJRAUxp4oGcf0F4AaABAg",
     "texto": "🕊️ Which word from today’s Gospel will you carry with you?\n\nShare it in the comments 👇 And if it helped you, pass it on to someone who needs it today.\n\n📿 Today we pray the Sorrowful Mysteries: the complete Holy Rosary is in the “Holy Rosary” playlist on the channel.",
     "fecha": "2026-12-01T07:33:21+01:00"
-  }
+  },
+  "instagram": {
+    "id": "17940884100422484",
+    "enlace": "https://www.instagram.com/reel/DgZV7tqMHOz/"
+  },
+  "facebook": {
+    "id": "1513518293954597",
+    "enlace": "https://www.facebook.com/reel/1513518293954597"
+  },
+  "instagram_historia_error": "Meta rechaza la petición (400): {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_"
 }
