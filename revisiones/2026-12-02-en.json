@@ -1,22 +1,22 @@
 {
   "fecha": "2026-12-02",
-  "idioma": "en",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-01T09:17:40+01:00",
-  "revisado": "2026-12-01T09:45:00+01:00",
+  "generado": "2026-12-01T09:48:40+01:00",
+  "revisado": "2026-12-01T10:32:48+01:00",
   "motivos": [],
+  "idioma": "en",
   "avisos": [
-    "El registro marca sincronía no fiable (un corte del narrador sin oír y regrabado por bordes): el sistema puede rehacerlo solo. En la hoja de fotogramas los subtítulos se leen bien."
+    "Sincronía marcada como no fiable (un corte del narrador sin oír, regrabado por bordes). En los fotogramas los subtítulos se leen bien."
   ],
   "puntos": {
-    "fidelidad": "✅ Idéntico a la World English Bible (Mt 15:29-37) con «At that time,»",
-    "voces": "✅ Jesús, discípulos (apostol) y narrador correctos",
-    "frase_clave": "✅ «I have compassion on the multitude», literal, de Jesús, igual que el español",
-    "reflexion": "✅ Inglés americano, fiel a la doctrina, es la del español traducida",
-    "tecnica": "✅ 115,7 s; -14,0 LUFS; gancho 3,3 s; karaoke sí; sincronía ⚠️",
-    "audio": "✅ Fragmentos largos 13–16 car/s; los cortos lentos por pausas, normal",
-    "imagenes": "✅ Reutiliza las del español; coherentes y devocionales",
-    "metadatos": "✅ Fecha, cita y título coherentes"
+    "fidelidad": "✅ texto idéntico a texto_evangelio (Mateo 15:29-37, WEB Catholic)",
+    "voces": "✅ Jesús, discípulos y narrador bien repartidos",
+    "frase_clave": "✅ «I have compassion on the multitude» literal, de Jesús, la misma que en español",
+    "reflexion": "✅ cálida y fiel; traducción de la española",
+    "tecnica": "✅ 115,7 s, -14,0 LUFS; ⚠️ sincronía no fiable",
+    "audio": "✅ 9,4–16,1 c/s; fragmentos cortos lentos por pausas",
+    "imagenes": "✅ reutilizadas del español, coherentes",
+    "metadatos": "✅ título y cita en inglés correctos"
   }
 }
