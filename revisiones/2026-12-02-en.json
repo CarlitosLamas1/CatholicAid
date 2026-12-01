@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-02",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-01T09:17:40+01:00",
+  "revisado": "2026-12-01T09:45:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "El registro marca sincronía no fiable (un corte del narrador sin oír y regrabado por bordes): el sistema puede rehacerlo solo. En la hoja de fotogramas los subtítulos se leen bien."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Idéntico a la World English Bible (Mt 15:29-37) con «At that time,»",
+    "voces": "✅ Jesús, discípulos (apostol) y narrador correctos",
+    "frase_clave": "✅ «I have compassion on the multitude», literal, de Jesús, igual que el español",
+    "reflexion": "✅ Inglés americano, fiel a la doctrina, es la del español traducida",
+    "tecnica": "✅ 115,7 s; -14,0 LUFS; gancho 3,3 s; karaoke sí; sincronía ⚠️",
+    "audio": "✅ Fragmentos largos 13–16 car/s; los cortos lentos por pausas, normal",
+    "imagenes": "✅ Reutiliza las del español; coherentes y devocionales",
+    "metadatos": "✅ Fecha, cita y título coherentes"
+  }
+}
