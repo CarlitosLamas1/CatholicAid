@@ -1,0 +1,125 @@
+{
+  "fecha": "2026-12-03",
+  "modo": "diario",
+  "cita": "Mateo 7, 21. 24-27",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/03.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 80.3,
+  "imagenes": [
+    "dias/2026-12-03_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-03_e1.jpg",
+    "dias/2026-12-03_e2.jpg",
+    "biblioteca/D05",
+    "dias/2026-12-03_e3.jpg",
+    "biblioteca/D01",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R03",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "ese es el que entrará en el reino de los cielos.",
+  "reflexion": "Construir tu vida sobre la fe implica llevar la palabra de Dios a las obras de cada día. ¿Sientes que tu fe está bien cimentada ante las dificultades?",
+  "lufs": -13.8,
+  "gancho_segundos": 4.8,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-03.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus seated gracefully on a bright hillside under golden sunlight, gesturing gently while teaching his attentive disciples listening around him.",
+      "busqueda": "Jesus teaching disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Wise Builder stands peacefully next to his well-crafted stone house built firmly upon a high rock cliff, while rain falls and dark storm clouds pass by harmlessly.",
+      "busqueda": "house on rock",
+      "personajes": []
+    },
+    {
+      "numero": 3,
+      "descripcion": "Foolish Builder watches in despair as his frail wooden house built on a sandy beach breaks apart against violent waves and heavy rainstorm winds.",
+      "busqueda": "house on sand",
+      "personajes": []
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "En aquel tiempo, dijo Jesús a sus discípulos: “No todo aquel que me dice: ‘¡Señor, Señor!’ entrará por eso en el reino de los cielos; sino el que hace la voluntad de mi Padre celestial, ese es el que entrará en el reino de los cielos. Por tanto, cualquiera que escucha estas instrucciones y las practica, será semejante a un hombre cuerdo que fundó su casa sobre piedra; y cayeron las lluvias, y los ríos salieron de madre, y soplaron los vientos, y dieron con ímpetu contra aquella casa, pero no fue destruida, porque estaba fundada sobre piedra. Pero cualquiera que oye estas instrucciones que doy y no las pone por obra, será semejante a un hombre necio que edificó su casa sobre arena; y cayeron las lluvias, y los ríos salieron de madre, y soplaron los vientos, y dieron con ímpetu contra aquella casa, la cual se derrumbó, y su ruina fue grande.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.4,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.62,
+      "texto": "En aquel tiempo, dijo Jesús a sus discípulos:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 13.28,
+      "texto": "“No todo aquel que me dice: ‘¡Señor, Señor!’ entrará por eso en el reino de los cielos; sino el que hace la voluntad de mi Padre celestial, ese es el que entrará en el reino de los cielos."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 25.56,
+      "texto": "Por tanto, cualquiera que escucha estas instrucciones y las practica, será semejante a un hombre cuerdo que fundó su casa sobre piedra; y cayeron las lluvias, y los ríos salieron de madre, y soplaron los vientos, y dieron con ímpetu contra aquella casa, pero no fue destruida, porque estaba fundada sobre piedra."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 44.74,
+      "texto": "Pero cualquiera que oye estas instrucciones que doy y no las pone por obra, será semejante a un hombre necio que edificó su casa sobre arena; y cayeron las lluvias, y los ríos salieron de madre, y soplaron los vientos, y dieron con ímpetu contra aquella casa, la cual se derrumbó, y su ruina fue grande.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 63.53,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 66.02,
+      "texto": "Construir tu vida sobre la fe implica llevar la palabra de Dios a las obras de cada día. ¿Sientes que tu fe está bien cimentada ante las dificultades?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-01T09:21:32+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [
+    {
+      "nombre": "Wise Builder",
+      "aspecto": "A middle-aged man of sturdy build with short dark hair, a trimmed beard, wearing a practical deep blue tunic with brown leather belt."
+    },
+    {
+      "nombre": "Foolish Builder",
+      "aspecto": "A young man of slender build with light brown hair, clean-shaven face, wearing a light beige tunic."
+    }
+  ],
+  "run": "46603506369",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
