@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-03",
+  "modo": "diario",
+  "cita": "Mateus 7,21.24-27",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/03.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.7-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 86.1,
+  "imagenes": [
+    "dias/2026-12-03_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-03_e1.jpg",
+    "dias/2026-12-03_e2.jpg",
+    "biblioteca/D05",
+    "dias/2026-12-03_e3.jpg",
+    "biblioteca/D08",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R03",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "mas ela não caiu, porque estava fundada sobre a rocha.",
+  "reflexion": "Construir sua vida sobre a rocha que é Cristo sustentará você em qualquer tempestade. Você se apoia de verdade em sua Palavra a cada dia ou só quando chegam as dificuldades?",
+  "lufs": -14.1,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-03-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus sits peacefully on a sunlit green hillside, gesturing gently as He teaches His attentive disciples gathered around Him.",
+      "busqueda": "Sermon on Mount",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The Wise Builder lays heavy stone blocks atop a firm granite cliff while dark rain clouds begin to gather harmlessly overhead.",
+      "busqueda": "house on rock",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The Foolish Builder watches in distress as his fragile wooden home built on soft sand buckles under violent storm waves.",
+      "busqueda": "house on sand",
+      "personajes": [
+        "hombre"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Naquele tempo, Jesus disse aos seus discípulos: “Nem todo aquele que me diz: ‘Senhor, Senhor’, entrará no Reino dos Céus, mas sim aquele que faz a vontade de meu Pai que está nos Céus. Portanto, todo aquele que ouve estas minhas palavras e as põe em prática será comparado ao homem sábio, que construiu a sua casa sobre a rocha. Caiu a chuva, transbordaram os rios, sopraram os ventos e investiram contra aquela casa; mas ela não caiu, porque estava fundada sobre a rocha. E todo aquele que ouve estas minhas palavras e não as põe em prática será comparado ao homem insensato, que construiu a sua casa sobre a areia. Caiu a chuva, transbordaram os rios, sopraram os ventos e investiram contra aquela casa; e ela caiu, e grande foi a sua ruína”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.06,
+      "texto": "Naquele tempo, Jesus disse aos seus discípulos:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 13.75,
+      "texto": "“Nem todo aquele que me diz: ‘Senhor, Senhor’, entrará no Reino dos Céus, mas sim aquele que faz a vontade de meu Pai que está nos Céus."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 25.08,
+      "texto": "Portanto, todo aquele que ouve estas minhas palavras e as põe em prática será comparado ao homem sábio, que construiu a sua casa sobre a rocha. Caiu a chuva, transbordaram os rios, sopraram os ventos e investiram contra aquela casa; mas ela não caiu, porque estava fundada sobre a rocha."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 47.02,
+      "texto": "E todo aquele que ouve estas minhas palavras e não as põe em prática será comparado ao homem insensato, que construiu a sua casa sobre a areia. Caiu a chuva, transbordaram os rios, sopraram os ventos e investiram contra aquela casa; e ela caiu, e grande foi a sua ruína”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 67.41,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 70.34,
+      "texto": "Construir sua vida sobre a rocha que é Cristo sustentará você em qualquer tempestade. Você se apoia de verdade em sua Palavra a cada dia ou só quando chegam as dificuldades?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-01T10:54:42+01:00",
+  "run": "46619334879",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 7, 21. 24-27",
+  "frase_es": "pero no fue destruida, porque estaba fundada sobre piedra.",
+  "reflexion_es": "Construir tu vida sobre la roca que es Cristo te sostendrá en medio de cualquier tormenta. ¿Te apoyas de verdad en su Palabra cada día o solo cuando llegan las dificultades?",
+  "copiado_de": "2026-12-01T09:46:39+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash",
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.7-flash",
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
