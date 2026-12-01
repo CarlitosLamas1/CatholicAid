@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-03",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-01T10:54:42+01:00",
+  "revisado": "2026-12-01T11:32:32+01:00",
+  "idioma": "pt",
+  "motivos": [],
+  "avisos": [
+    "Algunas imágenes de biblioteca (Jesús rezando, pan partido) encajan poco con la parábola de la casa, pero son devocionales y válidas."
+  ],
+  "puntos": {
+    "fidelidad": "✅ unión de fragmentos idéntica al texto revisado de Figueiredo (Mateus 7,21.24-27)",
+    "voces": "✅ Jesús dice todo el discurso, narrador el resto",
+    "frase_clave": "✅ literal, de Jesús, se entiende sola",
+    "reflexion": "✅ portugués de Brasil, 31 palabras, doctrinalmente correcta",
+    "tecnica": "✅ 86,1 s, -14,1 LUFS, gancho 4,5 s",
+    "audio": "✅ más lento 6,8 c/s (3 s, «Palavra da Salvação.», normal); más rápido 13,3 c/s",
+    "imagenes": "✅ 3 del día coherentes (mismo constructor, Jesús como en su retrato); fotogramas legibles",
+    "metadatos": "✅ fecha y cita coherentes con el español, título del evangelista correcto"
+  }
+}
