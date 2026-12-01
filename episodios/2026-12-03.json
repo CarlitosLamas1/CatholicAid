@@ -121,5 +121,8 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "frases_descartadas": [
+    "ese es el que entrará en el reino de los cielos."
+  ]
 }
