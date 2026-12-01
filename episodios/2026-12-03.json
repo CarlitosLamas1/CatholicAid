@@ -121,7 +121,7 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "frases_descartadas": [
     "ese es el que entrará en el reino de los cielos."
   ],
@@ -130,5 +130,13 @@
   ],
   "reserva_pago": [
     "gemini-3.8-flash"
-  ]
+  ],
+  "youtube": {
+    "id": "VmR2dfcQiZY",
+    "url": "https://youtu.be/VmR2dfcQiZY",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-03T06:30:00Z"
+  }
 }
