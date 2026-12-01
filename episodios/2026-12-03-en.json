@@ -1,0 +1,129 @@
+{
+  "fecha": "2026-12-03",
+  "modo": "diario",
+  "cita": "Matthew 7:21, 24-27",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/03.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3-flash-preview",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 77.7,
+  "imagenes": [
+    "dias/2026-12-03_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-03_e1.jpg",
+    "dias/2026-12-03_e2.jpg",
+    "biblioteca/D06",
+    "dias/2026-12-03_e3.jpg",
+    "biblioteca/D02",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R03",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "it didn’t fall, for it was founded on the rock.",
+  "reflexion": "Building your life on the rock that is Christ will sustain you through any storm. Do you truly rely on His word every day or only when difficulties arise?",
+  "lufs": -13.9,
+  "gancho_segundos": 4.8,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-03-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus sits peacefully on a sunlit green hillside, gesturing gently as He teaches His attentive disciples gathered around Him.",
+      "busqueda": "Sermon on Mount",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The Wise Builder lays heavy stone blocks atop a firm granite cliff while dark rain clouds begin to gather harmlessly overhead.",
+      "busqueda": "Wise Builder",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The Foolish Builder watches in distress as his fragile wooden home built on soft sand buckles under violent storm waves.",
+      "busqueda": "Foolish Builder",
+      "personajes": [
+        "hombre"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Matthew.",
+  "texto_evangelio": "At that time, Jesus said to his disciples: “Not everyone who says to me, ‘Lord, Lord,’ will enter into the Kingdom of Heaven, but he who does the will of my Father who is in heaven. Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the rock. The rain came down, the floods came, and the winds blew and beat on that house; and it didn’t fall, for it was founded on the rock. Everyone who hears these words of mine and doesn’t do them will be like a foolish man who built his house on the sand. The rain came down, the floods came, and the winds blew and beat on that house; and it fell—and its fall was great.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.4,
+      "texto": "A reading from the holy Gospel according to Matthew."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.86,
+      "texto": "At that time, Jesus said to his disciples:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 13.34,
+      "texto": "“Not everyone who says to me, ‘Lord, Lord,’ will enter into the Kingdom of Heaven, but he who does the will of my Father who is in heaven."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 23.03,
+      "texto": "Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the rock. The rain came down, the floods came, and the winds blew and beat on that house; and it didn’t fall, for it was founded on the rock."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 41.54,
+      "texto": "Everyone who hears these words of mine and doesn’t do them will be like a foolish man who built his house on the sand. The rain came down, the floods came, and the winds blew and beat on that house; and it fell—and its fall was great.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 59.46,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 62.71,
+      "texto": "Building your life on the rock that is Christ will sustain you through any storm. Do you truly rely on His word every day or only when difficulties arise?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-01T11:50:29+01:00",
+  "run": "46627686010",
+  "idioma": "en",
+  "libro": "Mateo",
+  "cita_es": "Mateo 7, 21. 24-27",
+  "frase_es": "pero no fue destruida, porque estaba fundada sobre piedra.",
+  "reflexion_es": "Construir tu vida sobre la roca que es Cristo te sostendrá en medio de cualquier tormenta. ¿Te apoyas de verdad en su Palabra cada día o solo cuando llegan las dificultades?",
+  "copiado_de": "2026-12-01T09:46:39+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "gemini-flash-latest"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
