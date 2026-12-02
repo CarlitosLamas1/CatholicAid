@@ -1,0 +1,177 @@
+{
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "cita": "Mateus 9,27-31",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/04.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 14,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 78.1,
+  "imagenes": [
+    "dias/2026-12-04_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-04_e1.jpg",
+    "dias/2026-12-04_e2.jpg",
+    "biblioteca/D01",
+    "dias/2026-12-04_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R04",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Que seja feito a vocês segundo a sua fé.",
+  "reflexion": "Deus espera que você se aproxime Dele com confiança cega. Se crer de verdade, sua graça transformará sua vida; você entrega hoje a Ele suas cegueiras?",
+  "lufs": -13.9,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-04-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus walks down an open dusty road surrounded by two blind men following Him with hopeful expressions.",
+      "busqueda": "blind men Jesus",
+      "personajes": [
+        "jesus",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Inside a quiet, dimly lit house, Jesus tenderly touches the eyes of two seated men who express deep faith and wonder.",
+      "busqueda": "Christ heals blind",
+      "personajes": [
+        "jesus",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Two newly healed men joyfully share their miraculous experience with gathering villagers under bright sunlight.",
+      "busqueda": "healed blind men",
+      "personajes": [
+        "hombre",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Naquele tempo, partindo Jesus dali, dois cegos o seguiram, gritando: “Filho de Davi, tem compaixão de nós!” Quando ele entrou em casa, os cegos se aproximaram dele, e Jesus lhes disse: “Vocês acreditam que eu posso fazer isso?” Eles responderam: “Sim, Senhor”. Então ele tocou os olhos deles, dizendo: “Que seja feito a vocês segundo a sua fé”. E os olhos deles se abriram. Jesus os advertiu severamente: “Cuidado para que ninguém saiba disso”. Mas eles, ao saírem, espalharam a fama dele por toda aquela região.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.89,
+      "texto": "Naquele tempo, partindo Jesus dali, dois cegos o seguiram, gritando:"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 1,
+      "inicio": 16.44,
+      "texto": "“Filho de Davi, tem compaixão de nós!”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 19.77,
+      "texto": "Quando ele entrou em casa, os cegos se aproximaram dele, e Jesus lhes disse:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 25.6,
+      "texto": "“Vocês acreditam que eu posso fazer isso?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 28.92,
+      "texto": "Eles responderam:"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 2,
+      "inicio": 30.4,
+      "texto": "“Sim, Senhor”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 32.0,
+      "texto": "Então ele tocou os olhos deles, dizendo:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 36.15,
+      "texto": "“Que seja feito a vocês segundo a sua fé”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 40.01,
+      "texto": "E os olhos deles se abriram. Jesus os advertiu severamente:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 45.92,
+      "texto": "“Cuidado para que ninguém saiba disso”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 49.05,
+      "texto": "Mas eles, ao saírem, espalharam a fama dele por toda aquela região."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 57.06,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 60.38,
+      "texto": "Deus espera que você se aproxime Dele com confiança cega. Se crer de verdade, sua graça transformará sua vida; você entrega hoje a Ele suas cegueiras?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-02T10:02:48+01:00",
+  "run": "46843967572",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 9, 27-31",
+  "frase_es": "Según vuestra fe, así os sea hecho.",
+  "reflexion_es": "Dios espera que te acerques a Él con confianza ciega. Si crees de verdad, su gracia transformará tu vida; ¿le entregas hoy tus cegueras?",
+  "copiado_de": "2026-12-02T09:28:13+01:00",
+  "cupo_agotado": [
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 14,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [
+      "narrador"
+    ],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
