@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-04",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-02T09:28:13+01:00",
+  "revisado": "2026-12-02T09:33:03+01:00",
+  "motivos": [],
+  "avisos": [
+    "La reflexión dice «confianza ciega», expresión algo ambigua, pero no es contraria a la doctrina.",
+    "En la escena 3 los dos hombres curados no se parecen del todo a los ciegos de la escena 1 (pelo y edad); diferencia pequeña."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico al texto_evangelio",
+    "voces": "✅ Multitud, Jesús y narrador correctos",
+    "frase_clave": "✅ «Según vuestra fe, así os sea hecho», literal y de Jesús, se entiende sola",
+    "reflexion": "⚠️ Cálida y de acuerdo con la lectura; «confianza ciega» mejorable",
+    "tecnica": "✅ 67,2 s, -13,9 LUFS",
+    "audio": "✅ Más lento: «Palabra del Señor.» 6,0 car/s (3 s, normal); más rápido: «Creéis…» 14,3 car/s",
+    "imagenes": "⚠️ Apropiadas y devocionales; ligera diferencia de aspecto entre escenas; subtítulos legibles en los fotogramas",
+    "metadatos": "✅ Mateo 9, 27-31, título de san Mateo"
+  }
+}
