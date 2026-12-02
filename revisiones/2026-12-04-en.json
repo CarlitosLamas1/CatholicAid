@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-04",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-02T09:59:26+01:00",
+  "revisado": "2026-12-02T10:33:19+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a WEB Catholic, Mateo 9,27-31",
+    "voces": "✅ Jesús, multitud y narrador bien asignados",
+    "frase_clave": "✅ Literal, de Jesús, se entiende sola",
+    "reflexion": "✅ Cálida y fiel a la doctrina, sin comillas",
+    "tecnica": "✅ 74.0 s, LUFS -13.8",
+    "audio": "✅ Narrador 8,4–13 c/s; más lento: «The Gospel of the Lord» (fragmento corto, normal); más rápido: Jesús 12,5–14,5 c/s",
+    "imagenes": "✅ Imágenes del español, coherentes y devocionales; fotogramas legibles",
+    "metadatos": "✅ Fecha y cita coherentes, evangelista Mateo"
+  }
+}
