@@ -164,6 +164,14 @@
     ],
     "ok": false
   },
-  "revision": "pendiente",
-  "rehechos": 1
+  "revision": "ok",
+  "rehechos": 1,
+  "youtube": {
+    "id": "tNM4Hp7RR3s",
+    "url": "https://youtu.be/tNM4Hp7RR3s",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-04T06:30:00Z"
+  }
 }
