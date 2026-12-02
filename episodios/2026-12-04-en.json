@@ -1,0 +1,169 @@
+{
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "cita": "Matthew 9:27-31",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/04.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 14,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 74.0,
+  "imagenes": [
+    "dias/2026-12-04_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-04_e1.jpg",
+    "dias/2026-12-04_e2.jpg",
+    "biblioteca/D06",
+    "dias/2026-12-04_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R04",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "According to your faith be it done to you.",
+  "reflexion": "God expects you to approach him with blind trust. If you truly believe, his grace will transform your life; will you hand over your blindness to him today?",
+  "lufs": -13.8,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-04-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus walks down an open dusty road surrounded by two blind men following Him with hopeful expressions.",
+      "busqueda": "blind men Jesus",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Inside a quiet, dimly lit house, Jesus tenderly touches the eyes of two seated men who express deep faith and wonder.",
+      "busqueda": "healing blind men",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Two newly healed men joyfully share their miraculous experience with gathering villagers under bright sunlight.",
+      "busqueda": "healed men joy",
+      "personajes": [
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Matthew.",
+  "texto_evangelio": "At that time, as Jesus passed by from there, two blind men followed him, calling out and saying, “Have mercy on us, son of David!” When he had come into the house, the blind men came to him. Jesus said to them, “Do you believe that I am able to do this?” They told him, “Yes, Lord.” Then he touched their eyes, saying, “According to your faith be it done to you.” Then their eyes were opened. Jesus strictly commanded them, saying, “See that no one knows about this.” But they went out and spread abroad his fame in all that land.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "A reading from the holy Gospel according to Matthew."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.63,
+      "texto": "At that time, as Jesus passed by from there, two blind men followed him, calling out and saying,"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 1,
+      "inicio": 17.59,
+      "texto": "“Have mercy on us, son of David!”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 20.53,
+      "texto": "When he had come into the house, the blind men came to him. Jesus said to them,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 27.29,
+      "texto": "“Do you believe that I am able to do this?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 30.79,
+      "texto": "They told him,"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 2,
+      "inicio": 32.18,
+      "texto": "“Yes, Lord.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 33.75,
+      "texto": "Then he touched their eyes, saying,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 37.07,
+      "texto": "“According to your faith be it done to you.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 40.6,
+      "texto": "Then their eyes were opened. Jesus strictly commanded them, saying,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 46.4,
+      "texto": "“See that no one knows about this.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 48.81,
+      "texto": "But they went out and spread abroad his fame in all that land."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 54.59,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 57.91,
+      "texto": "God expects you to approach him with blind trust. If you truly believe, his grace will transform your life; will you hand over your blindness to him today?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-02T09:59:26+01:00",
+  "run": "46843963377",
+  "idioma": "en",
+  "libro": "Mateo",
+  "cita_es": "Mateo 9, 27-31",
+  "frase_es": "Según vuestra fe, así os sea hecho.",
+  "reflexion_es": "Dios espera que te acerques a Él con confianza ciega. Si crees de verdad, su gracia transformará tu vida; ¿le entregas hoy tus cegueras?",
+  "copiado_de": "2026-12-02T09:28:13+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 14,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
