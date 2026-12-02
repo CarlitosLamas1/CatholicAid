@@ -145,23 +145,14 @@
       "reflexion": true
     }
   ],
-  "generado": "2026-12-02T10:02:48+01:00",
-  "run": "46843967572",
+  "generado": "2026-12-02T10:47:08+01:00",
+  "run": "46852300682",
   "idioma": "pt",
   "libro": "Mateo",
   "cita_es": "Mateo 9, 27-31",
   "frase_es": "Según vuestra fe, así os sea hecho.",
   "reflexion_es": "Dios espera que te acerques a Él con confianza ciega. Si crees de verdad, su gracia transformará tu vida; ¿le entregas hoy tus cegueras?",
   "copiado_de": "2026-12-02T09:28:13+01:00",
-  "cupo_agotado": [
-    "gemini-3.8-flash"
-  ],
-  "reserva_pago": [
-    "gemini-3.8-flash"
-  ],
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview (pago)"
-  ],
   "sincronia": {
     "frases_oidas": 14,
     "frases_por_pausas": [],
@@ -173,6 +164,6 @@
     ],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
