@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-05",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-03T11:01:07+01:00",
+  "revisado": "2026-12-03T11:40:00+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico al Figueiredo revisado (Mt 9,35–10,1.6-8)",
+    "voces": "✅ Jesús y narrador correctos; comillas internas siguen a Jesús",
+    "frase_clave": "✅ «De graça vocês receberam, de graça deem.» literal, de Jesús, se entiende sola, mismo pasaje que el español",
+    "reflexion": "✅ Portugués de Brasil, 'você', 26 palabras, doctrinal",
+    "tecnica": "✅ 89,2 s, -13,9 LUFS; fragmentos largos 12,8–15,3 c/s (el más lento 'Palavra da Salvação.' 6,6 c/s en 3 s, normal)",
+    "audio": "✅ sincronía ok, sin cortes sin oír",
+    "imagenes": "✅ Imágenes del día y biblioteca apropiadas y devocionales; Jesús coherente; subtítulos legibles",
+    "metadatos": "✅ Fecha, cita y evangelista (Mateus) coherentes"
+  },
+  "idioma": "pt"
+}
