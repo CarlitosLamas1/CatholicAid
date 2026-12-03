@@ -120,5 +120,13 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "repintar": [
+    {
+      "escena": 1,
+      "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): Pequeña firma ilegible en la esquina de la imagen de la escena 1 (no se repinta, es discreta)."
+    }
+  ],
+  "repintados": 1,
+  "rehechos": 1
 }
