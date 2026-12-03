@@ -2,21 +2,18 @@
   "fecha": "2026-12-05",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-03T09:28:05+01:00",
-  "revisado": "2026-12-03T09:45:00+01:00",
+  "generado": "2026-12-03T09:50:33+01:00",
+  "revisado": "2026-12-03T10:40:00+01:00",
   "motivos": [],
-  "avisos": [
-    "Pequeña firma ilegible en la esquina de la imagen de la escena 1 (no se repinta, es discreta).",
-    "La sincronía de subtítulos del narrador no se pudo comprobar escuchando (cortes_sin_oir); el sistema puede rehacerlo solo."
-  ],
+  "avisos": [],
   "puntos": {
     "fidelidad": "✅ texto idéntico a texto_evangelio; cita coincide con citas.json (Mateo 9, 35–10, 1. 6-8)",
     "voces": "✅ Jesús dice sus dos citas; el resto lo narra el narrador",
-    "frase_clave": "✅ literal, de Jesús, 10 palabras, se entiende sola",
-    "reflexion": "✅ 29 palabras, cálida, doctrinalmente correcta y relacionada con la lectura",
-    "tecnica": "✅ 96,4 s, -14,0 LUFS",
-    "audio": "✅ más lento: fragmento 6 'Palabra del Señor' 6,3 car/s (corto, normal); más rápido: fragmento 5 14,6 car/s",
-    "imagenes": "✅ tres acuarelas devocionales coherentes entre sí; Jesús igual en todas; fotogramas legibles",
+    "frase_clave": "✅ literal, de Jesús, 7 palabras, se entiende sola",
+    "reflexion": "✅ 24 palabras, cálida, doctrinalmente correcta y relacionada con la lectura",
+    "tecnica": "✅ 89,2 s, -13,9 LUFS",
+    "audio": "✅ más lento: fragmento 5 'Palabra del Señor' 7,1 car/s (corto, normal); más rápido: fragmento 3 15,7 car/s; sincronía por lo oído, sin cortes sin oír",
+    "imagenes": "✅ tres acuarelas devocionales coherentes entre sí; Jesús igual en todas; sin firma en la escena 1; fotogramas legibles",
     "metadatos": "✅ fecha, cita y título (san Mateo) coherentes"
   }
 }
