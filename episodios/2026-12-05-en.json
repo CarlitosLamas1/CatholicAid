@@ -1,0 +1,15 @@
+{
+  "fecha": "2026-12-05",
+  "idioma": "en",
+  "modo": "diario",
+  "estado": "fallido",
+  "error": "Gemini no ha podido repartir las voces: no publico con un reparto dudoso. Se reintenta en la próxima tirada (el último intento, a las 21 UTC, usa reglas).",
+  "cupo_agotado": [
+    "gemini-3.7-flash",
+    "gemini-flash-latest"
+  ],
+  "intento": "2026-12-03T10:52:22+01:00",
+  "avisos": [
+    "Falta cupo gratuito de Gemini (gemini-3.7-flash, gemini-flash-latest): se reintenta más tarde."
+  ]
+}
