@@ -1,0 +1,124 @@
+{
+  "fecha": "2026-12-05",
+  "modo": "diario",
+  "cita": "Mateo 9, 35–10, 1. 6-8",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/05.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.5-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 96.4,
+  "imagenes": [
+    "dias/2026-12-05_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-05_e1.jpg",
+    "biblioteca/G08",
+    "dias/2026-12-05_e2.jpg",
+    "dias/2026-12-05_e3.jpg",
+    "biblioteca/D04",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R05",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "La mies es verdaderamente mucha, pero los obreros pocos.",
+  "reflexion": "Jesús mira con compasión nuestras heridas y cuenta contigo para llevar su alivio a quienes te rodean. ¿Te animas hoy a ser su instrumento de consuelo para los demás?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-05.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus stands on a grassy Galilean hill looking with deep tenderness and compassion upon a weary crowd resting under a warm sunny sky.",
+      "busqueda": "good shepherd",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus gestures gently towards a golden field of ripe wheat, talking heart to heart with his disciples under bright afternoon light.",
+      "busqueda": "wheat field harvest",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus lovingly blesses his twelve disciples, laying a hand on their shoulders as he sends them out into the countryside.",
+      "busqueda": "apostles sent forth",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "En aquel tiempo, y Jesús iba recorriendo todas las ciudades y villas, enseñando en sus sinagogas, predicando el Evangelio del reino de Dios, y curando toda dolencia y toda enfermedad. Y al ver aquellas gentes, se compadecía entrañablemente de ellas, porque estaban maltrechas y tendidas aquí y allá como ovejas sin pastor. Entonces dijo a sus discípulos: “La mies es verdaderamente mucha, pero los obreros pocos. Rogad, pues, al dueño de la mies que envíe operarios a su mies”. Después de esto, habiendo convocado a sus doce discípulos, les dio potestad para lanzar los espíritus inmundos y curar toda especie de dolencias y enfermedades. “Id más bien en busca de las ovejas perdidas de la casa de Israel; y predicad, diciendo: ‘Se acerca el reino de los cielos’. Y, en prueba de vuestra doctrina, curad enfermos, resucitad muertos, limpiad leprosos, lanzad demonios: dad gratuitamente lo que gratuitamente habéis recibido”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.34,
+      "texto": "En aquel tiempo, y Jesús iba recorriendo todas las ciudades y villas, enseñando en sus sinagogas, predicando el Evangelio del reino de Dios, y curando toda dolencia y toda enfermedad. Y al ver aquellas gentes, se compadecía entrañablemente de ellas, porque estaban maltrechas y tendidas aquí y allá como ovejas sin pastor. Entonces dijo a sus discípulos:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 37.04,
+      "texto": "“La mies es verdaderamente mucha, pero los obreros pocos. Rogad, pues, al dueño de la mies que envíe operarios a su mies”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 45.52,
+      "texto": "Después de esto, habiendo convocado a sus doce discípulos, les dio potestad para lanzar los espíritus inmundos y curar toda especie de dolencias y enfermedades."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 56.98,
+      "texto": "“Id más bien en busca de las ovejas perdidas de la casa de Israel; y predicad, diciendo: ‘Se acerca el reino de los cielos’. Y, en prueba de vuestra doctrina, curad enfermos, resucitad muertos, limpiad leprosos, lanzad demonios: dad gratuitamente lo que gratuitamente habéis recibido”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 76.48,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 79.34,
+      "texto": "Jesús mira con compasión nuestras heridas y cuenta contigo para llevar su alivio a quienes te rodean. ¿Te animas hoy a ser su instrumento de consuelo para los demás?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-03T09:28:05+01:00",
+  "estilo_imagenes": "acuarela",
+  "reparto_visual": [],
+  "run": "47063113204",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
