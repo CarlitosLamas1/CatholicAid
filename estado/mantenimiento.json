@@ -1,6 +1,10 @@
 {
-  "fecha": "2026-12-02",
-  "releases_borradas": [],
+  "fecha": "2026-12-03",
+  "releases_borradas": [
+    "pt-2026-11-30",
+    "en-2026-11-30",
+    "tiktok-2026-11-30"
+  ],
   "imagenes_archivadas": 0,
   "sobrantes": [],
   "fotogramas_borrados": 3,
