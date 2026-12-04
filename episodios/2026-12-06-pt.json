@@ -15,7 +15,7 @@
     "dias/2026-12-06_e1.jpg",
     "biblioteca/D10",
     "dias/2026-12-06_e2.jpg",
-    "biblioteca/D04",
+    "biblioteca/D01",
     "dias/2026-12-06_e3.jpg",
     "biblioteca/D02",
     "evangelistas/marcos.jpg",
@@ -108,23 +108,14 @@
       "reflexion": true
     }
   ],
-  "generado": "2026-12-04T09:44:35+01:00",
-  "run": "47298586100",
+  "generado": "2026-12-04T10:43:59+01:00",
+  "run": "47307540879",
   "idioma": "pt",
   "libro": "Marcos",
   "cita_es": "Marcos 1, 1-8",
   "frase_es": "Preparad el camino del Señor, hacedle rectas las sendas.",
   "reflexion_es": "El Señor quiere renovar hoy tu vida entera con su Espíritu. Abre tu corazón y allana cualquier obstáculo para que su gracia habite plenamente en ti.",
   "copiado_de": "2026-12-04T09:23:58+01:00",
-  "cupo_agotado": [
-    "gemini-3.8-flash"
-  ],
-  "reserva_pago": [
-    "gemini-3.8-flash"
-  ],
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview (pago)"
-  ],
   "sincronia": {
     "frases_oidas": 8,
     "frases_por_pausas": [],
@@ -136,6 +127,6 @@
     ],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
