@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-06",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-04T09:44:35+01:00",
+  "revisado": "2026-12-04T10:32:35+01:00",
+  "motivos": [],
+  "avisos": [
+    "Mientras se oye a João Batista (escenas 2-3) salen imágenes de biblioteca con Jesús (fotogramas 45 s y 69 s); son imágenes aprobadas, pero no encajan del todo con la escena.",
+    "La sincronía marca ok=false porque el corte del narrador no se pudo oír; el personaje se regrabó por fragmentos y los subtítulos del fotograma coinciden con el audio."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico al Figueiredo revisado (Marcos 1,1-8); unión de fragmentos = texto_evangelio",
+    "voces": "✅ Profeta (hombre) y Batista correctos, el narrador cuenta; Jesús no habla en la lectura",
+    "frase_clave": "✅ «Preparem o caminho do Senhor, endireitem as suas veredas.» literal, se entiende sola, mismo pasaje que el español",
+    "reflexion": "✅ Portugués de Brasil, 'você', 30 palabras, doctrinal",
+    "tecnica": "✅ 88,6 s, -13,9 LUFS",
+    "audio": "✅ fragmentos largos 10,4–15,0 c/s; más lento 'Palavra da Salvação.' 7,3 c/s en 2,7 s (normal); más rápido 15,0 c/s",
+    "imagenes": "⚠️ Imágenes del día devocionales y coherentes; en dos tramos del Batista aparece Jesús (biblioteca)",
+    "metadatos": "✅ Fecha, cita y evangelista (Marcos) coherentes; subtítulos karaoke"
+  },
+  "idioma": "pt"
+}
