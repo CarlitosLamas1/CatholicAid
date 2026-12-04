@@ -37,10 +37,13 @@
       "por": "claude"
     },
     "UgyDWsJDhsvHzXHh_ct4AaABAg": {
-      "tipo": "pendiente",
+      "tipo": "responder",
       "publicado": "2026-12-04T18:54:57+00:00",
       "desde": "2026-12-04T20:33:04.839466+01:00",
-      "listo": "2026-12-04T19:57:57+00:00"
+      "listo": "2026-12-04T19:57:57+00:00",
+      "motivo": "alabanza sencilla",
+      "respuesta": "Gloria a Él, y qué buen Evangelio el de hoy: «Según vuestra fe, así os sea hecho». Que tu confianza no se apague. ¡Bendiciones!",
+      "por": "claude"
     }
   },
   "respondidos": [
@@ -58,7 +61,8 @@
     "Ugzm_pc9AN2VUXvEezx4AaABAg",
     "Ugwo6VGEKw-onyf7-CN4AaABAg",
     "UgxcjwIzBEJQodO3PpJ4AaABAg",
-    "UgwnOgd3fV6J3P75a9N4AaABAg"
+    "UgwnOgd3fV6J3P75a9N4AaABAg",
+    "UgyDWsJDhsvHzXHh_ct4AaABAg"
   ],
   "recientes": [
     "Gracias por estar ahí cada día. Que la Palabra de Jesús te acompañe y te bendiga.",
@@ -75,10 +79,11 @@
     "Dios sea bendito. Nos alegra mucho que el Evangelio de cada día te acompañe, ¡sigue con nosotros! 🙏",
     "¡Qué buena respuesta! Confiar en Dios nos da paz incluso en los días difíciles. Que Él te bendiga.",
     "Qué bonito saberlo. Esa confianza es el mejor refugio, también en los días difíciles. ¡Dios te bendiga!",
-    "Gracias a ti por acompañarnos. Que Dios Padre te bendiga hoy y siempre. ¡Hasta mañana con el Evangelio!"
+    "Gracias a ti por acompañarnos. Que Dios Padre te bendiga hoy y siempre. ¡Hasta mañana con el Evangelio!",
+    "Gloria a Él, y qué buen Evangelio el de hoy: «Según vuestra fe, así os sea hecho». Que tu confianza no se apague. ¡Bendiciones!"
   ],
   "dia": "2026-12-04",
-  "hoy": 0,
-  "ultima": "2026-12-02T01:27:53.650801+01:00",
-  "proxima": "2026-12-02T04:14:53.650826+01:00"
+  "hoy": 1,
+  "ultima": "2026-12-04T21:51:15.001412+01:00",
+  "proxima": "2026-12-04T23:41:15.001429+01:00"
 }
