@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-05",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-04T09:19:22+01:00",
+  "revisado": "2026-12-04T09:32:57+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico al evangelio (Mt 9:35–10:1, 6-8)",
+    "voces": "✅ Jesús y narrador correctos",
+    "frase_clave": "✅ literal de Jesús, 6 palabras, se entiende sola",
+    "reflexion": "✅ 26 palabras, cálida y correcta",
+    "tecnica": "✅ 89,9 s; -13,9 LUFS",
+    "audio": "✅ más lento 10,2 car/s (último fragmento largo); más rápido 15,6 car/s",
+    "imagenes": "✅ reutilizadas del español, devocionales y coherentes; subtítulos legibles",
+    "metadatos": "✅ título, cita y gancho 3,3 s correctos"
+  }
+}
