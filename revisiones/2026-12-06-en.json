@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-06",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-04T11:07:52+01:00",
+  "revisado": "2026-12-04T11:32:52+01:00",
+  "motivos": [],
+  "avisos": [
+    "Mientras se oye al Bautista salen imágenes de biblioteca con Jesús (fotograma del minuto 1:05 en inglés; 0:45 y 1:09 en portugués); están aprobadas pero no encajan del todo con la escena."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a la WEB Catholic (Marcos 1,1-8); unión de fragmentos = texto_evangelio",
+    "voces": "✅ Profeta (hombre) y Bautista correctos; Jesús no habla en la lectura",
+    "frase_clave": "✅ «Make ready the way of the Lord! Make his paths straight!» literal, 11 palabras, mismo pasaje que el español",
+    "reflexion": "✅ Inglés americano, 27 palabras, doctrinal",
+    "tecnica": "✅ 84,1 s, -13,9 LUFS",
+    "audio": "✅ fragmentos largos 12,0–15,9 c/s; más lento «The Gospel of the Lord.» 7,8 c/s en 3 s (normal)",
+    "imagenes": "⚠️ Imágenes del día coherentes; en un tramo del Bautista aparece Jesús (biblioteca)",
+    "metadatos": "✅ Fecha, cita y evangelista (Marcos) coherentes; gancho 4,8 s; karaoke"
+  },
+  "idioma": "en"
+}
