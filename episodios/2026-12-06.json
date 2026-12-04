@@ -1,0 +1,120 @@
+{
+  "fecha": "2026-12-06",
+  "modo": "diario",
+  "cita": "Marcos 1, 1-8",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/06.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 6,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 90.1,
+  "imagenes": [
+    "dias/2026-12-06_e1.jpg",
+    "evangelistas/marcos.jpg",
+    "dias/2026-12-06_e1.jpg",
+    "biblioteca/D10",
+    "dias/2026-12-06_e2.jpg",
+    "biblioteca/D08",
+    "dias/2026-12-06_e3.jpg",
+    "biblioteca/D04",
+    "evangelistas/marcos.jpg",
+    "biblioteca/D10",
+    "evangelistas/marcos.jpg"
+  ],
+  "frase_clave": "Preparad el camino del Señor, hacedle rectas las sendas.",
+  "reflexion": "El Señor quiere renovar hoy tu vida entera con su Espíritu. Abre tu corazón y allana cualquier obstáculo para que su gracia habite plenamente en ti.",
+  "lufs": -13.9,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-06.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "A serene, sunlit Judean wilderness at dawn with gentle rays of light breaking over rocky hills, symbolizing the prophetic voice in the desert.",
+      "busqueda": "desert prophecy",
+      "personajes": []
+    },
+    {
+      "numero": 2,
+      "descripcion": "John the Baptist, clad in a camel hair garment with a leather belt, standing peacefully in the waters of the Jordan River while gently baptizing a person, surrounded by attentive crowds.",
+      "busqueda": "John Baptist Jordan",
+      "personajes": [
+        "bautista",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "John the Baptist standing on the riverbank, speaking with humble intensity and open hands to a gathered crowd of men and women who listen reverently.",
+      "busqueda": "John Baptist preaching",
+      "personajes": [
+        "bautista",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Marcos.",
+  "texto_evangelio": "Principio del Evangelio de Jesucristo, Hijo de Dios. Conforme a lo que se halla escrito en el profeta Isaías: “He aquí que envío yo mi ángel ante tu presencia, el cual irá delante de ti preparándote el camino. Esta es la voz del que clama en el desierto: Preparad el camino del Señor, hacedle rectas las sendas”. Estaba Juan en el desierto bautizando y predicando el bautismo de penitencia para la remisión de los pecados. Y acudía a él todo el país de Judea y todas las gentes de Jerusalén; y, confesando sus pecados, recibían de su mano el bautismo en el río Jordán. Andaba Juan vestido con un saco de pelos de camello, y traía un ceñidor de cuero a la cintura, sustentándose de langostas y miel silvestre. Y predicaba, diciendo: “En pos de mí viene uno que es más poderoso que yo, ante el cual no soy digno ni de postrarme para desatar la correa de sus sandalias. Yo os he bautizado con agua, pero él os bautizará con el Espíritu Santo”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Lectura del santo evangelio según san Marcos."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.76,
+      "texto": "Principio del Evangelio de Jesucristo, Hijo de Dios. Conforme a lo que se halla escrito en el profeta Isaías: “He aquí que envío yo mi ángel ante tu presencia, el cual irá delante de ti preparándote el camino. Esta es la voz del que clama en el desierto: Preparad el camino del Señor, hacedle rectas las sendas”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 29.8,
+      "texto": "Estaba Juan en el desierto bautizando y predicando el bautismo de penitencia para la remisión de los pecados. Y acudía a él todo el país de Judea y todas las gentes de Jerusalén; y, confesando sus pecados, recibían de su mano el bautismo en el río Jordán. Andaba Juan vestido con un saco de pelos de camello, y traía un ceñidor de cuero a la cintura, sustentándose de langostas y miel silvestre. Y predicaba, diciendo:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 3,
+      "inicio": 56.97,
+      "texto": "“En pos de mí viene uno que es más poderoso que yo, ante el cual no soy digno ni de postrarme para desatar la correa de sus sandalias. Yo os he bautizado con agua, pero él os bautizará con el Espíritu Santo”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 74.9,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 77.41,
+      "texto": "El Señor quiere renovar hoy tu vida entera con su Espíritu. Abre tu corazón y allana cualquier obstáculo para que su gracia habite plenamente en ti.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-04T09:23:58+01:00",
+  "estilo_imagenes": "acuarela",
+  "reparto_visual": [],
+  "run": "47294162147",
+  "cupo_agotado": [
+    "gemini-3.7-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.7-flash"
+  ],
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 6,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
