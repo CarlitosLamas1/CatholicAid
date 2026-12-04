@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-06",
+  "modo": "diario",
+  "cita": "Mark 1:1-8",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/06.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 8,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 84.1,
+  "imagenes": [
+    "dias/2026-12-06_e1.jpg",
+    "evangelistas/marcos.jpg",
+    "dias/2026-12-06_e1.jpg",
+    "biblioteca/D10",
+    "dias/2026-12-06_e2.jpg",
+    "dias/2026-12-06_e3.jpg",
+    "biblioteca/D05",
+    "evangelistas/marcos.jpg",
+    "biblioteca/D10",
+    "evangelistas/marcos.jpg"
+  ],
+  "frase_clave": "Make ready the way of the Lord! Make his paths straight!",
+  "reflexion": "The Lord wants to renew your whole life with his Spirit today. Open your heart and clear any obstacle so his grace may dwell fully in you.",
+  "lufs": -13.9,
+  "gancho_segundos": 4.8,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-06-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "A serene, sunlit Judean wilderness at dawn with gentle rays of light breaking over rocky hills, symbolizing the prophetic voice in the desert.",
+      "busqueda": "judean wilderness dawn",
+      "personajes": []
+    },
+    {
+      "numero": 2,
+      "descripcion": "John the Baptist, clad in a camel hair garment with a leather belt, standing peacefully in the waters of the Jordan River while gently baptizing a person, surrounded by attentive crowds.",
+      "busqueda": "jordan river baptism",
+      "personajes": [
+        "bautista",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "John the Baptist standing on the riverbank, speaking with humble intensity and open hands to a gathered crowd of men and women who listen reverently.",
+      "busqueda": "john the baptist",
+      "personajes": [
+        "bautista",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Mark.",
+  "texto_evangelio": "The beginning of the Good News of Jesus Christ, the Son of God. As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you: the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’” John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins. All the country of Judea and all those of Jerusalem went out to him. They were baptized by him in the Jordan river, confessing their sins. John was clothed with camel’s hair and a leather belt around his waist. He ate locusts and wild honey. He preached, saying, “After me comes he who is mightier than I, the strap of whose sandals I am not worthy to stoop down and loosen. I baptized you in water, but he will baptize you in the Holy Spirit.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.4,
+      "texto": "A reading from the holy Gospel according to Mark."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.43,
+      "texto": "The beginning of the Good News of Jesus Christ, the Son of God. As it is written in the prophets,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 16.05,
+      "texto": "“Behold, I send my messenger before your face, who will prepare your way before you: the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 29.25,
+      "texto": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins. All the country of Judea and all those of Jerusalem went out to him. They were baptized by him in the Jordan river, confessing their sins."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 44.44,
+      "texto": "John was clothed with camel’s hair and a leather belt around his waist. He ate locusts and wild honey. He preached, saying,"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 3,
+      "inicio": 53.21,
+      "texto": "“After me comes he who is mightier than I, the strap of whose sandals I am not worthy to stoop down and loosen. I baptized you in water, but he will baptize you in the Holy Spirit.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 68.33,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 71.28,
+      "texto": "The Lord wants to renew your whole life with his Spirit today. Open your heart and clear any obstacle so his grace may dwell fully in you.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-04T11:07:52+01:00",
+  "run": "47309150507",
+  "idioma": "en",
+  "libro": "Marcos",
+  "cita_es": "Marcos 1, 1-8",
+  "frase_es": "Preparad el camino del Señor, hacedle rectas las sendas.",
+  "reflexion_es": "El Señor quiere renovar hoy tu vida entera con su Espíritu. Abre tu corazón y allana cualquier obstáculo para que su gracia habite plenamente en ti.",
+  "copiado_de": "2026-12-04T09:23:58+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 8,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
