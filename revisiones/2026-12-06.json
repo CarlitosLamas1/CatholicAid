@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-06",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-04T09:23:58+01:00",
+  "revisado": "2026-12-04T09:32:42+01:00",
+  "motivos": [],
+  "avisos": [
+    "Mientras habla Juan el Bautista sale un retrato de Jesús y antes un pan partido (imágenes de biblioteca): no encajan del todo con la escena, pero no impiden publicar."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico al evangelio y cita Marcos 1, 1-8 coincide con citas.json",
+    "voces": "✅ narrador y bautista correctos; no hay palabras de Jesús",
+    "frase_clave": "✅ literal (cita de Isaías en el texto), 9 palabras, se entiende sola",
+    "reflexion": "✅ 26 palabras, cálida y doctrinalmente correcta",
+    "tecnica": "✅ 90,1 s; -13,9 LUFS",
+    "audio": "✅ más lento: fragmento 3 (11,6 car/s, 17,9 s); más rápido: fragmento 2 (15,4 car/s)",
+    "imagenes": "⚠️ las pintadas del día (e1-e3) son devocionales y coherentes; en biblioteca, retrato de Jesús y pan partido no encajan con Juan el Bautista",
+    "metadatos": "✅ Marcos, fecha y cita coherentes"
+  }
+}
