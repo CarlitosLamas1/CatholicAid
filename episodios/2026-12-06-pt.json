@@ -1,0 +1,140 @@
+{
+  "fecha": "2026-12-06",
+  "modo": "diario",
+  "cita": "Marcos 1,1-8",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/06.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 8,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 88.6,
+  "imagenes": [
+    "dias/2026-12-06_e1.jpg",
+    "evangelistas/marcos.jpg",
+    "dias/2026-12-06_e1.jpg",
+    "biblioteca/D10",
+    "dias/2026-12-06_e2.jpg",
+    "biblioteca/D04",
+    "dias/2026-12-06_e3.jpg",
+    "biblioteca/D02",
+    "evangelistas/marcos.jpg",
+    "biblioteca/D10",
+    "evangelistas/marcos.jpg"
+  ],
+  "frase_clave": "Preparem o caminho do Senhor, endireitem as suas veredas.",
+  "reflexion": "O Senhor quer renovar hoje toda a sua vida com o seu Espírito. Abra o seu coração e aplane qualquer obstáculo para que a sua graça habite plenamente em você.",
+  "lufs": -13.9,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-06-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "A serene, sunlit Judean wilderness at dawn with gentle rays of light breaking over rocky hills, symbolizing the prophetic voice in the desert.",
+      "busqueda": "Judean wilderness",
+      "personajes": []
+    },
+    {
+      "numero": 2,
+      "descripcion": "John the Baptist, clad in a camel hair garment with a leather belt, standing peacefully in the waters of the Jordan River while gently baptizing a person, surrounded by attentive crowds.",
+      "busqueda": "John baptizing Jordan",
+      "personajes": [
+        "bautista",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "John the Baptist standing on the riverbank, speaking with humble intensity and open hands to a gathered crowd of men and women who listen reverently.",
+      "busqueda": "John Baptist preaching",
+      "personajes": [
+        "bautista",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Marcos.",
+  "texto_evangelio": "Início do Evangelho de Jesus Cristo, Filho de Deus. Conforme está escrito no profeta Isaías: “Eis que envio o meu mensageiro à tua frente, que preparará o teu caminho. Voz de quem clama no deserto: ‘Preparem o caminho do Senhor, endireitem as suas veredas’”. João estava no deserto, batizando e pregando um batismo de conversão para o perdão dos pecados. Toda a região da Judeia e todos os moradores de Jerusalém iam até ele e eram batizados por ele no rio Jordão, confessando os seus pecados. João se vestia de pelos de camelo, trazia um cinto de couro em volta da cintura e comia gafanhotos e mel silvestre. E pregava, dizendo: “Depois de mim vem aquele que é mais forte do que eu, diante do qual não sou digno de me abaixar para desamarrar a correia das suas sandálias. Eu batizei vocês com água, mas ele os batizará com o Espírito Santo”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Marcos."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.87,
+      "texto": "Início do Evangelho de Jesus Cristo, Filho de Deus. Conforme está escrito no profeta Isaías:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 16.35,
+      "texto": "“Eis que envio o meu mensageiro à tua frente, que preparará o teu caminho. Voz de quem clama no deserto: ‘Preparem o caminho do Senhor, endireitem as suas veredas’”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 27.34,
+      "texto": "João estava no deserto, batizando e pregando um batismo de conversão para o perdão dos pecados. Toda a região da Judeia e todos os moradores de Jerusalém iam até ele e eram batizados por ele no rio Jordão, confessando os seus pecados. João se vestia de pelos de camelo, trazia um cinto de couro em volta da cintura e comia gafanhotos e mel silvestre."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 51.39,
+      "texto": "E pregava, dizendo:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 3,
+      "inicio": 53.25,
+      "texto": "“Depois de mim vem aquele que é mais forte do que eu, diante do qual não sou digno de me abaixar para desamarrar a correia das suas sandálias. Eu batizei vocês com água, mas ele os batizará com o Espírito Santo”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 70.76,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 73.49,
+      "texto": "O Senhor quer renovar hoje toda a sua vida com o seu Espírito. Abra o seu coração e aplane qualquer obstáculo para que a sua graça habite plenamente em você.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-04T09:44:35+01:00",
+  "run": "47298586100",
+  "idioma": "pt",
+  "libro": "Marcos",
+  "cita_es": "Marcos 1, 1-8",
+  "frase_es": "Preparad el camino del Señor, hacedle rectas las sendas.",
+  "reflexion_es": "El Señor quiere renovar hoy tu vida entera con su Espíritu. Abre tu corazón y allana cualquier obstáculo para que su gracia habite plenamente en ti.",
+  "copiado_de": "2026-12-04T09:23:58+01:00",
+  "cupo_agotado": [
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 8,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [
+      "narrador"
+    ],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
