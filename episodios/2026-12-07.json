@@ -162,12 +162,20 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "rehechos": 1,
   "cupo_agotado": [
     "gemini-2.5-flash-preview-tts"
   ],
   "reserva_pago": [
     "gemini-2.5-flash-preview-tts"
-  ]
+  ],
+  "youtube": {
+    "id": "oUOJ29Ij4NU",
+    "url": "https://youtu.be/oUOJ29Ij4NU",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-07T06:30:00Z"
+  }
 }
