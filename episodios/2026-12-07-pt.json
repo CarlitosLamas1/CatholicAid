@@ -1,0 +1,166 @@
+{
+  "fecha": "2026-12-07",
+  "modo": "diario",
+  "cita": "Lucas 5,17-26",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/07.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 13,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 134.0,
+  "imagenes": [
+    "dias/2026-12-07_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-07_e1.jpg",
+    "biblioteca/D01",
+    "biblioteca/D02",
+    "dias/2026-12-07_e2.jpg",
+    "biblioteca/D04",
+    "biblioteca/D06",
+    "dias/2026-12-07_e3.jpg",
+    "biblioteca/D10",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R01",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Homem, os seus pecados estão perdoados.",
+  "reflexion": "Jesus conhece as suas paralisias mais profundas e quer curar o seu coração com o perdão. Aproxime-se hoje dele com confiança e deixe-se renovar pela sua graça.",
+  "lufs": -14.0,
+  "gancho_segundos": 3.3,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-07-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside a crowded Galilean home, Jesus looks up with tenderness as a paralytic man on a wooden stretcher is lowered through an opening in the roof.",
+      "busqueda": "paralytic lowered roof",
+      "personajes": [
+        "jesus",
+        "hombre",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus speaks with calm authority and piercing insight to the seated scribes and Pharisees, who murmur among themselves with critical expressions.",
+      "busqueda": "Jesus Pharisees scribes",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The healed man joyfully stands tall carrying his bedroll on his shoulder, praising God with open arms amid an astonished crowd.",
+      "busqueda": "paralytic healed walks",
+      "personajes": [
+        "hombre",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Certo dia, Jesus estava ensinando. Estavam ali sentados também fariseus e doutores da Lei, que tinham vindo de todas as aldeias da Galileia, da Judeia e de Jerusalém; e o poder do Senhor estava com ele para curar. E eis que uns homens traziam numa cama um homem que estava paralítico, e procuravam levá-lo para dentro da casa e colocá-lo diante de Jesus. Não encontrando por onde introduzi-lo, por causa da multidão, subiram ao telhado e, pelas telhas, desceram-no com a cama no meio de todos, diante de Jesus. Vendo a fé que eles tinham, Jesus disse: “Homem, os seus pecados estão perdoados”. Então os escribas e os fariseus começaram a pensar: “Quem é este que diz blasfêmias? Quem pode perdoar pecados, senão somente Deus?” Jesus, percebendo os pensamentos deles, respondeu: “Por que vocês pensam assim em seus corações? O que é mais fácil dizer: ‘Os seus pecados estão perdoados’, ou dizer: ‘Levante-se e ande’? Pois bem, para que vocês saibam que o Filho do Homem tem poder na terra de perdoar pecados”, disse ao paralítico: “Eu digo a você: levante-se, pegue a sua cama e vá para casa”. No mesmo instante, ele se levantou diante deles, pegou a cama em que estava deitado e foi para casa, glorificando a Deus. Todos ficaram admirados e glorificavam a Deus; e, cheios de temor, diziam: “Hoje vimos coisas maravilhosas!”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.9,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.17,
+      "texto": "Certo dia, Jesus estava ensinando. Estavam ali sentados também fariseus e doutores da Lei, que tinham vindo de todas as aldeias da Galileia, da Judeia e de Jerusalém; e o poder do Senhor estava com ele para curar. E eis que uns homens traziam numa cama um homem que estava paralítico, e procuravam levá-lo para dentro da casa e colocá-lo diante de Jesus. Não encontrando por onde introduzi-lo, por causa da multidão, subiram ao telhado e, pelas telhas, desceram-no com a cama no meio de todos, diante de Jesus. Vendo a fé que eles tinham, Jesus disse:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 47.37,
+      "texto": "“Homem, os seus pecados estão perdoados”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 51.81,
+      "texto": "Então os escribas e os fariseus começaram a pensar:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 56.54,
+      "texto": "“Quem é este que diz blasfêmias? Quem pode perdoar pecados, senão somente Deus?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 63.21,
+      "texto": "Jesus, percebendo os pensamentos deles, respondeu:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 67.78,
+      "texto": "“Por que vocês pensam assim em seus corações? O que é mais fácil dizer: ‘Os seus pecados estão perdoados’, ou dizer: ‘Levante-se e ande’? Pois bem, para que vocês saibam que o Filho do Homem tem poder na terra de perdoar pecados”,"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 84.79,
+      "texto": "disse ao paralítico:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 89.0,
+      "texto": "“Eu digo a você: levante-se, pegue a sua cama e vá para casa”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 95.1,
+      "texto": "No mesmo instante, ele se levantou diante deles, pegou a cama em que estava deitado e foi para casa, glorificando a Deus. Todos ficaram admirados e glorificavam a Deus; e, cheios de temor, diziam:"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 3,
+      "inicio": 110.35,
+      "texto": "“Hoje vimos coisas maravilhosas!”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 114.02,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 117.05,
+      "texto": "Jesus conhece as suas paralisias mais profundas e quer curar o seu coração com o perdão. Aproxime-se hoje dele com confiança e deixe-se renovar pela sua graça.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-05T11:49:21+01:00",
+  "run": "47509960091",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 5, 17-26",
+  "frase_es": "Hombre, tus pecados te son perdonados.",
+  "reflexion_es": "Jesús conoce tus parálisis más profundas y quiere sanar tu corazón con su perdón. Acércate hoy a Él con confianza y déjate renovar por su gracia.",
+  "copiado_de": "2026-12-05T11:19:22+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 13,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
