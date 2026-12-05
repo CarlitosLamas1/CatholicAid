@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-07",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-05T11:49:21+01:00",
+  "revisado": "2026-12-05T12:32:38+01:00",
+  "idioma": "pt",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ Idéntico a Figueiredo revisado, Lucas 5,17-26",
+    "voces": "✅ Jesús, fariseos y multitud correctos",
+    "frase_clave": "✅ Literal, de Jesús, se entiende sola (igual que el español)",
+    "reflexion": "✅ Portugués de Brasil, 28 palabras, «você»",
+    "tecnica": "✅ 134 s, -14.0 LUFS",
+    "audio": "✅ Más lento: 4,8 c/s en fragmento corto de 4 s (normal); más rápido 14,4 c/s",
+    "imagenes": "✅ Reutilizadas del español, coherentes; hoja de fotogramas legible",
+    "metadatos": "✅ Cita y evangelista coherentes"
+  }
+}
