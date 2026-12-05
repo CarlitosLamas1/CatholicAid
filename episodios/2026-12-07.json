@@ -8,25 +8,24 @@
   "voces": "gemini",
   "peticiones_voz": 13,
   "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
-  "duracion_s": 119.8,
+  "duracion_s": 113.4,
   "imagenes": [
     "dias/2026-12-07_e1.jpg",
     "evangelistas/lucas.jpg",
     "dias/2026-12-07_e1.jpg",
-    "biblioteca/D10",
-    "biblioteca/D08",
-    "dias/2026-12-07_e2.jpg",
-    "biblioteca/D07",
-    "dias/2026-12-07_e3.jpg",
     "biblioteca/D01",
+    "biblioteca/D10",
+    "dias/2026-12-07_e2.jpg",
+    "biblioteca/D06",
+    "dias/2026-12-07_e3.jpg",
+    "biblioteca/D04",
     "evangelistas/lucas.jpg",
-    "biblioteca/R01",
     "biblioteca/R01",
     "evangelistas/lucas.jpg"
   ],
   "frase_clave": "Hombre, tus pecados te son perdonados.",
-  "reflexion": "Jesús conoce tus parálisis interiores y quiere sanar tu alma con su perdón. Acércate a Él con fe y confía en su infinita misericordia. ¿Te dejas levantar hoy por su gracia?",
-  "lufs": -14.0,
+  "reflexion": "Jesús conoce tus parálisis interiores y quiere sanar tu alma con su perdón. Acércate hoy a Él con confianza; ¿te dejas levantar por su gracia?",
+  "lufs": -13.9,
   "gancho_segundos": 3.3,
   "subtitulos_karaoke": true,
   "miniatura": "miniatura.jpg",
@@ -34,32 +33,30 @@
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "Inside a crowded rustic room, shafts of bright sunlight stream down as friends lower the paralytic on a cot before Jesus, who looks upon him with deep tenderness.",
-      "busqueda": "paralytic lowered roof",
+      "descripcion": "Inside a crowded rustic room, rays of sunlight pour through an opening in the roof as four friends lower a paralytic man on a stretcher right before Jesus, who looks upon him with profound tenderness.",
+      "busqueda": "paralytic healed roof",
       "personajes": [
         "jesus",
-        "hombre",
         "fariseos",
         "multitud"
       ]
     },
     {
       "numero": 2,
-      "descripcion": "Jesus speaks with quiet majesty toward murmuring scribes and Pharisees in fine robes, while the paralytic listens with hopeful eyes from his mat.",
-      "busqueda": "Pharisees questioning Jesus",
+      "descripcion": "Jesus turns with calm authority toward the frowning Pharisees dressed in rich robes, discerning their inward questioning while the sick man lies peacefully at His feet.",
+      "busqueda": "Jesus Pharisees murmuring",
       "personajes": [
         "jesus",
-        "fariseos",
-        "hombre"
+        "fariseos"
       ]
     },
     {
       "numero": 3,
-      "descripcion": "The paralytic joyfully stands upright holding his rolled mat on his shoulder, praising God with raised arms before the astonished crowd and a smiling Jesus.",
-      "busqueda": "healed paralytic walking",
+      "descripcion": "The once-paralytic man stands fully restored, joyfully carrying his mat rolled up under his arm as the surrounding crowd raises their hands in awe and thanksgiving to God.",
+      "busqueda": "paralytic walks away",
       "personajes": [
         "jesus",
-        "hombre",
+        "fariseos",
         "multitud"
       ]
     }
@@ -76,78 +73,78 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 7.89,
+      "inicio": 7.82,
       "texto": "En aquel tiempo, un día estaba Jesús sentado enseñando, y estaban también sentados allí varios fariseos y doctores de la ley, que habían venido de todas las aldeas de Galilea, de Judea y de Jerusalén para observarle; y la fuerza del Señor se manifestaba en sanar a los enfermos. Y he aquí que unos hombres traían en una camilla a un paralítico, y buscaban el modo de entrarlo en la casa y ponerlo delante de Jesús. Pero no hallando por dónde introducirlo a causa del gentío, subieron al terrado y, abierto el techo, lo descolgaron con la camilla en medio, delante de Jesús. Viendo él la fe de ellos, dijo:"
     },
     {
       "personaje": "jesus",
       "escena": 1,
-      "inicio": 44.83,
+      "inicio": 45.91,
       "texto": "“Hombre, tus pecados te son perdonados.”"
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 48.06,
+      "inicio": 49.54,
       "texto": "Entonces los escribas y fariseos empezaron a pensar mal, diciéndose:"
     },
     {
       "personaje": "fariseos",
       "escena": 2,
-      "inicio": 53.44,
+      "inicio": 54.07,
       "texto": "“¿Quién es este que dice blasfemias? ¿Quién puede perdonar pecados, sino solo Dios?”"
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 59.29,
+      "inicio": 59.38,
       "texto": "Pero Jesús, conociendo sus pensamientos, les respondió:"
     },
     {
       "personaje": "jesus",
       "escena": 2,
-      "inicio": 63.23,
+      "inicio": 62.98,
       "texto": "“¿Qué andáis razonando en vuestros corazones? ¿Qué es más fácil, decir: ‘Tus pecados te son perdonados’, o decir: ‘Levántate y anda’? Pues para que sepáis que el Hijo del hombre tiene potestad en la tierra para perdonar pecados”,"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 76.6,
+      "inicio": 77.24,
       "texto": "dijo al paralítico:"
     },
     {
       "personaje": "jesus",
       "escena": 3,
-      "inicio": 78.11,
+      "inicio": 78.79,
       "texto": "“Yo te lo mando: levántate, toma tu camilla y vete a tu casa.”"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 82.75,
+      "inicio": 83.72,
       "texto": "Y levantándose al punto a la vista de todos, tomó la camilla en que yacía y se fue a su casa dando gloria a Dios. Todos quedaron asombrados y glorificaban a Dios; y llenos de temor decían:"
     },
     {
       "personaje": "multitud",
       "escena": 3,
-      "inicio": 95.16,
+      "inicio": 95.63,
       "texto": "“Hoy hemos visto cosas maravillosas.”"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 98.12,
+      "inicio": 98.42,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 100.64,
-      "texto": "Jesús conoce tus parálisis interiores y quiere sanar tu alma con su perdón. Acércate a Él con fe y confía en su infinita misericordia. ¿Te dejas levantar hoy por su gracia?",
+      "inicio": 100.89,
+      "texto": "Jesús conoce tus parálisis interiores y quiere sanar tu alma con su perdón. Acércate hoy a Él con confianza; ¿te dejas levantar por su gracia?",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-05T09:36:55+01:00",
+  "generado": "2026-12-05T10:59:34+01:00",
   "estilo_imagenes": "oleo",
   "reparto_visual": [
     {
@@ -155,21 +152,17 @@
       "aspecto": "A thin Jewish man in his early thirties with shoulder-length wavy brown hair, a short beard, hopeful dark eyes, wearing an off-white linen tunic."
     }
   ],
-  "run": "47497104732",
+  "run": "47504829034",
   "modelos_voz": [
     "gemini-2.5-flash-preview-tts"
   ],
   "sincronia": {
     "frases_oidas": 13,
     "frases_por_pausas": [],
-    "cortes_sin_oir": [
-      "narrador"
-    ],
-    "regrabados_por_bordes": [
-      "narrador"
-    ],
-    "ok": false
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
