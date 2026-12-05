@@ -1,14 +1,5 @@
 {
   "vistos": {
-    "UgxcjwIzBEJQodO3PpJ4AaABAg": {
-      "tipo": "responder",
-      "publicado": "2026-11-25T02:44:53+00:00",
-      "desde": "2026-11-25T04:03:26.517097+01:00",
-      "listo": "2026-11-25T05:00:53+00:00",
-      "motivo": "testimonio de fe sencillo",
-      "respuesta": "Qué bonito saberlo. Esa confianza es el mejor refugio, también en los días difíciles. ¡Dios te bendiga!",
-      "por": "claude"
-    },
     "UgwA9OcilQuT5VrSrmV4AaABAg": {
       "tipo": "ignorar",
       "publicado": "2026-11-29T06:41:16+00:00",
@@ -46,10 +37,13 @@
       "por": "claude"
     },
     "UgzYEdCUBNQnYJkvhPJ4AaABAg": {
-      "tipo": "pendiente",
+      "tipo": "ignorar",
       "publicado": "2026-12-05T01:24:39+00:00",
       "desde": "2026-12-05T02:33:01.407809+01:00",
-      "listo": "2026-12-05T04:06:39+00:00"
+      "listo": "2026-12-05T04:06:39+00:00",
+      "motivo": "Solo «Amén», sin más",
+      "respuesta": "",
+      "por": "claude"
     }
   },
   "respondidos": [
