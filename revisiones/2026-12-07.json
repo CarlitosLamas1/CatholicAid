@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-07",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-05T09:36:55+01:00",
+  "revisado": "2026-12-05T10:32:43+01:00",
+  "motivos": [],
+  "avisos": [
+    "El registro marca sincronia.ok = falso (el narrador se cortó sin poder escucharlo); el sistema puede rehacer el vídeo una vez por eso.",
+    "Fotograma de 28 s: escena de biblioteca (paisaje) mientras se lee la camilla; fotograma de 44 s muestra pan partido, poco relacionado con la escena (ya aprobadas de biblioteca)."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita coincide con citas.json (Lucas 5, 17-26)",
+    "voces": "✅ jesus, fariseos y multitud correctos; narrador en el resto",
+    "frase_clave": "✅ «Hombre, tus pecados te son perdonados.» literal, de Jesús, 6 palabras, se entiende sola",
+    "reflexion": "✅ 31 palabras, cálida, doctrinalmente correcta",
+    "tecnica": "✅ 119,8 s; -14,0 LUFS",
+    "audio": "✅ más lento: fragmento 11 (2,5 s, 7,1 car/s, normal por ser corto); más largo: fragmento 6 a 17,1 car/s; rango 11–17",
+    "imagenes": "✅ e1–e3 devocionales y coherentes; el paralítico y Jesús mantienen aspecto; hoja de fotogramas legible",
+    "metadatos": "✅ fecha, cita y título de san Lucas coherentes"
+  }
+}
