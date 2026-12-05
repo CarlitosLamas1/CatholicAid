@@ -142,5 +142,10 @@
     "publishAt": "2026-12-05T06:30:00Z",
     "miniatura": "ok",
     "miniatura_shorts": "ok"
+  },
+  "tiktok": {
+    "publish_id": "v_pub_file~v2-1.7715703584255395862",
+    "estado": "PUBLISH_COMPLETE",
+    "privacidad": "SELF_ONLY"
   }
 }
