@@ -27,3 +27,4 @@ no se publica (`texto_figueiredo` lo comprueba).
 - 14/11/2026 (revisor portugués): Lucas 19,11-28; 19,41-48; 21,1-11; Mateo 12,46-50; 25,31-46 (lecturas del 18 al 24/11).
 - 21/11/2026 (revisor diario): Lucas 21,12-36; 10,21-24; Marcos 13,33-37; Mateo 4,18-22 (lecturas del 25/11 al 1/12; el OCR de Lucas 21,12-36 faltaba: redactado desde la Vulgata/Figueiredo; conviene repasarlo).
 - 28/11/2026 (revisor portugués): Mateo 15,29-37; 7,21.24-27; 9,27-31; 9,35–10,1.6-8; Marcos 1,1-8; Lucas 5,17-26; 1,26-38 (lecturas del 2 al 8/12). Ojo: Mateo 10,6 abre comillas porque la lectura del 5/12 salta del 10,1 al 10,6; si otro día se lee 10,5-6 seguidos, revisar las comillas.
+- 05/12/2026 (revisor portugués): Mateo 11,11-19; 11,28-30; 17,10-13; 21,23-32; Juan 1,6-8.19-28 (lecturas del 9 al 15/12; Juan 1,7 y 1,20 tenían notas del OCR mezcladas: redactados desde la Vulgata/Figueiredo).
