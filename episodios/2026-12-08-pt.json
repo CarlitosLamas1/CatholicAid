@@ -173,6 +173,14 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "pendiente",
-  "rehechos": 1
+  "revision": "ok",
+  "rehechos": 1,
+  "youtube": {
+    "id": "KTMyN3PAGao",
+    "url": "https://youtu.be/KTMyN3PAGao",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-08T06:30:00Z"
+  }
 }
