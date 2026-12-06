@@ -1,0 +1,177 @@
+{
+  "fecha": "2026-12-08",
+  "modo": "diario",
+  "cita": "Lucas 1, 26-38",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/08.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 15,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 127.9,
+  "imagenes": [
+    "dias/2026-12-08_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-08_e1.jpg",
+    "biblioteca/D04",
+    "biblioteca/D03",
+    "dias/2026-12-08_e2.jpg",
+    "biblioteca/D07",
+    "dias/2026-12-08_e3.jpg",
+    "biblioteca/D09",
+    "biblioteca/D05",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R02",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "He aquí la esclava del Señor; hágase en mí según tu palabra.",
+  "reflexion": "Como la Virgen María, confía plenamente en los planes de Dios para tu vida. ¿Te animas hoy a decirle que sí con todo tu corazón?",
+  "lufs": -13.9,
+  "gancho_segundos": 5.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-08.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Archangel Gabriel appears gently in a modest room in Nazareth, raising his hand in heavenly salutation toward young Mary who turns with serene surprise.",
+      "busqueda": "annunciation",
+      "personajes": [
+        "maria",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Gabriel speaks tenderly to Mary with an expression of divine peace, while she listens with deep wonder and gentle contemplation.",
+      "busqueda": "angel Gabriel Mary",
+      "personajes": [
+        "maria",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Mary bows her head with hands crossed over her chest in total surrender and humility as a soft heavenly glow bathes the peaceful room.",
+      "busqueda": "Mary fiat",
+      "personajes": [
+        "maria"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, al sexto mes, envió Dios al ángel Gabriel a Nazaret, ciudad de Galilea, a una virgen desposada con un hombre de la casa de David, llamado José; el nombre de la virgen era María. Y entrando el ángel donde ella estaba, le dijo: “Dios te salve, llena de gracia, el Señor está contigo; bendita tú eres entre las mujeres.” Al oír estas palabras, ella se turbó y se puso a considerar qué significaría tal saludo. Pero el ángel le dijo: “No temas, María, porque has hallado gracia ante Dios. Sabe que concebirás en tu seno y darás a luz un hijo, a quien pondrás por nombre Jesús. Este será grande y será llamado Hijo del Altísimo; el Señor Dios le dará el trono de su padre David y reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin.” María dijo al ángel: “¿Cómo será esto, pues no conozco varón?” El ángel le respondió: “El Espíritu Santo descenderá sobre ti y el poder del Altísimo te cubrirá con su sombra; por eso el fruto santo que nacerá de ti será llamado Hijo de Dios. Y ahí tienes a tu pariente Isabel, que en su vejez ha concebido también un hijo; y la que se decía estéril está ya en su sexto mes, porque para Dios nada es imposible.” Entonces dijo María: “He aquí la esclava del Señor; hágase en mí según tu palabra.” Y el ángel se retiró de su presencia.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.6,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.26,
+      "texto": "En aquel tiempo, al sexto mes, envió Dios al ángel Gabriel a Nazaret, ciudad de Galilea, a una virgen desposada con un hombre de la casa de David, llamado José; el nombre de la virgen era María. Y entrando el ángel donde ella estaba, le dijo:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 27.53,
+      "texto": "“Dios te salve, llena de gracia, el Señor está contigo; bendita tú eres entre las mujeres.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 36.47,
+      "texto": "Al oír estas palabras, ella se turbó y se puso a considerar qué significaría tal saludo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 42.62,
+      "texto": "Pero el ángel le dijo:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 44.28,
+      "texto": "“No temas, María, porque has hallado gracia ante Dios. Sabe que concebirás en tu seno y darás a luz un hijo, a quien pondrás por nombre Jesús. Este será grande y será llamado Hijo del Altísimo; el Señor Dios le dará el trono de su padre David y reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 69.72,
+      "texto": "María dijo al ángel:"
+    },
+    {
+      "personaje": "maria",
+      "escena": 2,
+      "inicio": 71.48,
+      "texto": "“¿Cómo será esto, pues no conozco varón?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 74.55,
+      "texto": "El ángel le respondió:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 76.28,
+      "texto": "“El Espíritu Santo descenderá sobre ti y el poder del Altísimo te cubrirá con su sombra; por eso el fruto santo que nacerá de ti será llamado Hijo de Dios. Y ahí tienes a tu pariente Isabel, que en su vejez ha concebido también un hijo; y la que se decía estéril está ya en su sexto mes, porque para Dios nada es imposible.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 103.05,
+      "texto": "Entonces dijo María:"
+    },
+    {
+      "personaje": "maria",
+      "escena": 3,
+      "inicio": 104.92,
+      "texto": "“He aquí la esclava del Señor; hágase en mí según tu palabra.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 109.54,
+      "texto": "Y el ángel se retiró de su presencia."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 112.69,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 115.27,
+      "texto": "Como la Virgen María, confía plenamente en los planes de Dios para tu vida. ¿Te animas hoy a decirle que sí con todo tu corazón?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-06T09:27:19+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [
+    {
+      "nombre": "Archangel Gabriel",
+      "aspecto": "A youthful celestial messenger of graceful build, fair face with gentle features, soft curly golden hair, and large luminous feathered wings, wearing a flowing linen tunic of soft white and pale rose."
+    }
+  ],
+  "run": "47625893284",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 15,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
