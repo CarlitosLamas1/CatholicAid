@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-07",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-06T09:19:40+01:00",
+  "revisado": "2026-12-06T09:32:49+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ idéntico a WEB Lucas 5,17-26 (más «At that time,» inicial)",
+    "voces": "✅ Jesús, fariseos, multitud, narrador correctos",
+    "frase_clave": "✅ «Man, your sins are forgiven you.» literal de Jesús, coherente con el español",
+    "reflexion": "✅ coincide con la del español",
+    "tecnica": "✅ 121,2 s, -14,0 LUFS",
+    "audio": "✅ 7,8–15,1 c/s (normal)",
+    "imagenes": "✅ reutilizadas del español, coherentes, subtítulos legibles",
+    "metadatos": "✅ Luke 5:17-26"
+  },
+  "idioma": "en"
+}
