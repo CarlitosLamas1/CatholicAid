@@ -13,12 +13,12 @@
     "dias/2026-12-08_e1.jpg",
     "evangelistas/lucas.jpg",
     "dias/2026-12-08_e1.jpg",
-    "biblioteca/D09",
+    "biblioteca/D03",
     "biblioteca/D05",
     "dias/2026-12-08_e2.jpg",
-    "biblioteca/D02",
-    "biblioteca/D04",
     "biblioteca/D07",
+    "biblioteca/D08",
+    "biblioteca/D09",
     "dias/2026-12-08_e3.jpg",
     "evangelistas/lucas.jpg",
     "biblioteca/R02",
@@ -154,17 +154,14 @@
       "reflexion": true
     }
   ],
-  "generado": "2026-12-06T10:06:03+01:00",
-  "run": "47629338976",
+  "generado": "2026-12-06T10:52:27+01:00",
+  "run": "47633715492",
   "idioma": "pt",
   "libro": "Lucas",
   "cita_es": "Lucas 1, 26-38",
   "frase_es": "He aquí la esclava del Señor; hágase en mí según tu palabra.",
   "reflexion_es": "Como la Virgen María, confía plenamente en los planes de Dios para tu vida. ¿Te animas hoy a decirle que sí con todo tu corazón?",
   "copiado_de": "2026-12-06T09:27:19+01:00",
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview (pago)"
-  ],
   "sincronia": {
     "frases_oidas": 14,
     "frases_por_pausas": [
@@ -176,6 +173,6 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
