@@ -3,19 +3,19 @@
   "idiomas": {
     "es": {
       "videos": 7,
-      "visitas": 1879,
+      "visitas": 1901,
       "gustas": 108,
       "comentarios": 14,
       "mejor": {
         "fecha": "2026-12-01",
         "frase": "Mi Padre ha puesto todas las cosas en mis manos.",
-        "visitas": 920
+        "visitas": 921
       }
     },
     "en": {
       "videos": 7,
-      "visitas": 751,
-      "gustas": 51,
+      "visitas": 767,
+      "gustas": 53,
       "comentarios": 10,
       "mejor": {
         "fecha": "2026-11-29",
@@ -25,13 +25,13 @@
     },
     "pt": {
       "videos": 7,
-      "visitas": 1000,
+      "visitas": 1015,
       "gustas": 40,
       "comentarios": 8,
       "mejor": {
         "fecha": "2026-12-05",
         "frase": "De graça vocês receberam, de graça deem.",
-        "visitas": 215
+        "visitas": 217
       }
     }
   },
@@ -39,11 +39,11 @@
     "lados": {
       "3.0": {
         "n": 1,
-        "mediana": 172
+        "mediana": 174
       },
       "3.3": {
         "n": 3,
-        "mediana": 318
+        "mediana": 320
       },
       "3.6": {
         "n": 3,
@@ -59,15 +59,15 @@
       },
       "4.5": {
         "n": 2,
-        "mediana": 571
+        "mediana": 572
       },
       "4.8": {
         "n": 2,
-        "mediana": 294
+        "mediana": 298
       },
       "5.0": {
         "n": 1,
-        "mediana": 273
+        "mediana": 275
       }
     },
     "ganador": null

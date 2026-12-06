@@ -1,23 +1,4 @@
 {
   "fecha": "2026-12-06",
-  "problemas": [
-    {
-      "fecha": "2026-12-11",
-      "idioma": "es",
-      "cita": "Mateo 11, 16-19",
-      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
-    },
-    {
-      "fecha": "2026-12-12",
-      "idioma": "es",
-      "cita": "Mateo 17, 10-13",
-      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
-    },
-    {
-      "fecha": "2026-12-13",
-      "idioma": "es",
-      "cita": "Juan 1, 6-8. 19-28",
-      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
-    }
-  ]
+  "problemas": []
 }
