@@ -163,5 +163,13 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "youtube": {
+    "id": "PneJ3ybutyo",
+    "url": "https://youtu.be/PneJ3ybutyo",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-07T06:30:00Z"
+  }
 }
