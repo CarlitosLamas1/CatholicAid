@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-06",
+  "idioma": "es",
+  "dias": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "duracion_s": 568.0,
+  "titulo": "Evangelio de la semana · del 30 de noviembre al 6 de diciembre de 2026 | Las lecturas del día con va",
+  "capitulos": [
+    "0:00 Lunes 30 · Mateo 4, 18-22 · “Seguidme, y os haré pescadores de hombres”",
+    "1:10 Martes 1 · Lucas 10, 21-24 · “Mi Padre ha puesto todas las cosas en mis manos”",
+    "2:32 Miércoles 2 · Mateo 15, 29-37 · “Me da compasión esta gente”",
+    "4:10 Jueves 3 · Mateo 7, 21. 24-27 · “pero no fue destruida, porque estaba fundada sobre piedra”",
+    "5:26 Viernes 4 · Mateo 9, 27-31 · “Según vuestra fe, así os sea hecho”",
+    "6:31 Sábado 5 · Mateo 9, 35–10, 1. 6-8 · “dad gratuitamente lo que gratuitamente habéis recibido”",
+    "7:57 Domingo 6 · Marcos 1, 1-8 · “Preparad el camino del Señor, hacedle rectas las sendas”"
+  ],
+  "youtube": {
+    "id": "yMPU-9w2a7Y",
+    "url": "https://youtu.be/yMPU-9w2a7Y",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-06T19:00:00Z",
+    "lista": {
+      "id": "PLFAKOYIzVTzs",
+      "titulo": "Evangelio de la semana",
+      "url": "https://www.youtube.com/playlist?list=PLFAKOYIzVTzs"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}

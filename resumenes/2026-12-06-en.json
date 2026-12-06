@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-06",
+  "idioma": "en",
+  "dias": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "duracion_s": 576.6,
+  "titulo": "Gospel of the week · November 30 – December 6, 2026 | The daily Gospels read with several voices",
+  "capitulos": [
+    "0:00 Monday 30 · Matthew 4:18-22 · “Come after me, and I will make you fishers for men”",
+    "1:06 Tuesday 1 · Luke 10:21-24 · “All things have been delivered to me by my Father”",
+    "2:25 Wednesday 2 · Matthew 15:29-37 · “I have compassion on the multitude”",
+    "4:18 Thursday 3 · Matthew 7:21, 24-27 · “it didn’t fall, for it was founded on the rock”",
+    "5:33 Friday 4 · Matthew 9:27-31 · “According to your faith be it done to you”",
+    "6:45 Saturday 5 · Matthew 9:35–10:1, 6-8 · “Freely you received, so freely give”",
+    "8:12 Sunday 6 · Mark 1:1-8 · “Make ready the way of the Lord! Make his paths straight!”"
+  ],
+  "youtube": {
+    "id": "LUkPT04gmC4",
+    "url": "https://youtu.be/LUkPT04gmC4",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-06T19:00:00Z",
+    "lista": {
+      "id": "PLbecoA0yrObk",
+      "titulo": "Gospel of the week",
+      "url": "https://www.youtube.com/playlist?list=PLbecoA0yrObk"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}

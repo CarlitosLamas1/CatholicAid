@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-06",
+  "idioma": "pt",
+  "dias": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "duracion_s": 596.3,
+  "titulo": "Evangelho da semana · de 30 de novembro a 6 de dezembro de 2026 | Os Evangelhos do dia lidos com vár",
+  "capitulos": [
+    "0:00 Segunda 30 · Mateus 4,18-22 · “Venham atrás de mim, e eu farei de vocês pescadores de homens”",
+    "1:08 Terça 1 · Lucas 10,21-24 · “Todas as coisas me foram entregues por meu Pai”",
+    "2:21 Quarta 2 · Mateus 15,29-37 · “Tenho compaixão desta multidão”",
+    "4:21 Quinta 3 · Mateus 7,21.24-27 · “mas ela não caiu, porque estava fundada sobre a rocha”",
+    "5:45 Sexta 4 · Mateus 9,27-31 · “Que seja feito a vocês segundo a sua fé”",
+    "7:01 Sábado 5 · Mateus 9,35–10,1.6-8 · “De graça vocês receberam, de graça deem”",
+    "8:27 Domingo 6 · Marcos 1,1-8 · “Preparem o caminho do Senhor, endireitem as suas veredas”"
+  ],
+  "youtube": {
+    "id": "LDNkniSpOxY",
+    "url": "https://youtu.be/LDNkniSpOxY",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-06T19:00:00Z",
+    "lista": {
+      "id": "PLGk6WPBk7z_c",
+      "titulo": "Evangelho da semana",
+      "url": "https://www.youtube.com/playlist?list=PLGk6WPBk7z_c"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}
