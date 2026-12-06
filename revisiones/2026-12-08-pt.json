@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-12-08",
+  "ok": true,
+  "por": "revisor",
+  "idioma": "pt",
+  "generado": "2026-12-06T10:06:03+01:00",
+  "revisado": "2026-12-06T10:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave del portugués (palavras do anjo) no es la misma que la del español («He aquí la esclava del Señor…»): el sistema lo rehará solo si corresponde.",
+    "La sincronía de subtítulos queda marcada como no fiable (un corte del narrador sin oír): el sistema puede rehacerlo una vez.",
+    "Durante las palabras del ángel salen imágenes de Jesús de la biblioteca (mejorable, no grave)."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Idéntico a Figueiredo revisado, Lucas 1,26-38 (solo cambia la introducción «Naquele tempo,»).",
+    "voces": "✅ Ángel→hombre, María→maria, resto narrador.",
+    "frase_clave": "⚠️ Literal y se entiende sola, pero distinta de la del español.",
+    "reflexion": "✅ Portugués de Brasil, cálida, doctrinal.",
+    "tecnica": "✅ 130,3 s, -14 LUFS; sin audio anómalo (más lento 6,1 c/s en fragmento corto de 3,3 s; más rápido 14,4 c/s).",
+    "audio": "✅ 9–14 c/s en fragmentos largos.",
+    "imagenes": "⚠️ Escena 1 coherente (ángel y María); algunas de biblioteca con Jesús durante el ángel. Hoja de fotogramas legible.",
+    "metadatos": "✅ Lucas 1,26-38, título en portugués."
+  }
+}
