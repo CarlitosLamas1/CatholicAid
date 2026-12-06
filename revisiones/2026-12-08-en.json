@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-08",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-06T11:15:08+01:00",
+  "revisado": "2026-12-06T11:32:48+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave («For nothing spoken by God is impossible.») es del ángel, no de Jesús; la lectura no tiene palabras de Jesús y es literal del texto. No coincide con la del español (la de María), pero se entiende sola."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a la World English Bible (Lucas 1,26-38) más la introducción «At that time,»",
+    "voces": "✅ Gabriel (hombre), María y narrador correctos",
+    "frase_clave": "⚠️ Literal y se entiende sola, pero es del ángel",
+    "reflexion": "✅ Cálida, fiel a la doctrina, en inglés",
+    "tecnica": "✅ 127,4 s, LUFS -14,0",
+    "audio": "✅ Más lento: «Mary said,» 6,7 c/s (1,5 s, normal); más rápido: 16,0 c/s",
+    "imagenes": "✅ Imágenes del español, hoja de fotogramas legible y coherente",
+    "metadatos": "✅ Cita Luke 1:26-38, evangelista Lucas"
+  },
+  "idioma": "en"
+}
