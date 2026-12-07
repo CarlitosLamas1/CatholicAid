@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-09",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-07T09:26:38+01:00",
+  "revisado": "2026-12-07T09:32:39+01:00",
+  "motivos": [],
+  "avisos": [
+    "La sincronía de subtítulos no pudo comprobarse en el corte del narrador (sincronia.ok falso); el programa puede rehacer el vídeo una vez.",
+    "La frase clave empieza con «Porque», pero se entiende sola; no se pide cambiarla."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a texto_evangelio; cita Mateo 11, 28-30 coincide con citas.json",
+    "voces": "✅ Palabras de Jesús en jesus, narración en narrador",
+    "frase_clave": "✅ Literal, de Jesús, 9 palabras (⚠️ empieza con «Porque»)",
+    "reflexion": "✅ Cálida, 29 palabras, doctrinalmente correcta, ligada a la lectura",
+    "tecnica": "✅ 52,3 s, -13,9 LUFS",
+    "audio": "✅ Más lento: «Palabra del Señor» 6,0 c/s (3 s); más rápido: fragmento de Jesús 13,9 c/s",
+    "imagenes": "✅ Tres acuarelas devocionales coherentes; el trabajador y Jesús mantienen aspecto; fotogramas legibles",
+    "metadatos": "✅ Fecha, cita y evangelista (Mateo) coherentes"
+  }
+}
