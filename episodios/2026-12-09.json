@@ -1,0 +1,127 @@
+{
+  "fecha": "2026-12-09",
+  "modo": "diario",
+  "cita": "Mateo 11, 28-30",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/09.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 52.3,
+  "imagenes": [
+    "dias/2026-12-09_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-09_e1.jpg",
+    "dias/2026-12-09_e2.jpg",
+    "dias/2026-12-09_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R03",
+    "biblioteca/R03",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Porque suave es mi yugo y ligero mi peso.",
+  "reflexion": "Jesús conoce perfectamente tus cansancios y quiere regalarte su descanso. Acércate hoy a él en la oración y entrégale tus preocupaciones, ¿te animas a confiarle tus cargas?",
+  "lufs": -13.9,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-09.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus with a warm, compassionate look extends his welcoming hands toward a Weary Laborer carrying a heavy wooden burden along a sun-drenched dusty road.",
+      "busqueda": "Jesus comforting weary",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus sitting serenely among attentive townspeople in a peaceful green hillside, instructing them with gentle gestures and a humble heart.",
+      "busqueda": "Jesus teaching crowd",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus walking gracefully along a quiet flowering path in Galilee, holding a small lamb tenderly in his arms under soft golden sunlight.",
+      "busqueda": "Christ gentle shepherd",
+      "personajes": [
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "En aquel tiempo, dijo Jesús: “Venid a mí todos los que andáis agobiados con trabajos y cargas, que yo os aliviaré. Tomad mi yugo sobre vosotros y aprended de mí, que soy manso y humilde de corazón, y hallaréis el reposo para vuestras almas. Porque suave es mi yugo y ligero mi peso.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.13,
+      "texto": "En aquel tiempo, dijo Jesús:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 11.6,
+      "texto": "“Venid a mí todos los que andáis agobiados con trabajos y cargas, que yo os aliviaré."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 17.73,
+      "texto": "Tomad mi yugo sobre vosotros y aprended de mí, que soy manso y humilde de corazón, y hallaréis el reposo para vuestras almas."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 26.82,
+      "texto": "Porque suave es mi yugo y ligero mi peso.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 30.57,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 33.57,
+      "texto": "Jesús conoce perfectamente tus cansancios y quiere regalarte su descanso. Acércate hoy a él en la oración y entrégale tus preocupaciones, ¿te animas a confiarle tus cargas?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-07T09:26:38+01:00",
+  "estilo_imagenes": "acuarela",
+  "reparto_visual": [
+    {
+      "nombre": "Weary Laborer",
+      "aspecto": "A middle-aged man with a weathered face, short dark hair, wearing a dusty brown tunic and carrying a heavy bundle."
+    }
+  ],
+  "run": "47776851561",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
