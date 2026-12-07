@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-09",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-07T10:46:56+01:00",
+  "revisado": "2026-12-07T11:32:49+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a la WEB Catholic (Mateo 11,28-30) más «At that time,»",
+    "voces": "✅ Jesús y narrador correctos",
+    "frase_clave": "✅ Literal, de Jesús, se entiende sola y coincide con la del español",
+    "reflexion": "✅ Cálida, fiel a la doctrina, sin comillas",
+    "tecnica": "✅ 55,1 s, LUFS -13,9",
+    "audio": "✅ Más lento: «The Gospel of the Lord.» 7,1 c/s (3,2 s, normal); más rápido: 11,5 c/s",
+    "imagenes": "✅ Imágenes del español; fotogramas legibles",
+    "metadatos": "✅ Cita Mateo 11,28-30, evangelista san Mateo, karaoke activo"
+  },
+  "idioma": "en"
+}
