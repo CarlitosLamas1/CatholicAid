@@ -2,21 +2,20 @@
   "fecha": "2026-12-09",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-07T09:26:38+01:00",
-  "revisado": "2026-12-07T09:32:39+01:00",
+  "generado": "2026-12-07T09:52:57+01:00",
+  "revisado": "2026-12-07T10:40:00+01:00",
   "motivos": [],
   "avisos": [
-    "La sincronía de subtítulos no pudo comprobarse en el corte del narrador (sincronia.ok falso); el programa puede rehacer el vídeo una vez.",
-    "La frase clave empieza con «Porque», pero se entiende sola; no se pide cambiarla."
+    "Sincronía de subtítulos: el corte del narrador no se pudo comprobar escuchando (sincronia.ok falso); el vídeo ya se rehízo una vez."
   ],
   "puntos": {
-    "fidelidad": "✅ Texto idéntico a texto_evangelio; cita Mateo 11, 28-30 coincide con citas.json",
-    "voces": "✅ Palabras de Jesús en jesus, narración en narrador",
-    "frase_clave": "✅ Literal, de Jesús, 9 palabras (⚠️ empieza con «Porque»)",
-    "reflexion": "✅ Cálida, 29 palabras, doctrinalmente correcta, ligada a la lectura",
-    "tecnica": "✅ 52,3 s, -13,9 LUFS",
-    "audio": "✅ Más lento: «Palabra del Señor» 6,0 c/s (3 s); más rápido: fragmento de Jesús 13,9 c/s",
-    "imagenes": "✅ Tres acuarelas devocionales coherentes; el trabajador y Jesús mantienen aspecto; fotogramas legibles",
-    "metadatos": "✅ Fecha, cita y evangelista (Mateo) coherentes"
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Mateo 11, 28-30 coincide con citas.json",
+    "voces": "✅ Jesús dice sus palabras, narrador el resto",
+    "frase_clave": "✅ literal, de Jesús, 10 palabras, se entiende sola",
+    "reflexion": "✅ cálida, doctrinal, relacionada con la lectura",
+    "tecnica": "✅ 50,1 s, -13,7 LUFS",
+    "audio": "✅ más lento: «Palabra del Señor» 6,5 c/s (corto); más rápido: Jesús 14,1 c/s",
+    "imagenes": "✅ devocionales y coherentes (mismo Jesús; trabajador con su carga); fotogramas legibles",
+    "metadatos": "✅ título y cita de Mateo coherentes"
   }
 }
