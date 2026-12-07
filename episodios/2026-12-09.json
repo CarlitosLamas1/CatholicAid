@@ -4,11 +4,11 @@
   "cita": "Mateo 11, 28-30",
   "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/09.html",
   "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
-  "guion": "gemini-3.6-flash",
+  "guion": "gemini-3.7-flash",
   "voces": "gemini",
   "peticiones_voz": 7,
   "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
-  "duracion_s": 52.3,
+  "duracion_s": 50.1,
   "imagenes": [
     "dias/2026-12-09_e1.jpg",
     "evangelistas/mateo.jpg",
@@ -17,41 +17,39 @@
     "dias/2026-12-09_e3.jpg",
     "evangelistas/mateo.jpg",
     "biblioteca/R03",
-    "biblioteca/R03",
     "evangelistas/mateo.jpg"
   ],
-  "frase_clave": "Porque suave es mi yugo y ligero mi peso.",
-  "reflexion": "Jesús conoce perfectamente tus cansancios y quiere regalarte su descanso. Acércate hoy a él en la oración y entrégale tus preocupaciones, ¿te animas a confiarle tus cargas?",
-  "lufs": -13.9,
-  "gancho_segundos": 4.2,
+  "frase_clave": "aprended de mí, que soy manso y humilde de corazón",
+  "reflexion": "Cuando sientas que la vida te sobrepasa, no cargues con todo tú solo. Descansa en el Señor y déjate abrazar por su ternura; Él renueva tus fuerzas.",
+  "lufs": -13.7,
+  "gancho_segundos": 4.5,
   "subtitulos_karaoke": true,
   "miniatura": "miniatura.jpg",
   "fotogramas": "fotogramas/2026-12-09.jpg",
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "Jesus with a warm, compassionate look extends his welcoming hands toward a Weary Laborer carrying a heavy wooden burden along a sun-drenched dusty road.",
-      "busqueda": "Jesus comforting weary",
+      "descripcion": "Jesus stands outdoors under the warm Galilean sun, extending His hands with tender affection to welcome the weary.",
+      "busqueda": "Christ inviting",
       "personajes": [
-        "jesus",
-        "multitud"
+        "jesus"
       ]
     },
     {
       "numero": 2,
-      "descripcion": "Jesus sitting serenely among attentive townspeople in a peaceful green hillside, instructing them with gentle gestures and a humble heart.",
-      "busqueda": "Jesus teaching crowd",
+      "descripcion": "Jesus gestures gently toward His heart with an expression of profound meekness and loving humility, offering spiritual peace.",
+      "busqueda": "Sacred Heart",
       "personajes": [
-        "jesus",
-        "multitud"
+        "jesus"
       ]
     },
     {
       "numero": 3,
-      "descripcion": "Jesus walking gracefully along a quiet flowering path in Galilee, holding a small lamb tenderly in his arms under soft golden sunlight.",
-      "busqueda": "Christ gentle shepherd",
+      "descripcion": "Jesus tenderly comforts a kneeling man, placing His hand lovingly on his shoulder to relieve him of his burdens.",
+      "busqueda": "Christ comforting",
       "personajes": [
-        "jesus"
+        "jesus",
+        "hombre"
       ]
     }
   ],
@@ -61,48 +59,48 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 4.8,
+      "inicio": 5.1,
       "texto": "Lectura del santo evangelio según san Mateo."
     },
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 9.13,
+      "inicio": 9.81,
       "texto": "En aquel tiempo, dijo Jesús:"
     },
     {
       "personaje": "jesus",
       "escena": 1,
-      "inicio": 11.6,
+      "inicio": 12.38,
       "texto": "“Venid a mí todos los que andáis agobiados con trabajos y cargas, que yo os aliviaré."
     },
     {
       "personaje": "jesus",
       "escena": 2,
-      "inicio": 17.73,
+      "inicio": 18.81,
       "texto": "Tomad mi yugo sobre vosotros y aprended de mí, que soy manso y humilde de corazón, y hallaréis el reposo para vuestras almas."
     },
     {
       "personaje": "jesus",
       "escena": 3,
-      "inicio": 26.82,
+      "inicio": 27.66,
       "texto": "Porque suave es mi yugo y ligero mi peso.”"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 30.57,
+      "inicio": 31.4,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 33.57,
-      "texto": "Jesús conoce perfectamente tus cansancios y quiere regalarte su descanso. Acércate hoy a él en la oración y entrégale tus preocupaciones, ¿te animas a confiarle tus cargas?",
+      "inicio": 34.17,
+      "texto": "Cuando sientas que la vida te sobrepasa, no cargues con todo tú solo. Descansa en el Señor y déjate abrazar por su ternura; Él renueva tus fuerzas.",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-07T09:26:38+01:00",
+  "generado": "2026-12-07T09:52:57+01:00",
   "estilo_imagenes": "acuarela",
   "reparto_visual": [
     {
@@ -110,7 +108,7 @@
       "aspecto": "A middle-aged man with a weathered face, short dark hair, wearing a dusty brown tunic and carrying a heavy bundle."
     }
   ],
-  "run": "47776851561",
+  "run": "47781388216",
   "modelos_voz": [
     "gemini-2.5-flash-preview-tts"
   ],
@@ -123,6 +121,16 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "rechazada",
-  "rehechos": 1
+  "revision": "pendiente",
+  "rehechos": 1,
+  "cupo_agotado": [
+    "gemini-2.5-flash-preview-tts",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-2.5-flash-preview-tts",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash"
+  ]
 }
