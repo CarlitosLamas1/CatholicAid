@@ -4,11 +4,11 @@
   "cita": "Mateo 11, 11-15",
   "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/10.html",
   "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
-  "guion": "gemini-3.6-flash",
+  "guion": "gemini-3.7-flash",
   "voces": "gemini",
   "peticiones_voz": 7,
   "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
-  "duracion_s": 63.9,
+  "duracion_s": 67.4,
   "imagenes": [
     "dias/2026-12-10_e1.jpg",
     "evangelistas/mateo.jpg",
@@ -20,7 +20,7 @@
     "evangelistas/mateo.jpg"
   ],
   "frase_clave": "el reino de los cielos se alcanza con violencia",
-  "reflexion": "Entrar en el Reino de Dios exige valentía y esfuerzo diario para vencer nuestro propio egoísmo. ¿Te animas hoy a darlo todo por seguir a Jesús con obras concretas?",
+  "reflexion": "Entrar en el Reino exige la valentía de vencerte a ti mismo cada día por amor. ¿Estás dispuesto a esforzarte de verdad para dejar que Cristo reine en tu corazón?",
   "lufs": -13.9,
   "gancho_segundos": 4.2,
   "subtitulos_karaoke": true,
@@ -29,8 +29,8 @@
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "Jesus stands outdoors under a bright blue sky, speaking tenderly to a crowd of men and women gathered on a hillside.",
-      "busqueda": "Jesus teaching crowd",
+      "descripcion": "Jesus stands on a verdant Galilean hillside, speaking with serene majesty and affection to an attentive gathering of people.",
+      "busqueda": "Jesus preaching crowd",
       "personajes": [
         "jesus",
         "multitud"
@@ -38,16 +38,17 @@
     },
     {
       "numero": 2,
-      "descripcion": "John the Baptist stands by the Jordan river, dressed in simple garments, raising his hand preaching with passion and fervor under warm golden light.",
-      "busqueda": "John the Baptist",
+      "descripcion": "Jesus gestures toward the bright sky with fervent conviction, explaining the mystery of the kingdom of heaven to the listening multitude.",
+      "busqueda": "Jesus teaching disciples",
       "personajes": [
-        "bautista"
+        "jesus",
+        "multitud"
       ]
     },
     {
       "numero": 3,
-      "descripcion": "Jesus addresses the crowd directly with loving expression as rays of sunlight break through clouds over the peaceful landscape of Galilee.",
-      "busqueda": "Galilee landscape sunbeams",
+      "descripcion": "Jesus opens His arms tenderly toward the listeners, gazing into their eyes with profound love as He calls them to truly understand.",
+      "busqueda": "Christ blessing people",
       "personajes": [
         "jesus",
         "multitud"
@@ -66,49 +67,51 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 8.89,
+      "inicio": 9.42,
       "texto": "En aquel tiempo, dijo Jesús a las gentes:"
     },
     {
       "personaje": "jesus",
       "escena": 1,
-      "inicio": 12.07,
+      "inicio": 13.42,
       "texto": "“En verdad os digo que no ha surgido entre los nacidos de mujer nadie mayor que Juan el Bautista; sin embargo, el más pequeño en el reino de los cielos es mayor que él."
     },
     {
       "personaje": "jesus",
       "escena": 2,
-      "inicio": 23.3,
+      "inicio": 25.21,
       "texto": "Desde los días de Juan el Bautista hasta ahora, el reino de los cielos se alcanza con violencia, y los que se la hacen a sí mismos son los que lo arrebatan."
     },
     {
       "personaje": "jesus",
       "escena": 3,
-      "inicio": 32.71,
+      "inicio": 34.8,
       "texto": "Porque todos los Profetas y la Ley profetizaron hasta Juan; y, si queréis entenderlo, él es aquel Elías que había de venir. El que tenga oídos para entender, que entienda.”"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 46.8,
+      "inicio": 46.74,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 49.38,
-      "texto": "Entrar en el Reino de Dios exige valentía y esfuerzo diario para vencer nuestro propio egoísmo. ¿Te animas hoy a darlo todo por seguir a Jesús con obras concretas?",
+      "inicio": 49.51,
+      "texto": "Entrar en el Reino exige la valentía de vencerte a ti mismo cada día por amor. ¿Estás dispuesto a esforzarte de verdad para dejar que Cristo reine en tu corazón?",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-08T10:07:47+01:00",
+  "generado": "2026-12-08T10:54:45+01:00",
   "estilo_imagenes": "acuarela",
   "reparto_visual": [],
-  "run": "48023783962",
+  "run": "48030509530",
   "cupo_agotado": [
+    "gemini-3.7-flash",
     "gemini-3.8-flash"
   ],
   "reserva_pago": [
+    "gemini-3.7-flash",
     "gemini-3.8-flash"
   ],
   "modelos_voz": [
@@ -118,12 +121,12 @@
     "frases_oidas": 7,
     "frases_por_pausas": [],
     "cortes_sin_oir": [
-      "jesus"
+      "narrador"
     ],
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "repintar": [
     {
       "escena": 2,
