@@ -1,0 +1,130 @@
+{
+  "fecha": "2026-12-10",
+  "modo": "diario",
+  "cita": "Mateus 11,11-15",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/10.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 63.4,
+  "imagenes": [
+    "dias/2026-12-10_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-10_e1.jpg",
+    "dias/2026-12-10_e2.jpg",
+    "dias/2026-12-10_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R04",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Quem tem ouvidos para ouvir, ouça.",
+  "reflexion": "Entrar no Reino exige a coragem de vencer a si mesmo a cada dia por amor. Você está disposto a se esforçar de verdade para deixar Cristo reinar em seu coração?",
+  "lufs": -13.8,
+  "gancho_segundos": 3.3,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-10-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus stands on a verdant Galilean hillside, speaking with serene majesty and affection to an attentive gathering of people.",
+      "busqueda": "Jesus preaching crowd",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus gestures toward the bright sky with fervent conviction, explaining the mystery of the kingdom of heaven to the listening multitude.",
+      "busqueda": "Jesus speaking kingdom",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus opens His arms tenderly toward the listeners, gazing into their eyes with profound love as He calls them to truly understand.",
+      "busqueda": "Jesus open arms",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Naquele tempo, Jesus disse às multidões: “Em verdade eu digo a vocês: entre os nascidos de mulher não surgiu ninguém maior do que João Batista. No entanto, o menor no Reino dos Céus é maior do que ele. Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e são os violentos que o conquistam. Porque todos os profetas e a Lei profetizaram até João. E, se vocês quiserem compreender, ele é o Elias que há de vir. Quem tem ouvidos para ouvir, ouça”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.9,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.41,
+      "texto": "Naquele tempo, Jesus disse às multidões:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 13.17,
+      "texto": "“Em verdade eu digo a vocês: entre os nascidos de mulher não surgiu ninguém maior do que João Batista. No entanto, o menor no Reino dos Céus é maior do que ele."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 24.71,
+      "texto": "Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e são os violentos que o conquistam. Porque todos os profetas e a Lei profetizaram até João."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 36.09,
+      "texto": "E, se vocês quiserem compreender, ele é o Elias que há de vir. Quem tem ouvidos para ouvir, ouça”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 44.46,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 47.44,
+      "texto": "Entrar no Reino exige a coragem de vencer a si mesmo a cada dia por amor. Você está disposto a se esforçar de verdade para deixar Cristo reinar em seu coração?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-08T11:42:20+01:00",
+  "run": "48040843996",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 11, 11-15",
+  "frase_es": "el reino de los cielos se alcanza con violencia",
+  "reflexion_es": "Entrar en el Reino exige la valentía de vencerte a ti mismo cada día por amor. ¿Estás dispuesto a esforzarte de verdad para dejar que Cristo reine en tu corazón?",
+  "copiado_de": "2026-12-08T10:54:45+01:00",
+  "cupo_agotado": [
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
