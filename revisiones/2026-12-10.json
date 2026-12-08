@@ -2,21 +2,21 @@
   "fecha": "2026-12-10",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-08T10:07:47+01:00",
-  "revisado": "2026-12-08T10:32:27+01:00",
+  "generado": "2026-12-08T10:54:45+01:00",
+  "revisado": "2026-12-08T11:32:30+01:00",
   "motivos": [],
   "avisos": [
-    "La sincronía de subtítulos de Jesús no se pudo comprobar escuchando (sincronia.ok falso): el sistema puede rehacer el vídeo una vez por su cuenta.",
-    "En los fotogramas los subtítulos se leen bien; la imagen de la escena 2 (el Bautista) es correcta."
+    "La sincronía de subtítulos del narrador no se pudo comprobar escuchando (sincronia.ok falso); los fotogramas se ven bien.",
+    "La última pieza (reflexión) va a 9,0 caracteres/s, algo lenta pero normal."
   ],
   "puntos": {
-    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Mateo 11, 11-15 coincide con citas.json",
-    "voces": "✅ todo entre comillas es de Jesús; narrador correcto",
-    "frase_clave": "✅ literal, de Jesús, 8 palabras, se entiende sola",
-    "reflexion": "✅ doctrinalmente correcta, cálida, unas 30 palabras",
-    "tecnica": "✅ 63,9 s, -13,9 LUFS",
-    "audio": "✅ fragmento más lento 11,2 car/s (reflexión), más rápido 16,6 car/s",
-    "imagenes": "✅ e1-e3 devocionales, Jesús y Bautista coherentes, sin defectos",
-    "metadatos": "✅ título Mateo coherente con la cita"
+    "fidelidad": "✅ texto idéntico a texto_evangelio",
+    "voces": "✅ Jesús dice sus palabras, narrador el resto",
+    "frase_clave": "✅ literal, 8 palabras, de Jesús, se entiende sola",
+    "reflexion": "✅ doctrinal, cálida, ~30 palabras",
+    "tecnica": "✅ 67,4 s, -13,9 LUFS",
+    "audio": "✅ más lento 6,5 c/s (2,8 s, corto), más rápido 16,3 c/s",
+    "imagenes": "✅ coherentes, devocionales, sin deformidades",
+    "metadatos": "✅ Mateo 11,11-15, título de san Mateo"
   }
 }
