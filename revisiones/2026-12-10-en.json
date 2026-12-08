@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-10",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-08T11:48:31+01:00",
+  "revisado": "2026-12-08T12:32:32+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave en inglés (“the Kingdom of Heaven suffers violence”) corresponde a la del español."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio y a la versión revisada",
+    "voces": "✅ Jesús dice sus palabras, narrador el resto",
+    "frase_clave": "✅ literal, de Jesús",
+    "reflexion": "✅ doctrinal, cálida, corta",
+    "tecnica": "✅ 68,0 s, -14,0 LUFS",
+    "audio": "✅ más lento 7,5 c/s (frase corta con pausas), más rápido 13,9 c/s",
+    "imagenes": "✅ imágenes del español, coherentes; fotogramas legibles",
+    "metadatos": "✅ Matthew 11:11-15, título de san Mateo, gancho 3,3 s"
+  }
+}
