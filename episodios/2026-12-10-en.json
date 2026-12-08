@@ -1,0 +1,128 @@
+{
+  "fecha": "2026-12-10",
+  "modo": "diario",
+  "cita": "Matthew 11:11-15",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/10.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 68.0,
+  "imagenes": [
+    "dias/2026-12-10_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-10_e1.jpg",
+    "dias/2026-12-10_e2.jpg",
+    "dias/2026-12-10_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R04",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "the Kingdom of Heaven suffers violence",
+  "reflexion": "Entering the Kingdom requires the courage to overcome yourself every day out of love. Are you truly willing to make a real effort to let Christ reign in your heart?",
+  "lufs": -14.0,
+  "gancho_segundos": 3.3,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-10-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus stands on a verdant Galilean hillside, speaking with serene majesty and affection to an attentive gathering of people.",
+      "busqueda": "Jesus teaching crowd",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus gestures toward the bright sky with fervent conviction, explaining the mystery of the kingdom of heaven to the listening multitude.",
+      "busqueda": "Kingdom of Heaven",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus opens His arms tenderly toward the listeners, gazing into their eyes with profound love as He calls them to truly understand.",
+      "busqueda": "He who has ears",
+      "personajes": [
+        "jesus",
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Matthew.",
+  "texto_evangelio": "At that time, most certainly I tell you, among those who are born of women there has not arisen anyone greater than John the Baptizer; yet he who is least in the Kingdom of Heaven is greater than he. From the days of John the Baptizer until now, the Kingdom of Heaven suffers violence, and the violent take it by force. For all the prophets and the law prophesied until John. If you are willing to receive it, this is Elijah, who is to come. He who has ears to hear, let him hear.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.9,
+      "texto": "A reading from the holy Gospel according to Matthew."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.43,
+      "texto": "At that time,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 11.89,
+      "texto": "most certainly I tell you, among those who are born of women there has not arisen anyone greater than John the Baptizer; yet he who is least in the Kingdom of Heaven is greater than he."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 25.79,
+      "texto": "From the days of John the Baptizer until now, the Kingdom of Heaven suffers violence, and the violent take it by force. For all the prophets and the law prophesied until John."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 38.41,
+      "texto": "If you are willing to receive it, this is Elijah, who is to come. He who has ears to hear, let him hear."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 47.96,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 51.04,
+      "texto": "Entering the Kingdom requires the courage to overcome yourself every day out of love. Are you truly willing to make a real effort to let Christ reign in your heart?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-08T11:48:31+01:00",
+  "run": "48040839725",
+  "idioma": "en",
+  "libro": "Mateo",
+  "cita_es": "Mateo 11, 11-15",
+  "frase_es": "el reino de los cielos se alcanza con violencia",
+  "reflexion_es": "Entrar en el Reino exige la valentía de vencerte a ti mismo cada día por amor. ¿Estás dispuesto a esforzarte de verdad para dejar que Cristo reine en tu corazón?",
+  "copiado_de": "2026-12-08T10:54:45+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash",
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
