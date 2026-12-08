@@ -123,5 +123,13 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "repintar": [
+    {
+      "escena": 2,
+      "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): En los fotogramas los subtítulos se leen bien; la imagen de la escena 2 (el Bautista) es correcta."
+    }
+  ],
+  "repintados": 1,
+  "rehechos": 1
 }
