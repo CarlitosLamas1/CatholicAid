@@ -126,7 +126,7 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "repintar": [
     {
       "escena": 2,
@@ -134,5 +134,13 @@
     }
   ],
   "repintados": 1,
-  "rehechos": 1
+  "rehechos": 1,
+  "youtube": {
+    "id": "hVHjm17MT40",
+    "url": "https://youtu.be/hVHjm17MT40",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-10T06:30:00Z"
+  }
 }
