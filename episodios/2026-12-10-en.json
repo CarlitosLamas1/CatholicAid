@@ -145,5 +145,14 @@
     "miniatura": "ok",
     "subtitulos": "ok",
     "miniatura_shorts": "ok"
-  }
+  },
+  "instagram": {
+    "id": "17877792228639772",
+    "enlace": "https://www.instagram.com/reel/DgvxtG6hCk2/"
+  },
+  "facebook": {
+    "id": "1687635702770541",
+    "enlace": "https://www.facebook.com/reel/1687635702770541"
+  },
+  "instagram_historia": "18134643731313173"
 }
