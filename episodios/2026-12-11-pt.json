@@ -1,0 +1,120 @@
+{
+  "fecha": "2026-12-11",
+  "modo": "diario",
+  "cita": "Mateus 11,16-19",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/11.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.7-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 69.7,
+  "imagenes": [
+    "dias/2026-12-11_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-11_e1.jpg",
+    "biblioteca/D06",
+    "dias/2026-12-11_e2.jpg",
+    "dias/2026-12-11_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R05",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Mas a sabedoria foi justificada pelos seus filhos.",
+  "reflexion": "Às vezes caímos na queixa e fechamos o coração à graça. Você se abre hoje com humildade à sabedoria de Deus no que é simples?",
+  "lufs": -13.8,
+  "gancho_segundos": 3.9,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-11-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "In a sunny village square, a young flute boy sits on stone steps playing a wooden pipe while nearby companions sit stubbornly with folded arms.",
+      "busqueda": "children marketplace flute",
+      "personajes": []
+    },
+    {
+      "numero": 2,
+      "descripcion": "John the Baptist stands solitary and austere in the arid Judean wilderness, looking up toward heaven in deep prayer under the vast sky.",
+      "busqueda": "John Baptist wilderness",
+      "personajes": [
+        "bautista"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus sits warmly at a crowded dinner table inside a home, sharing bread and wine with a tax collector guest and other welcoming outcasts.",
+      "busqueda": "feast sinners Jesus",
+      "personajes": [
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Naquele tempo, Jesus disse às multidões: “Com quem vou comparar esta geração? É semelhante a crianças sentadas nas praças, que gritam aos seus companheiros: ‘Tocamos flauta para vocês, e vocês não dançaram; cantamos lamentações, e vocês não choraram’. Pois veio João, que não comia nem bebia, e dizem: ‘Ele tem um demônio’. Veio o Filho do Homem, que come e bebe, e dizem: ‘Eis aí um comilão e beberrão, amigo de cobradores de impostos e de pecadores’. Mas a sabedoria foi justificada pelos seus filhos”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.5,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.77,
+      "texto": "Naquele tempo, Jesus disse às multidões:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 14.97,
+      "texto": "“Com quem vou comparar esta geração? É semelhante a crianças sentadas nas praças, que gritam aos seus companheiros: ‘Tocamos flauta para vocês, e vocês não dançaram; cantamos lamentações, e vocês não choraram’."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 30.5,
+      "texto": "Pois veio João, que não comia nem bebia, e dizem: ‘Ele tem um demônio’."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 36.31,
+      "texto": "Veio o Filho do Homem, que come e bebe, e dizem: ‘Eis aí um comilão e beberrão, amigo de cobradores de impostos e de pecadores’. Mas a sabedoria foi justificada pelos seus filhos”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 50.47,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 53.77,
+      "texto": "Às vezes caímos na queixa e fechamos o coração à graça. Você se abre hoje com humildade à sabedoria de Deus no que é simples?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-09T09:57:56+01:00",
+  "run": "48263537489",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 11, 16-19",
+  "frase_es": "Pero la sabiduría de Dios queda justificada por sus hijos.",
+  "reflexion_es": "A veces caemos en la queja y cerramos el corazón a la gracia. ¿Te abres hoy con humildad a la sabiduría de Dios en lo sencillo?",
+  "copiado_de": "2026-12-09T09:18:28+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
