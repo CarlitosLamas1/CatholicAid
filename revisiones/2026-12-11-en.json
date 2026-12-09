@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-11",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-09T09:56:53+01:00",
+  "revisado": "2026-12-09T10:32:49+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio y a la versión de referencia (Mateo 11,16-19)",
+    "voces": "✅ Jesús dice sus palabras (incluidas las citas dentro del discurso), narrador el resto",
+    "frase_clave": "✅ literal, de Jesús, la misma que la del español",
+    "reflexion": "✅ doctrinal, cálida y corta",
+    "tecnica": "✅ 60.5 s, -13.9 LUFS",
+    "audio": "✅ más lento 7,4 c/s (fragmento corto con pausas), más rápido 15,0 c/s",
+    "imagenes": "✅ imágenes del español, coherentes; fotogramas legibles",
+    "metadatos": "✅ Mateo, gancho 3.6 s, karaoke activo"
+  }
+}
