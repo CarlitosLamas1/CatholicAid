@@ -2,21 +2,20 @@
   "fecha": "2026-12-12",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-10T09:18:55+01:00",
-  "revisado": "2026-12-10T09:32:38+01:00",
+  "generado": "2026-12-10T09:48:04+01:00",
+  "revisado": "2026-12-10T10:32:40+01:00",
   "motivos": [],
   "avisos": [
-    "La frase clave es literal y de Jesús, pero se entiende a medias sin conocer a Elías; no impide publicar.",
-    "La imagen de la escena 3 (Jesús abrazando a una persona) encaja poco con la lectura, pero es devocional y sin fallos graves."
+    "La reflexión es genérica (no menciona a Juan el Bautista), pero es cálida y ortodoxa."
   ],
   "puntos": {
     "fidelidad": "✅ texto idéntico al texto_evangelio",
-    "voces": "✅ discípulo/apóstol y Jesús bien repartidos",
-    "frase_clave": "⚠️ literal, de Jesús, 9 palabras; algo dependiente del contexto",
-    "reflexion": "✅ 26 palabras, cálida y ortodoxa",
-    "tecnica": "✅ 57,5 s, -13,8 LUFS",
-    "audio": "✅ más lento 7,0 car/s (Palabra del Señor, corto); más rápido 19,0 car/s (pregunta del apóstol, 3,1 s)",
-    "imagenes": "✅ acuarela coherente, mismos discípulos y Jesús; fotogramas legibles",
+    "voces": "✅ apóstol, Jesús y narrador bien repartidos",
+    "frase_clave": "✅ literal, de Jesús, 10 palabras, se entiende sola",
+    "reflexion": "✅ 27 palabras, cálida y ortodoxa (algo genérica)",
+    "tecnica": "✅ 60,0 s, -13,8 LUFS",
+    "audio": "✅ más lento 6,9 car/s (Palabra del Señor, 2,6 s, corto); más rápido 17,5 car/s (pregunta del apóstol, 3,4 s)",
+    "imagenes": "✅ acuarela coherente, mismos discípulos y Jesús en las 3 escenas; fotogramas legibles",
     "metadatos": "✅ cita Mateo 17,10-13 coincide con citas.json, título Mateo"
   }
 }
