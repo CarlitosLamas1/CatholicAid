@@ -1,0 +1,139 @@
+{
+  "fecha": "2026-12-12",
+  "modo": "diario",
+  "cita": "Mateus 17,10-13",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/12.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.7-flash",
+  "voces": "gemini",
+  "peticiones_voz": 8,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 60.4,
+  "imagenes": [
+    "dias/2026-12-12_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-12_e1.jpg",
+    "dias/2026-12-12_e2.jpg",
+    "biblioteca/D08",
+    "dias/2026-12-12_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/D10",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "o Filho do Homem vai sofrer nas mãos deles.",
+  "reflexion": "Às vezes Deus se faz presente e não sabemos reconhecê-lo. Abra hoje os olhos da alma: onde o Senhor está falando com você em meio à sua rotina?",
+  "lufs": -13.8,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-12-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "The disciples walk down a gentle sunlit mountain path alongside Jesus, looking up at Him with earnest curiosity and seeking understanding.",
+      "busqueda": "disciples questioning Jesus",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus pauses along the grassy hillside path, gently turning toward His disciples with a compassionate yet solemn gaze as He explains the scriptures.",
+      "busqueda": "Jesus teaching disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The disciples exchange quiet, illuminated glances of recognition and reverence on the luminous trail, realizing the deeper truth spoken by their Master.",
+      "busqueda": "disciples illuminated trail",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Naquele tempo, os discípulos perguntaram a Jesus: “Por que, então, os escribas dizem que Elias deve vir primeiro?” Ele respondeu: “Elias certamente virá e restaurará todas as coisas. Mas eu digo a vocês que Elias já veio, e eles não o reconheceram; ao contrário, fizeram com ele tudo o que quiseram. Assim também o Filho do Homem vai sofrer nas mãos deles”. Então os discípulos compreenderam que ele lhes falava de João Batista.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.06,
+      "texto": "Naquele tempo, os discípulos perguntaram a Jesus:"
+    },
+    {
+      "personaje": "apostol",
+      "escena": 1,
+      "inicio": 14.06,
+      "texto": "“Por que, então, os escribas dizem que Elias deve vir primeiro?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 17.75,
+      "texto": "Ele respondeu:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 19.5,
+      "texto": "“Elias certamente virá e restaurará todas as coisas. Mas eu digo a vocês que Elias já veio, e eles não o reconheceram; ao contrário, fizeram com ele tudo o que quiseram. Assim também o Filho do Homem vai sofrer nas mãos deles”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 36.55,
+      "texto": "Então os discípulos compreenderam que ele lhes falava de João Batista."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 42.22,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 45.45,
+      "texto": "Às vezes Deus se faz presente e não sabemos reconhecê-lo. Abra hoje os olhos da alma: onde o Senhor está falando com você em meio à sua rotina?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-10T10:50:23+01:00",
+  "run": "48517469037",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 17, 10-13",
+  "frase_es": "el Hijo del hombre va a padecer a manos de ellos.",
+  "reflexion_es": "A veces Dios se hace presente y no sabemos reconocerlo. Abre hoy los ojos del alma: ¿dónde te está hablando el Señor en medio de tu rutina?",
+  "copiado_de": "2026-12-10T09:48:04+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash",
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.7-flash",
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 8,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
