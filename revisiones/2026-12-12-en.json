@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-12",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-10T10:54:09+01:00",
+  "revisado": "2026-12-10T11:32:35+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ unión de fragmentos idéntica al texto del evangelio (Mt 17,10-13)",
+    "voces": "✅ apóstol, narrador y Jesús correctos; ‘Jesús’ dice toda la respuesta",
+    "frase_clave": "✅ literal, de Jesús, se entiende sola y coincide con la del español",
+    "reflexion": "✅ traducción fiel de la del español, tono cálido, sin política",
+    "tecnica": "✅ 60.1 s, -13.8 LUFS",
+    "audio": "✅ 10–17 c/s; más lento: reflexión 10,0 c/s (15,7 s); más rápido: 'Then the disciples…' etc. 16,8 c/s",
+    "imagenes": "✅ imágenes del español/biblioteca; fotogramas legibles y coherentes",
+    "metadatos": "✅ cita y fecha coherentes, gancho 4.8 s, karaoke activo"
+  }
+}
