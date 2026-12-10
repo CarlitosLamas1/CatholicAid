@@ -123,5 +123,15 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "repintar": [
+    {
+      "escena": 3,
+      "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): La imagen de la escena 3 (Jesús abrazando a una persona) encaja poco con la lectura, pero es devocional y sin fallos graves."
+    }
+  ],
+  "repintados": 1,
+  "frases_descartadas": [
+    "Ciertamente Elías ha de venir y restablecerá todas las cosas"
+  ]
 }
