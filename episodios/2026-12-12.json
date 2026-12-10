@@ -1,0 +1,127 @@
+{
+  "fecha": "2026-12-12",
+  "modo": "diario",
+  "cita": "Mateo 17, 10-13",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/12.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 8,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 57.5,
+  "imagenes": [
+    "dias/2026-12-12_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-12_e1.jpg",
+    "dias/2026-12-12_e2.jpg",
+    "biblioteca/D06",
+    "dias/2026-12-12_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/D10",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Ciertamente Elías ha de venir y restablecerá todas las cosas",
+  "reflexion": "A veces Dios pasa a nuestro lado en lo cotidiano y no nos damos cuenta. Abre hoy tu corazón para reconocer su amor en las personas que te rodean.",
+  "lufs": -13.8,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-12.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "On a sunlit mountain path, the disciples walk alongside Jesus, asking questions with curious and earnest expressions under a clear sky.",
+      "busqueda": "disciples question Jesus",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus pauses along the hillside trail, turning toward His followers with serene gravity and gentle hand gestures as He explains the scripture.",
+      "busqueda": "Christ teaching disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The disciples stand together in reverent silence, their faces reflecting sudden understanding and contemplation beside their Master.",
+      "busqueda": "apostles understanding Christ",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "En aquel tiempo, los discípulos le preguntaron: “¿Por qué dicen los escribas que Elías debe venir primero?” Él les respondió: “Ciertamente Elías ha de venir y restablecerá todas las cosas; pero yo os digo que Elías ya vino, y no lo reconocieron, sino que hicieron con él todo cuanto quisieron. Así también el Hijo del hombre va a padecer a manos de ellos”. Entonces entendieron los discípulos que les hablaba de Juan el Bautista.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.88,
+      "texto": "En aquel tiempo, los discípulos le preguntaron:"
+    },
+    {
+      "personaje": "apostol",
+      "escena": 1,
+      "inicio": 13.5,
+      "texto": "“¿Por qué dicen los escribas que Elías debe venir primero?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 16.6,
+      "texto": "Él les respondió:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 18.5,
+      "texto": "“Ciertamente Elías ha de venir y restablecerá todas las cosas; pero yo os digo que Elías ya vino, y no lo reconocieron, sino que hicieron con él todo cuanto quisieron. Así también el Hijo del hombre va a padecer a manos de ellos”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 36.02,
+      "texto": "Entonces entendieron los discípulos que les hablaba de Juan el Bautista."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 41.63,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 44.21,
+      "texto": "A veces Dios pasa a nuestro lado en lo cotidiano y no nos damos cuenta. Abre hoy tu corazón para reconocer su amor en las personas que te rodean.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-10T09:18:55+01:00",
+  "estilo_imagenes": "acuarela",
+  "reparto_visual": [],
+  "run": "48500974930",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 8,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
