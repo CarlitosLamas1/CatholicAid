@@ -4,34 +4,34 @@
   "cita": "Mateo 17, 10-13",
   "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/12.html",
   "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
-  "guion": "gemini-3.8-flash",
+  "guion": "gemini-3.7-flash",
   "voces": "gemini",
   "peticiones_voz": 8,
   "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
-  "duracion_s": 57.5,
+  "duracion_s": 60.0,
   "imagenes": [
     "dias/2026-12-12_e1.jpg",
     "evangelistas/mateo.jpg",
     "dias/2026-12-12_e1.jpg",
     "dias/2026-12-12_e2.jpg",
-    "biblioteca/D06",
+    "biblioteca/D04",
     "dias/2026-12-12_e3.jpg",
     "evangelistas/mateo.jpg",
     "biblioteca/D10",
     "evangelistas/mateo.jpg"
   ],
-  "frase_clave": "Ciertamente Elías ha de venir y restablecerá todas las cosas",
-  "reflexion": "A veces Dios pasa a nuestro lado en lo cotidiano y no nos damos cuenta. Abre hoy tu corazón para reconocer su amor en las personas que te rodean.",
+  "frase_clave": "el Hijo del hombre va a padecer a manos de ellos.",
+  "reflexion": "A veces Dios se hace presente y no sabemos reconocerlo. Abre hoy los ojos del alma: ¿dónde te está hablando el Señor en medio de tu rutina?",
   "lufs": -13.8,
-  "gancho_segundos": 4.5,
+  "gancho_segundos": 4.8,
   "subtitulos_karaoke": true,
   "miniatura": "miniatura.jpg",
   "fotogramas": "fotogramas/2026-12-12.jpg",
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "On a sunlit mountain path, the disciples walk alongside Jesus, asking questions with curious and earnest expressions under a clear sky.",
-      "busqueda": "disciples question Jesus",
+      "descripcion": "The disciples walk down a gentle sunlit mountain path alongside Jesus, looking up at Him with earnest curiosity and seeking understanding.",
+      "busqueda": "Christ disciples mountain",
       "personajes": [
         "jesus",
         "apostol"
@@ -39,7 +39,7 @@
     },
     {
       "numero": 2,
-      "descripcion": "Jesus pauses along the hillside trail, turning toward His followers with serene gravity and gentle hand gestures as He explains the scripture.",
+      "descripcion": "Jesus pauses along the grassy hillside path, gently turning toward His disciples with a compassionate yet solemn gaze as He explains the scriptures.",
       "busqueda": "Christ teaching disciples",
       "personajes": [
         "jesus",
@@ -48,7 +48,7 @@
     },
     {
       "numero": 3,
-      "descripcion": "The disciples stand together in reverent silence, their faces reflecting sudden understanding and contemplation beside their Master.",
+      "descripcion": "The disciples exchange quiet, illuminated glances of recognition and reverence on the luminous trail, realizing the deeper truth spoken by their Master.",
       "busqueda": "apostles understanding Christ",
       "personajes": [
         "jesus",
@@ -62,57 +62,57 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 5.1,
+      "inicio": 5.4,
       "texto": "Lectura del santo evangelio según san Mateo."
     },
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 9.88,
+      "inicio": 9.87,
       "texto": "En aquel tiempo, los discípulos le preguntaron:"
     },
     {
       "personaje": "apostol",
       "escena": 1,
-      "inicio": 13.5,
+      "inicio": 13.57,
       "texto": "“¿Por qué dicen los escribas que Elías debe venir primero?”"
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 16.6,
+      "inicio": 16.94,
       "texto": "Él les respondió:"
     },
     {
       "personaje": "jesus",
       "escena": 2,
-      "inicio": 18.5,
+      "inicio": 18.64,
       "texto": "“Ciertamente Elías ha de venir y restablecerá todas las cosas; pero yo os digo que Elías ya vino, y no lo reconocieron, sino que hicieron con él todo cuanto quisieron. Así también el Hijo del hombre va a padecer a manos de ellos”."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 36.02,
+      "inicio": 36.55,
       "texto": "Entonces entendieron los discípulos que les hablaba de Juan el Bautista."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 41.63,
+      "inicio": 41.93,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 44.21,
-      "texto": "A veces Dios pasa a nuestro lado en lo cotidiano y no nos damos cuenta. Abre hoy tu corazón para reconocer su amor en las personas que te rodean.",
+      "inicio": 44.52,
+      "texto": "A veces Dios se hace presente y no sabemos reconocerlo. Abre hoy los ojos del alma: ¿dónde te está hablando el Señor en medio de tu rutina?",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-10T09:18:55+01:00",
+  "generado": "2026-12-10T09:48:04+01:00",
   "estilo_imagenes": "acuarela",
   "reparto_visual": [],
-  "run": "48500974930",
+  "run": "48505676111",
   "modelos_voz": [
     "gemini-2.5-flash-preview-tts"
   ],
@@ -123,7 +123,7 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "repintar": [
     {
       "escena": 3,
