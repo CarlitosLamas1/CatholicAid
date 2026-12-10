@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-12",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-10T10:50:23+01:00",
+  "revisado": "2026-12-10T11:32:35+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ unión de fragmentos idéntica al texto del evangelio (Mt 17,10-13)",
+    "voces": "✅ apóstol, narrador y Jesús correctos; ‘Jesús’ dice toda la respuesta",
+    "frase_clave": "✅ literal, de Jesús, se entiende sola y coincide con la del español",
+    "reflexion": "✅ traducción fiel de la del español, tono cálido, sin política",
+    "tecnica": "✅ 60.4 s, -13.8 LUFS",
+    "audio": "✅ 8–17 c/s; más lento: reflexión 9,6 c/s (14,9 s); más rápido 17,3 c/s",
+    "imagenes": "✅ imágenes del español/biblioteca; fotogramas legibles y coherentes",
+    "metadatos": "✅ cita y fecha coherentes, gancho 4.2 s, karaoke activo"
+  }
+}
