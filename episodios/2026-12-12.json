@@ -123,7 +123,7 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "repintar": [
     {
       "escena": 3,
@@ -133,5 +133,13 @@
   "repintados": 1,
   "frases_descartadas": [
     "Ciertamente Elías ha de venir y restablecerá todas las cosas"
-  ]
+  ],
+  "youtube": {
+    "id": "aiW3EJQZ0C4",
+    "url": "https://youtu.be/aiW3EJQZ0C4",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-12T06:30:00Z"
+  }
 }
