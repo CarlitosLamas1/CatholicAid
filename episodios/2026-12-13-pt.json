@@ -1,0 +1,239 @@
+{
+  "fecha": "2026-12-13",
+  "modo": "diario",
+  "cita": "João 1,6-8.19-28",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/13.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 23,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 130.4,
+  "imagenes": [
+    "dias/2026-12-13_e1.jpg",
+    "evangelistas/juan.jpg",
+    "dias/2026-12-13_e1.jpg",
+    "biblioteca/D10",
+    "dias/2026-12-13_e2.jpg",
+    "biblioteca/D08",
+    "dias/2026-12-13_e3.jpg",
+    "biblioteca/D07",
+    "biblioteca/D06",
+    "evangelistas/juan.jpg",
+    "biblioteca/R01",
+    "evangelistas/juan.jpg"
+  ],
+  "frase_clave": "Endireitem o caminho do Senhor",
+  "reflexion": "João nos ensina que o verdadeiro protagonista é sempre Jesus. Abra hoje o seu coração e permita que Ele guie os seus passos. Você dá espaço a Ele na sua vida?",
+  "lufs": -14.0,
+  "gancho_segundos": 3.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-13-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "John the Baptist standing in the sunlit wilderness, looking up toward gentle rays of divine light with awe and quiet reverence.",
+      "busqueda": "John the Baptist",
+      "personajes": [
+        "bautista"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Priests and Levites in dignified robes questioning John the Baptist in the rugged desert, while John responds with serene humility.",
+      "busqueda": "Pharisees",
+      "personajes": [
+        "bautista",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "By the tranquil waters of the Jordan in Bethany, John the Baptist humbly points into the distance while speaking to the inquiring Pharisees.",
+      "busqueda": "Jordan River",
+      "personajes": [
+        "bautista",
+        "fariseos"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São João.",
+  "texto_evangelio": "Houve um homem enviado por Deus, que se chamava João. Ele veio como testemunha, para dar testemunho da luz, a fim de que todos acreditassem por meio dele. Ele não era a luz, mas veio para dar testemunho da luz. Este é o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para lhe perguntar: “Quem és tu?” Ele confessou e não negou; confessou: “Eu não sou o Cristo”. Perguntaram-lhe: “Quem és, então? És tu Elias?” Ele respondeu: “Não sou”. “És tu o profeta?” Ele respondeu: “Não”. Disseram-lhe então: “Quem és, afinal? Precisamos dar uma resposta aos que nos enviaram. Que dizes de ti mesmo?” Ele respondeu: “Eu sou a voz de quem clama no deserto: ‘Endireitem o caminho do Senhor’, como disse o profeta Isaías”. Os que tinham sido enviados eram fariseus. Eles lhe perguntaram: “Por que, então, batizas, se não és o Cristo, nem Elias, nem o profeta?” João respondeu: “Eu batizo com água, mas no meio de vocês está alguém que vocês não conhecem: aquele que vem depois de mim, de quem eu não sou digno de desamarrar a correia das sandálias”. Isso aconteceu em Betânia, do outro lado do Jordão, onde João estava batizando.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.6,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São João."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.76,
+      "texto": "Houve um homem enviado por Deus, que se chamava João. Ele veio como testemunha, para dar testemunho da luz, a fim de que todos acreditassem por meio dele. Ele não era a luz, mas veio para dar testemunho da luz. Este é o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para lhe perguntar:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 34.12,
+      "texto": "“Quem és tu?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 35.47,
+      "texto": "Ele confessou e não negou; confessou:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 2,
+      "inicio": 40.14,
+      "texto": "“Eu não sou o Cristo”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 42.92,
+      "texto": "Perguntaram-lhe:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 44.29,
+      "texto": "“Quem és, então? És tu Elias?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 47.71,
+      "texto": "Ele respondeu:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 2,
+      "inicio": 49.27,
+      "texto": "“Não sou”."
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 50.76,
+      "texto": "“És tu o profeta?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 52.55,
+      "texto": "Ele respondeu:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 2,
+      "inicio": 54.11,
+      "texto": "“Não”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 55.27,
+      "texto": "Disseram-lhe então:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 57.1,
+      "texto": "“Quem és, afinal? Precisamos dar uma resposta aos que nos enviaram. Que dizes de ti mesmo?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 63.66,
+      "texto": "Ele respondeu:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 3,
+      "inicio": 65.22,
+      "texto": "“Eu sou a voz de quem clama no deserto: ‘Endireitem o caminho do Senhor’, como disse o profeta Isaías”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 74.7,
+      "texto": "Os que tinham sido enviados eram fariseus. Eles lhe perguntaram:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 3,
+      "inicio": 80.26,
+      "texto": "“Por que, então, batizas, se não és o Cristo, nem Elias, nem o profeta?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 85.3,
+      "texto": "João respondeu:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 3,
+      "inicio": 86.93,
+      "texto": "“Eu batizo com água, mas no meio de vocês está alguém que vocês não conhecem: aquele que vem depois de mim, de quem eu não sou digno de desamarrar a correia das sandálias”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 102.06,
+      "texto": "Isso aconteceu em Betânia, do outro lado do Jordão, onde João estava batizando."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 109.35,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 112.5,
+      "texto": "João nos ensina que o verdadeiro protagonista é sempre Jesus. Abra hoje o seu coração e permita que Ele guie os seus passos. Você dá espaço a Ele na sua vida?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-11T12:00:31+01:00",
+  "run": "48764761423",
+  "idioma": "pt",
+  "libro": "Juan",
+  "cita_es": "Juan 1, 6-8. 19-28",
+  "frase_es": "Enderezad el camino del Señor",
+  "reflexion_es": "Juan nos enseña que el verdadero protagonista siempre es Jesús. Abre hoy tu corazón y permite que Él guíe cada uno de tus pasos. ¿Le haces sitio en tu vida?",
+  "copiado_de": "2026-12-11T11:21:38+01:00",
+  "cupo_agotado": [
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 18,
+    "frases_por_pausas": [
+      "Perguntaram-lhe:",
+      "“És tu o profeta?”",
+      "“Não”.",
+      "Disseram-lhe então:",
+      "João respondeu:"
+    ],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [
+      "fariseos"
+    ],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
