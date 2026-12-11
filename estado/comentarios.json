@@ -28,10 +28,13 @@
       "por": "claude"
     },
     "Ugx--bFErq_xMFrg0vh4AaABAg": {
-      "tipo": "pendiente",
+      "tipo": "ignorar",
       "publicado": "2026-12-11T19:19:52+00:00",
       "desde": "2026-12-11T20:32:54.681780+01:00",
-      "listo": "2026-12-11T23:00:52+00:00"
+      "listo": "2026-12-11T23:00:52+00:00",
+      "motivo": "solo «Amén» y emojis",
+      "respuesta": "",
+      "por": "claude"
     }
   },
   "respondidos": [
