@@ -1,0 +1,231 @@
+{
+  "fecha": "2026-12-13",
+  "modo": "diario",
+  "cita": "Juan 1, 6-8. 19-28",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/13.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 23,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 121.3,
+  "imagenes": [
+    "dias/2026-12-13_e1.jpg",
+    "evangelistas/juan.jpg",
+    "dias/2026-12-13_e1.jpg",
+    "biblioteca/D07",
+    "biblioteca/D10",
+    "dias/2026-12-13_e2.jpg",
+    "biblioteca/D08",
+    "dias/2026-12-13_e3.jpg",
+    "biblioteca/D04",
+    "evangelistas/juan.jpg",
+    "biblioteca/R01",
+    "evangelistas/juan.jpg"
+  ],
+  "frase_clave": "Enderezad el camino del Señor",
+  "reflexion": "Juan el Bautista nos enseña que la verdadera grandeza está en señalar a Cristo con humildad. ¿Le haces hoy sitio en tu vida para que sea Él quien brille?",
+  "lufs": -14.0,
+  "gancho_segundos": 3.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-13.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "John the Baptist stands humbly in the sunny wilderness near the Jordan river, facing the inquiring priests and Levites who arrive from Jerusalem.",
+      "busqueda": "John the Baptist",
+      "personajes": [
+        "bautista",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "John the Baptist gestures outward with fervent humility and conviction, answering the curious religious leaders under the open sky of the desert.",
+      "busqueda": "voice in desert",
+      "personajes": [
+        "bautista",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "By the tranquil banks of the river Jordan, John points gently toward the unseen Messiah, declaring his own unworthiness with deep reverence.",
+      "busqueda": "baptism Jordan river",
+      "personajes": [
+        "bautista",
+        "fariseos"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Juan.",
+  "texto_evangelio": "En aquel tiempo, hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz. Y este es el testimonio que dio Juan cuando los judíos le enviaron desde Jerusalén sacerdotes y levitas para preguntarle: “¿Tú quién eres?”. Él confesó la verdad y no la negó; confesó claramente: “Yo no soy el Cristo”. Le preguntaron: “Entonces, ¿quién eres? ¿Eres tú Elías?”. Respondió: “No lo soy”. “¿Eres tú el Profeta?”. Respondió: “No”. Le dijeron: “Entonces, ¿quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?”. Dijo: “Yo soy la voz del que clama en el desierto: Enderezad el camino del Señor, como dijo el profeta Isaías”. Los enviados eran de la secta de los fariseos. Y le preguntaron de nuevo: “¿Cómo bautizas, pues, si tú no eres el Cristo, ni Elías, ni el Profeta?”. Juan les respondió: “Yo bautizo con agua; pero en medio de vosotros está uno a quien no conocéis: él es el que viene después de mí, y yo no soy digno de desatar la correa de su sandalia”. Todo esto sucedió en Betania, al otro lado del Jordán, donde Juan estaba bautizando.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.6,
+      "texto": "Lectura del santo evangelio según san Juan."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 7.84,
+      "texto": "En aquel tiempo, hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz. Y este es el testimonio que dio Juan cuando los judíos le enviaron desde Jerusalén sacerdotes y levitas para preguntarle:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 1,
+      "inicio": 34.95,
+      "texto": "“¿Tú quién eres?”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 36.57,
+      "texto": "Él confesó la verdad y no la negó; confesó claramente:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 1,
+      "inicio": 41.78,
+      "texto": "“Yo no soy el Cristo”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 44.18,
+      "texto": "Le preguntaron:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 45.4,
+      "texto": "“Entonces, ¿quién eres? ¿Eres tú Elías?”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 48.54,
+      "texto": "Respondió:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 2,
+      "inicio": 49.62,
+      "texto": "“No lo soy”."
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 51.27,
+      "texto": "“¿Eres tú el Profeta?”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 53.0,
+      "texto": "Respondió:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 2,
+      "inicio": 54.27,
+      "texto": "“No”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 55.52,
+      "texto": "Le dijeron:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 56.58,
+      "texto": "“Entonces, ¿quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 62.73,
+      "texto": "Dijo:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 2,
+      "inicio": 63.48,
+      "texto": "“Yo soy la voz del que clama en el desierto: Enderezad el camino del Señor, como dijo el profeta Isaías”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 71.02,
+      "texto": "Los enviados eran de la secta de los fariseos. Y le preguntaron de nuevo:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 3,
+      "inicio": 76.66,
+      "texto": "“¿Cómo bautizas, pues, si tú no eres el Cristo, ni Elías, ni el Profeta?”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 81.89,
+      "texto": "Juan les respondió:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 3,
+      "inicio": 83.49,
+      "texto": "“Yo bautizo con agua; pero en medio de vosotros está uno a quien no conocéis: él es el que viene después de mí, y yo no soy digno de desatar la correa de su sandalia”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 94.71,
+      "texto": "Todo esto sucedió en Betania, al otro lado del Jordán, donde Juan estaba bautizando."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 102.2,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 104.86,
+      "texto": "Juan el Bautista nos enseña que la verdadera grandeza está en señalar a Cristo con humildad. ¿Le haces hoy sitio en tu vida para que sea Él quien brille?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-11T09:35:43+01:00",
+  "estilo_imagenes": "acuarela",
+  "reparto_visual": [],
+  "run": "48741382485",
+  "cupo_agotado": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "reserva_pago": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 21,
+    "frases_por_pausas": [
+      "“No”.",
+      "Dijo:"
+    ],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
