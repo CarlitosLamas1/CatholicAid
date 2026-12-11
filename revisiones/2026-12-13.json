@@ -2,21 +2,21 @@
   "fecha": "2026-12-13",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-11T09:35:43+01:00",
-  "revisado": "2026-12-11T10:40:00+01:00",
+  "generado": "2026-12-11T11:21:38+01:00",
+  "revisado": "2026-12-11T11:32:44+01:00",
   "motivos": [],
   "avisos": [
-    "Las imágenes 2 y 3 pintadas son casi idénticas (misma escena repetida).",
-    "La sincronía de subtítulos no es perfecta: 2 frases por pausas y un corte del narrador sin oír (el sistema puede rehacerlo)."
+    "La sincronía de subtítulos no es perfecta (una frase por pausas y un corte del narrador sin oír); el sistema puede rehacerlo.",
+    "Varias escenas con Jesús (pan partido, abrazo) en una lectura sobre Juan Bautista: son de biblioteca, aprobadas, pero encajan poco."
   ],
   "puntos": {
-    "fidelidad": "✅ texto idéntico a texto_evangelio; cita coincide con citas.json (Juan 1, 6-8. 19-28)",
-    "voces": "✅ bautista y fariseos correctos; sin palabras de Jesús en la lectura",
-    "frase_clave": "✅ «Enderezad el camino del Señor» literal, del Bautista (no hay palabras de Jesús), se entiende sola",
-    "reflexion": "✅ 29 palabras, cálida y doctrinalmente correcta",
-    "tecnica": "✅ 121,3 s; -14,0 LUFS",
-    "audio": "✅ fragmento más lento: 9,3 car/s (último, 16 s, reflexión); más rápido: 18,0 car/s; ningún valor anómalo",
-    "imagenes": "⚠️ imágenes del día apropiadas y devocionales; e2 y e3 casi iguales; fotogramas legibles",
-    "metadatos": "✅ título de san Juan coherente con la cita"
+    "fidelidad": "✅ texto idéntico a texto_evangelio",
+    "voces": "✅ fariseos, bautista y narrador correctos (sin palabras de Jesús)",
+    "frase_clave": "✅ «Enderezad el camino del Señor» literal, de Juan Bautista (la lectura no tiene palabras de Jesús)",
+    "reflexion": "✅ 30 palabras, doctrinal y cálida",
+    "tecnica": "✅ 126,2 s; -13,9 LUFS",
+    "audio": "✅ más lento 3,8 c/s (fragmento de 1,3 s, normal); más rápido 16,4 c/s",
+    "imagenes": "⚠️ coherentes; escenas de biblioteca con Jesús poco ligadas al texto",
+    "metadatos": "✅ Juan 1, 6-8. 19-28, san Juan"
   }
 }
