@@ -6,26 +6,27 @@
   "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
   "guion": "gemini-3.8-flash",
   "voces": "gemini",
-  "peticiones_voz": 23,
+  "peticiones_voz": 24,
   "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
-  "duracion_s": 121.3,
+  "duracion_s": 126.2,
   "imagenes": [
     "dias/2026-12-13_e1.jpg",
     "evangelistas/juan.jpg",
     "dias/2026-12-13_e1.jpg",
-    "biblioteca/D07",
     "biblioteca/D10",
     "dias/2026-12-13_e2.jpg",
     "biblioteca/D08",
-    "dias/2026-12-13_e3.jpg",
     "biblioteca/D04",
+    "biblioteca/D07",
+    "dias/2026-12-13_e3.jpg",
+    "biblioteca/D06",
     "evangelistas/juan.jpg",
     "biblioteca/R01",
     "evangelistas/juan.jpg"
   ],
   "frase_clave": "Enderezad el camino del Señor",
-  "reflexion": "Juan el Bautista nos enseña que la verdadera grandeza está en señalar a Cristo con humildad. ¿Le haces hoy sitio en tu vida para que sea Él quien brille?",
-  "lufs": -14.0,
+  "reflexion": "Juan nos enseña que el verdadero protagonista siempre es Jesús. Abre hoy tu corazón y permite que Él guíe cada uno de tus pasos. ¿Le haces sitio en tu vida?",
+  "lufs": -13.9,
   "gancho_segundos": 3.0,
   "subtitulos_karaoke": true,
   "miniatura": "miniatura.jpg",
@@ -33,17 +34,16 @@
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "John the Baptist stands humbly in the sunny wilderness near the Jordan river, facing the inquiring priests and Levites who arrive from Jerusalem.",
+      "descripcion": "John the Baptist standing in the sunlit wilderness, looking up toward gentle rays of divine light with awe and quiet reverence.",
       "busqueda": "John the Baptist",
       "personajes": [
-        "bautista",
-        "fariseos"
+        "bautista"
       ]
     },
     {
       "numero": 2,
-      "descripcion": "John the Baptist gestures outward with fervent humility and conviction, answering the curious religious leaders under the open sky of the desert.",
-      "busqueda": "voice in desert",
+      "descripcion": "Priests and Levites in dignified robes questioning John the Baptist in the rugged desert, while John responds with serene humility.",
+      "busqueda": "Pharisees question John",
       "personajes": [
         "bautista",
         "fariseos"
@@ -51,7 +51,7 @@
     },
     {
       "numero": 3,
-      "descripcion": "By the tranquil banks of the river Jordan, John points gently toward the unseen Messiah, declaring his own unworthiness with deep reverence.",
+      "descripcion": "By the tranquil waters of the Jordan in Bethany, John the Baptist humbly points into the distance while speaking to the inquiring Pharisees.",
       "busqueda": "baptism Jordan river",
       "personajes": [
         "bautista",
@@ -71,141 +71,147 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 7.84,
-      "texto": "En aquel tiempo, hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz. Y este es el testimonio que dio Juan cuando los judíos le enviaron desde Jerusalén sacerdotes y levitas para preguntarle:"
+      "inicio": 7.64,
+      "texto": "En aquel tiempo, hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 26.6,
+      "texto": "Y este es el testimonio que dio Juan cuando los judíos le enviaron desde Jerusalén sacerdotes y levitas para preguntarle:"
     },
     {
       "personaje": "fariseos",
-      "escena": 1,
-      "inicio": 34.95,
+      "escena": 2,
+      "inicio": 36.06,
       "texto": "“¿Tú quién eres?”."
     },
     {
       "personaje": "narrador",
-      "escena": 1,
-      "inicio": 36.57,
+      "escena": 2,
+      "inicio": 38.09,
       "texto": "Él confesó la verdad y no la negó; confesó claramente:"
     },
     {
       "personaje": "bautista",
-      "escena": 1,
-      "inicio": 41.78,
+      "escena": 2,
+      "inicio": 43.41,
       "texto": "“Yo no soy el Cristo”."
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 44.18,
+      "inicio": 46.21,
       "texto": "Le preguntaron:"
     },
     {
       "personaje": "fariseos",
       "escena": 2,
-      "inicio": 45.4,
+      "inicio": 47.5,
       "texto": "“Entonces, ¿quién eres? ¿Eres tú Elías?”."
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 48.54,
+      "inicio": 51.37,
       "texto": "Respondió:"
     },
     {
       "personaje": "bautista",
       "escena": 2,
-      "inicio": 49.62,
+      "inicio": 52.42,
       "texto": "“No lo soy”."
     },
     {
       "personaje": "fariseos",
       "escena": 2,
-      "inicio": 51.27,
+      "inicio": 54.16,
       "texto": "“¿Eres tú el Profeta?”."
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 53.0,
+      "inicio": 56.1,
       "texto": "Respondió:"
     },
     {
       "personaje": "bautista",
       "escena": 2,
-      "inicio": 54.27,
+      "inicio": 57.07,
       "texto": "“No”."
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 55.52,
+      "inicio": 58.37,
       "texto": "Le dijeron:"
     },
     {
       "personaje": "fariseos",
       "escena": 2,
-      "inicio": 56.58,
+      "inicio": 59.57,
       "texto": "“Entonces, ¿quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?”."
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 62.73,
+      "inicio": 66.35,
       "texto": "Dijo:"
     },
     {
       "personaje": "bautista",
       "escena": 2,
-      "inicio": 63.48,
+      "inicio": 67.24,
       "texto": "“Yo soy la voz del que clama en el desierto: Enderezad el camino del Señor, como dijo el profeta Isaías”."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 71.02,
+      "inicio": 75.84,
       "texto": "Los enviados eran de la secta de los fariseos. Y le preguntaron de nuevo:"
     },
     {
       "personaje": "fariseos",
       "escena": 3,
-      "inicio": 76.66,
+      "inicio": 80.99,
       "texto": "“¿Cómo bautizas, pues, si tú no eres el Cristo, ni Elías, ni el Profeta?”."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 81.89,
+      "inicio": 86.42,
       "texto": "Juan les respondió:"
     },
     {
       "personaje": "bautista",
       "escena": 3,
-      "inicio": 83.49,
+      "inicio": 88.18,
       "texto": "“Yo bautizo con agua; pero en medio de vosotros está uno a quien no conocéis: él es el que viene después de mí, y yo no soy digno de desatar la correa de su sandalia”."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 94.71,
+      "inicio": 100.46,
       "texto": "Todo esto sucedió en Betania, al otro lado del Jordán, donde Juan estaba bautizando."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 102.2,
+      "inicio": 106.87,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 104.86,
-      "texto": "Juan el Bautista nos enseña que la verdadera grandeza está en señalar a Cristo con humildad. ¿Le haces hoy sitio en tu vida para que sea Él quien brille?",
+      "inicio": 109.74,
+      "texto": "Juan nos enseña que el verdadero protagonista siempre es Jesús. Abre hoy tu corazón y permite que Él guíe cada uno de tus pasos. ¿Le haces sitio en tu vida?",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-11T09:35:43+01:00",
+  "generado": "2026-12-11T11:21:38+01:00",
   "estilo_imagenes": "acuarela",
   "reparto_visual": [],
-  "run": "48741382485",
+  "run": "48755103590",
   "cupo_agotado": [
     "gemini-2.5-flash-preview-tts"
   ],
@@ -216,10 +222,9 @@
     "gemini-2.5-flash-preview-tts"
   ],
   "sincronia": {
-    "frases_oidas": 21,
+    "frases_oidas": 23,
     "frases_por_pausas": [
-      "“No”.",
-      "Dijo:"
+      "“No”."
     ],
     "cortes_sin_oir": [
       "narrador"
@@ -227,6 +232,6 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
