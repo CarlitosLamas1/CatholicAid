@@ -1,14 +1,5 @@
 {
   "vistos": {
-    "UgwnOgd3fV6J3P75a9N4AaABAg": {
-      "tipo": "responder",
-      "publicado": "2026-12-01T19:59:19+00:00",
-      "desde": "2026-12-01T21:33:27.242306+01:00",
-      "listo": "2026-12-02T00:47:19+00:00",
-      "motivo": "gratitud y fe sencilla",
-      "respuesta": "Gracias a ti por acompañarnos. Que Dios Padre te bendiga hoy y siempre. ¡Hasta mañana con el Evangelio!",
-      "por": "claude"
-    },
     "UgyHvGRbW55HI4BjDXh4AaABAg": {
       "tipo": "ignorar",
       "publicado": "2026-12-01T22:26:44+00:00",
@@ -35,6 +26,12 @@
       "motivo": "Solo «Amén», sin más",
       "respuesta": "",
       "por": "claude"
+    },
+    "Ugx--bFErq_xMFrg0vh4AaABAg": {
+      "tipo": "pendiente",
+      "publicado": "2026-12-11T19:19:52+00:00",
+      "desde": "2026-12-11T20:32:54.681780+01:00",
+      "listo": "2026-12-11T23:00:52+00:00"
     }
   },
   "respondidos": [
