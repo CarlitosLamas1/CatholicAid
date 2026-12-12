@@ -19,8 +19,8 @@
     "biblioteca/D05",
     "biblioteca/D06",
     "dias/2026-12-13_e3.jpg",
-    "biblioteca/D02",
-    "biblioteca/D08",
+    "biblioteca/D04",
+    "biblioteca/D07",
     "evangelistas/juan.jpg",
     "biblioteca/R01",
     "evangelistas/juan.jpg"
@@ -209,16 +209,13 @@
       "reflexion": true
     }
   ],
-  "generado": "2026-12-12T09:28:42+01:00",
-  "run": "48950162395",
+  "generado": "2026-12-12T09:49:59+01:00",
+  "run": "48952842772",
   "libro": "Juan",
   "cita_es": "Juan 1, 6-8. 19-28",
   "frase_es": "Enderezad el camino del Señor",
   "reflexion_es": "Juan nos enseña que el verdadero protagonista siempre es Jesús. Abre hoy tu corazón y permite que Él guíe cada uno de tus pasos. ¿Le haces sitio en tu vida?",
   "copiado_de": "2026-12-11T11:21:38+01:00",
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview"
-  ],
   "sincronia": {
     "frases_oidas": 23,
     "frases_por_pausas": [
@@ -232,6 +229,6 @@
     ],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
