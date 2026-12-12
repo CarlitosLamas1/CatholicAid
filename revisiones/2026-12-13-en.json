@@ -3,20 +3,21 @@
   "idioma": "en",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-12T09:28:42+01:00",
-  "revisado": "2026-12-12T09:32:48+01:00",
+  "generado": "2026-12-12T09:49:59+01:00",
+  "revisado": "2026-12-12T10:32:35+01:00",
   "motivos": [],
   "avisos": [
-    "Sincronía: el corte del narrador no se pudo comprobar escuchando (sincronia.ok falso, ya regrabado por bordes); si persiste, el vídeo se rehace una vez."
+    "La frase clave es de Juan el Bautista (la lectura no tiene palabras de Jesús), aceptable.",
+    "Sincronía: el corte del narrador no se pudo comprobar escuchando (sincronia.ok falso); ya se regrabó por bordes."
   ],
   "puntos": {
-    "fidelidad": "✅ Unión de fragmentos idéntica al texto (WEB Catholic, Jn 1,6-8.19-28)",
-    "voces": "✅ Bautista, fariseos y narrador correctos",
-    "frase_clave": "✅ «Make straight the way of the Lord», literal, coincide con el español",
-    "reflexion": "✅ En inglés, fiel y de tú",
+    "fidelidad": "✅ Texto idéntico a la WEB (Jn 1:6-8, 19-28)",
+    "voces": "✅ Narrador, fariseos y Bautista bien repartidos",
+    "frase_clave": "⚠️ Literal, del Bautista; sin palabras de Jesús en la lectura",
+    "reflexion": "✅ En inglés, cálida y breve",
     "tecnica": "✅ 129,1 s, -14,0 LUFS",
-    "audio": "✅ Más lento: «No.» (fragmento corto, normal); resto 7–16 car/s",
-    "imagenes": "✅ Reutilizadas del español",
-    "metadatos": "✅ Título y cita en inglés, gancho 3,6 s, karaoke activo"
+    "audio": "✅ Más lento: «No.» 4,0 car/s (fragmento de 1 s, normal); más rápido: fariseos 15,9 car/s",
+    "imagenes": "✅ Reutilizadas del español y biblioteca; fotogramas legibles",
+    "metadatos": "✅ Título, cita y fecha coherentes"
   }
 }
