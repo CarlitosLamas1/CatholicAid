@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-14",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-12T09:24:38+01:00",
+  "revisado": "2026-12-12T09:32:48+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave «Pues tampoco yo os digo con qué autoridad hago estas cosas» no se entiende sola (empieza con «Pues tampoco»): se pide otra.",
+    "Subtítulos: el corte de voz del narrador no se pudo comprobar escuchando (sincronia.ok falso); el vídeo se rehace una vez."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico al evangelio (Mt 21,23-27), cita coincide con citas.json",
+    "voces": "✅ Jesús, fariseos y narrador bien repartidos",
+    "frase_clave": "⚠️ Literal y de Jesús, pero depende de lo anterior («Pues tampoco…»)",
+    "reflexion": "✅ Cálida y fiel a la lectura (~40 palabras)",
+    "tecnica": "✅ 84,4 s, -13,9 LUFS",
+    "audio": "✅ Más lento: Palabra del Señor 7,0 car/s (corto, normal); más rápido: fariseos 17,4 car/s",
+    "imagenes": "✅ Cuatro óleos coherentes; Jesús igual en todas; escena 3 sin Jesús; fotogramas legibles",
+    "metadatos": "✅ Fecha, cita y evangelista (Mateo) coherentes"
+  },
+  "cambiar_frase": true
+}
