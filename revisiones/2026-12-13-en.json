@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-13",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-12T09:28:42+01:00",
+  "revisado": "2026-12-12T09:32:48+01:00",
+  "motivos": [],
+  "avisos": [
+    "Sincronía: el corte del narrador no se pudo comprobar escuchando (sincronia.ok falso, ya regrabado por bordes); si persiste, el vídeo se rehace una vez."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Unión de fragmentos idéntica al texto (WEB Catholic, Jn 1,6-8.19-28)",
+    "voces": "✅ Bautista, fariseos y narrador correctos",
+    "frase_clave": "✅ «Make straight the way of the Lord», literal, coincide con el español",
+    "reflexion": "✅ En inglés, fiel y de tú",
+    "tecnica": "✅ 129,1 s, -14,0 LUFS",
+    "audio": "✅ Más lento: «No.» (fragmento corto, normal); resto 7–16 car/s",
+    "imagenes": "✅ Reutilizadas del español",
+    "metadatos": "✅ Título y cita en inglés, gancho 3,6 s, karaoke activo"
+  }
+}
