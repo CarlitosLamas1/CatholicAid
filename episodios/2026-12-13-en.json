@@ -237,6 +237,18 @@
     "privacyStatus": "private",
     "selfDeclaredMadeForKids": false,
     "containsSyntheticMedia": true,
-    "publishAt": "2026-12-13T06:30:00Z"
+    "publishAt": "2026-12-13T06:30:00Z",
+    "lista": {
+      "id": "PLMn1-r3oj1Sg",
+      "titulo": "Gospel according to St. John",
+      "url": "https://www.youtube.com/playlist?list=PLMn1-r3oj1Sg"
+    },
+    "lista_liturgica": {
+      "id": "PLTG-zlKmclhU",
+      "titulo": "Daily Gospel · Advent",
+      "url": "https://www.youtube.com/playlist?list=PLTG-zlKmclhU"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
   }
 }
