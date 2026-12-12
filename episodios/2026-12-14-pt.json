@@ -1,0 +1,164 @@
+{
+  "fecha": "2026-12-14",
+  "modo": "diario",
+  "cita": "Mateus 21,23-27",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/14.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 13,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 90.9,
+  "imagenes": [
+    "dias/2026-12-14_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-14_e1.jpg",
+    "biblioteca/D01",
+    "dias/2026-12-14_e2.jpg",
+    "biblioteca/D08",
+    "dias/2026-12-14_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R02",
+    "biblioteca/R02",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "O batismo de João, de onde vinha?",
+  "reflexion": "Para se encontrar com Deus é preciso um coração sincero e humilde. Quando você busca a verdade sem medo nem cálculos, o Senhor se revela com toda a sua força em sua vida.",
+  "lufs": -13.9,
+  "gancho_segundos": 3.6,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-14-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside the majestic portico of the Temple of Jerusalem, Jesus stands serenely while a group of stern chief priests and elders in ornate vestments confront Him.",
+      "busqueda": "Jesus temple authority",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "A group of Jewish elders and priests huddle together in the temple shadows, whispering anxiously to one another with troubled and conflicted expressions.",
+      "busqueda": "Pharisees debating",
+      "personajes": [
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus stands before the crestfallen priests, looking at them with calm authority and solemn gentleness under the temple arches.",
+      "busqueda": "Jesus confronting elders",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Naquele tempo, Jesus entrou no Templo e, enquanto ensinava, os sumos sacerdotes e os anciãos do povo se aproximaram dele e perguntaram: “Com que autoridade fazes estas coisas? E quem te deu essa autoridade?” Jesus lhes respondeu: “Eu também vou fazer a vocês uma pergunta. Se me responderem, eu também direi com que autoridade faço estas coisas. O batismo de João, de onde vinha? Do céu ou dos homens?” Eles discutiam entre si, dizendo: “Se dissermos ‘do céu’, ele vai nos dizer: ‘Então por que vocês não acreditaram nele?’ E, se dissermos ‘dos homens’, temos medo do povo, porque todos consideram João um profeta”. Então responderam a Jesus: “Não sabemos”. E ele lhes disse: “Pois eu também não digo a vocês com que autoridade faço estas coisas”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.2,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.97,
+      "texto": "Naquele tempo, Jesus entrou no Templo e, enquanto ensinava, os sumos sacerdotes e os anciãos do povo se aproximaram dele e perguntaram:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 1,
+      "inicio": 20.72,
+      "texto": "“Com que autoridade fazes estas coisas? E quem te deu essa autoridade?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 26.35,
+      "texto": "Jesus lhes respondeu:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 28.38,
+      "texto": "“Eu também vou fazer a vocês uma pergunta. Se me responderem, eu também direi com que autoridade faço estas coisas. O batismo de João, de onde vinha? Do céu ou dos homens?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 41.01,
+      "texto": "Eles discutiam entre si, dizendo:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 43.93,
+      "texto": "“Se dissermos ‘do céu’, ele vai nos dizer: ‘Então por que vocês não acreditaram nele?’ E, se dissermos ‘dos homens’, temos medo do povo, porque todos consideram João um profeta”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 57.59,
+      "texto": "Então responderam a Jesus:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 3,
+      "inicio": 60.04,
+      "texto": "“Não sabemos”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 62.19,
+      "texto": "E ele lhes disse:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 63.96,
+      "texto": "“Pois eu também não digo a vocês com que autoridade faço estas coisas”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 69.01,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 72.35,
+      "texto": "Para se encontrar com Deus é preciso um coração sincero e humilde. Quando você busca a verdade sem medo nem cálculos, o Senhor se revela com toda a sua força em sua vida.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-12T11:47:58+01:00",
+  "run": "48963721766",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 21, 23-27",
+  "frase_es": "El bautismo de Juan, ¿de dónde era?",
+  "reflexion_es": "Para encontrarte con Dios hace falta un corazón sincero y humilde. Cuando buscas la verdad sin miedo ni cálculos, el Señor se revela con toda su fuerza a tu vida.",
+  "copiado_de": "2026-12-12T10:16:07+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 13,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
