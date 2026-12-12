@@ -2,22 +2,22 @@
   "fecha": "2026-12-14",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-12T11:47:58+01:00",
-  "revisado": "2026-12-12T12:35:00+01:00",
+  "generado": "2026-12-12T12:44:27+01:00",
+  "revisado": "2026-12-12T13:32:30+01:00",
   "motivos": [],
   "avisos": [
     "La frase clave es una pregunta suelta (la misma que en español); se corrige en el español si procede.",
-    "La sincronía de subtítulos no pudo escuchar el corte del narrador (sincronia.ok falso): el sistema puede rehacer el vídeo una vez."
+    "La sincronía no pudo escuchar el corte del narrador (sincronia.ok falso)."
   ],
   "puntos": {
     "fidelidad": "✅ Idéntico a texto_evangelio y a Figueiredo revisado (Mateus 21,23-27)",
     "voces": "✅ Jesus, fariseos y narrador correctos",
-    "frase_clave": "⚠️ Literal y de Jesús, pero es una pregunta suelta",
+    "frase_clave": "⚠️ Literal y de Jesús, pero pregunta suelta",
     "reflexion": "✅ Portugués de Brasil, 'você', doctrinal y breve",
     "tecnica": "✅ 90,9 s, -13,9 LUFS",
     "audio": "✅ Más lento 6,0 c/s (fragmento corto de 3,3 s, normal); más rápido 14,1 c/s",
-    "imagenes": "✅ Fotogramas coherentes y legibles, subtítulos visibles",
-    "metadatos": "✅ Cita y evangelista coherentes (Mateus)"
+    "imagenes": "✅ Fotogramas coherentes y legibles",
+    "metadatos": "✅ Cita y evangelista coherentes"
   },
   "idioma": "pt"
 }
