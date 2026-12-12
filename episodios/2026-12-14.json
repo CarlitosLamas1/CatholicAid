@@ -1,0 +1,174 @@
+{
+  "fecha": "2026-12-14",
+  "modo": "diario",
+  "cita": "Mateo 21, 23-27",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/14.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 13,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 84.4,
+  "imagenes": [
+    "dias/2026-12-14_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-14_e1.jpg",
+    "biblioteca/D05",
+    "dias/2026-12-14_e2.jpg",
+    "dias/2026-12-14_e3.jpg",
+    "dias/2026-12-14_e4.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R02",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Pues tampoco yo os digo con qué autoridad hago estas cosas.",
+  "reflexion": "A veces el Señor guarda silencio ante quienes no buscan la verdad con un corazón sincero. ¿Te acercas hoy a Jesús con humildad y docilidad para dejarte guiar por su palabra?",
+  "lufs": -13.9,
+  "gancho_segundos": 4.8,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-14.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus stands teaching among the stone columns of the Jerusalem temple while chief priests and elders in traditional robes approach Him with stern, challenging looks.",
+      "busqueda": "Jesus temple authority",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus looks at the gathered elders with calm wisdom and serene dignity, gesturing gently with His hand as He asks them about John's baptism.",
+      "busqueda": "Christ questioning priests",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The chief priests and elders huddle closely in the temple court, whispering and deliberating anxiously among themselves with perplexed expressions.",
+      "busqueda": "Pharisees debating temple",
+      "personajes": [
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "The religious leaders look down in defeat, unable to answer, while Jesus addresses them with quiet authority and peace.",
+      "busqueda": "Jesus teaching temple",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "En aquel tiempo, llegado al templo, se acercaron a él, cuando estaba ya enseñando, los príncipes de los sacerdotes y los ancianos del pueblo, y le preguntaron: “¿Con qué autoridad haces estas cosas? ¿Y quién te ha dado tal potestad?” Jesús les respondió: “También yo quiero haceros una pregunta; y si me respondéis a ella, os diré luego con qué autoridad hago estas cosas. El bautismo de Juan, ¿de dónde era? ¿Del cielo o de los hombres?” Pero ellos discurrían para sus adentros, diciendo: “Si respondemos: ‘Del cielo’, nos dirá: ‘¿Pues por qué no creísteis en él?’. Si respondemos: ‘De los hombres’, tenemos que temer al pueblo, porque todos tienen a Juan por profeta”. Así que contestaron a Jesús: “No lo sabemos”. Y él les replicó: “Pues tampoco yo os digo con qué autoridad hago estas cosas”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.4,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.2,
+      "texto": "En aquel tiempo, llegado al templo, se acercaron a él, cuando estaba ya enseñando, los príncipes de los sacerdotes y los ancianos del pueblo, y le preguntaron:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 1,
+      "inicio": 22.7,
+      "texto": "“¿Con qué autoridad haces estas cosas? ¿Y quién te ha dado tal potestad?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 27.55,
+      "texto": "Jesús les respondió:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 29.28,
+      "texto": "“También yo quiero haceros una pregunta; y si me respondéis a ella, os diré luego con qué autoridad hago estas cosas. El bautismo de Juan, ¿de dónde era? ¿Del cielo o de los hombres?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 41.24,
+      "texto": "Pero ellos discurrían para sus adentros, diciendo:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 3,
+      "inicio": 45.22,
+      "texto": "“Si respondemos: ‘Del cielo’, nos dirá: ‘¿Pues por qué no creísteis en él?’. Si respondemos: ‘De los hombres’, tenemos que temer al pueblo, porque todos tienen a Juan por profeta”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 55.57,
+      "texto": "Así que contestaron a Jesús:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 4,
+      "inicio": 57.76,
+      "texto": "“No lo sabemos”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 59.17,
+      "texto": "Y él les replicó:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 4,
+      "inicio": 60.77,
+      "texto": "“Pues tampoco yo os digo con qué autoridad hago estas cosas”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 65.02,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 67.6,
+      "texto": "A veces el Señor guarda silencio ante quienes no buscan la verdad con un corazón sincero. ¿Te acercas hoy a Jesús con humildad y docilidad para dejarte guiar por su palabra?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-12T09:24:38+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [],
+  "run": "48950158624",
+  "cupo_agotado": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "reserva_pago": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 13,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
