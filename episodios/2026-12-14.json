@@ -170,5 +170,9 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "frases_descartadas": [
+    "Pues tampoco yo os digo con qué autoridad hago estas cosas."
+  ],
+  "rehechos": 1
 }
