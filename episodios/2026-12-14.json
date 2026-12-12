@@ -158,9 +158,17 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "frases_descartadas": [
     "Pues tampoco yo os digo con qué autoridad hago estas cosas."
   ],
-  "rehechos": 1
+  "rehechos": 1,
+  "youtube": {
+    "id": "TTT_hHD2oo4",
+    "url": "https://youtu.be/TTT_hHD2oo4",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-14T06:30:00Z"
+  }
 }
