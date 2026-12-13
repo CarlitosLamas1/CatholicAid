@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-15",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-13T09:43:32+01:00",
+  "revisado": "2026-12-13T10:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave del portugués es de otro tramo que la del español (cobradores/prostitutas acreditaram), pero es literal y de Jesús."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Idéntico al texto de Figueiredo revisado Mt 21,28-32",
+    "voces": "✅ Jesús, sacerdotes y narrador correctos",
+    "frase_clave": "✅ Literal, de Jesús",
+    "reflexion": "✅ Portugués de Brasil, doctrinal",
+    "tecnica": "✅ 92,9 s, -13,9 LUFS, sincronía ok",
+    "audio": "✅ Más lento 6,0 c/s (fragmento corto de 3,3 s), más rápido 14,2 c/s",
+    "imagenes": "✅ Reutilizadas del español",
+    "metadatos": "✅ Título y cita coherentes"
+  }
+}
