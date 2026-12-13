@@ -1,0 +1,138 @@
+{
+  "fecha": "2026-12-15",
+  "modo": "diario",
+  "cita": "Mateus 21,28-32",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/15.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 92.9,
+  "imagenes": [
+    "dias/2026-12-15_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-15_e1.jpg",
+    "biblioteca/D06",
+    "biblioteca/D10",
+    "dias/2026-12-15_e2.jpg",
+    "dias/2026-12-15_e3.jpg",
+    "biblioteca/D01",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R03",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "os cobradores de impostos e as prostitutas acreditaram.",
+  "reflexion": "Deus não busca palavras bonitas, mas um coração humilde que se converta e cumpra sua vontade. Você sempre está a tempo de retificar com suas obras. Anima-se a dar hoje esse passo?",
+  "lufs": -13.9,
+  "gancho_segundos": 3.9,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-15-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "An elderly Jewish father stands by a sunlit vineyard talking earnestly to his two young sons, one turning away reluctantly while the other nods politely.",
+      "busqueda": "two sons vineyard",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The chief priests and elders in dignified robes confer together and answer Jesus with proud self-assurance in the temple courtyard.",
+      "busqueda": "chief priests elders",
+      "personajes": [
+        "fariseos",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus speaks with solemn authority and deep compassion under the temple colonnade, gesturing with open hands as he calls his listeners to true repentance.",
+      "busqueda": "Jesus preaching temple",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Naquele tempo, Jesus disse aos sumos sacerdotes e aos anciãos do povo: “O que vocês acham? Um homem tinha dois filhos. Dirigindo-se ao primeiro, disse: ‘Filho, vá hoje trabalhar na minha vinha’. Ele respondeu: ‘Não quero’. Mas depois se arrependeu e foi. Dirigindo-se ao outro, disse a mesma coisa. Este respondeu: ‘Eu vou, senhor’, mas não foi. Qual dos dois fez a vontade do pai?” Eles responderam: “O primeiro”. Jesus lhes disse: “Em verdade eu digo a vocês: os cobradores de impostos e as prostitutas vão entrar antes de vocês no Reino de Deus. Pois João veio até vocês pelo caminho da justiça, e vocês não acreditaram nele; mas os cobradores de impostos e as prostitutas acreditaram. E vocês, mesmo vendo isso, não se arrependeram depois para acreditar nele”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.5,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.56,
+      "texto": "Naquele tempo, Jesus disse aos sumos sacerdotes e aos anciãos do povo:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 16.63,
+      "texto": "“O que vocês acham? Um homem tinha dois filhos. Dirigindo-se ao primeiro, disse: ‘Filho, vá hoje trabalhar na minha vinha’. Ele respondeu: ‘Não quero’. Mas depois se arrependeu e foi. Dirigindo-se ao outro, disse a mesma coisa. Este respondeu: ‘Eu vou, senhor’, mas não foi. Qual dos dois fez a vontade do pai?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 42.96,
+      "texto": "Eles responderam:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 44.87,
+      "texto": "“O primeiro”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 46.15,
+      "texto": "Jesus lhes disse:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 48.13,
+      "texto": "“Em verdade eu digo a vocês: os cobradores de impostos e as prostitutas vão entrar antes de vocês no Reino de Deus. Pois João veio até vocês pelo caminho da justiça, e vocês não acreditaram nele; mas os cobradores de impostos e as prostitutas acreditaram. E vocês, mesmo vendo isso, não se arrependeram depois para acreditar nele”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 71.52,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 74.84,
+      "texto": "Deus não busca palavras bonitas, mas um coração humilde que se converta e cumpra sua vontade. Você sempre está a tempo de retificar com suas obras. Anima-se a dar hoje esse passo?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-13T09:43:32+01:00",
+  "run": "49087676814",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 21, 28-32",
+  "frase_es": "los publicanos y las rameras os precederán en el reino de Dios.",
+  "reflexion_es": "Dios no busca palabras bonitas, sino un corazón humilde que se convierta y cumpla su voluntad. Siempre estás a tiempo de rectificar con tus obras. ¿Te animas a dar hoy ese paso?",
+  "copiado_de": "2026-12-13T09:18:19+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
