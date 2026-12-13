@@ -1,0 +1,146 @@
+{
+  "fecha": "2026-12-15",
+  "modo": "diario",
+  "cita": "Mateo 21, 28-32",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/15.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 78.1,
+  "imagenes": [
+    "dias/2026-12-15_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-15_e1.jpg",
+    "biblioteca/D05",
+    "dias/2026-12-15_e2.jpg",
+    "dias/2026-12-15_e3.jpg",
+    "biblioteca/D07",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R03",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "los publicanos y las rameras os precederán en el reino de Dios.",
+  "reflexion": "Dios no busca palabras bonitas, sino un corazón humilde que se convierta y cumpla su voluntad. Siempre estás a tiempo de rectificar con tus obras. ¿Te animas a dar hoy ese paso?",
+  "lufs": -13.9,
+  "gancho_segundos": 5.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-15.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "An elderly Jewish father stands by a sunlit vineyard talking earnestly to his two young sons, one turning away reluctantly while the other nods politely.",
+      "busqueda": "two sons parable",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The chief priests and elders in dignified robes confer together and answer Jesus with proud self-assurance in the temple courtyard.",
+      "busqueda": "Pharisees in Temple",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus speaks with solemn authority and deep compassion under the temple colonnade, gesturing with open hands as he calls his listeners to true repentance.",
+      "busqueda": "Christ preaching Temple",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "En aquel tiempo, dijo Jesús a los príncipes de los sacerdotes y a los ancianos del pueblo: “¿Qué os parece? Un hombre tenía dos hijos; y, llamando al primero, le dijo: ‘Hijo, ve hoy a trabajar en mi viña’. Y él respondió: ‘No quiero’. Pero después, arrepentido, fue. Llamando al segundo, le dijo lo mismo; y este respondió: ‘Voy, señor’, pero no fue. ¿Cuál de los dos hizo la voluntad del padre?”. Dijeron ellos: “El primero”. Y Jesús les dijo: “En verdad os digo que los publicanos y las rameras os precederán en el reino de Dios. Porque vino Juan a vosotros por el camino de la justicia, y no le creísteis; en cambio, los publicanos y las rameras le creyeron; y vosotros, ni siquiera viendo esto, os arrepentisteis después para creer en él”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.6,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.73,
+      "texto": "En aquel tiempo, dijo Jesús a los príncipes de los sacerdotes y a los ancianos del pueblo:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 15.38,
+      "texto": "“¿Qué os parece? Un hombre tenía dos hijos; y, llamando al primero, le dijo: ‘Hijo, ve hoy a trabajar en mi viña’. Y él respondió: ‘No quiero’. Pero después, arrepentido, fue. Llamando al segundo, le dijo lo mismo; y este respondió: ‘Voy, señor’, pero no fue. ¿Cuál de los dos hizo la voluntad del padre?”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 38.47,
+      "texto": "Dijeron ellos:"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 39.86,
+      "texto": "“El primero”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 40.89,
+      "texto": "Y Jesús les dijo:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 42.49,
+      "texto": "“En verdad os digo que los publicanos y las rameras os precederán en el reino de Dios. Porque vino Juan a vosotros por el camino de la justicia, y no le creísteis; en cambio, los publicanos y las rameras le creyeron; y vosotros, ni siquiera viendo esto, os arrepentisteis después para creer en él”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 60.64,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 63.13,
+      "texto": "Dios no busca palabras bonitas, sino un corazón humilde que se convierta y cumpla su voluntad. Siempre estás a tiempo de rectificar con tus obras. ¿Te animas a dar hoy ese paso?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-13T09:18:19+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [
+    {
+      "nombre": "father",
+      "aspecto": "An elderly Jewish landowner in his sixties with a weathered face, gentle eyes, a full gray beard, wearing an olive-green tunic with a brown cloth belt."
+    },
+    {
+      "nombre": "first son",
+      "aspecto": "A sturdy young man in his early twenties with tanned skin, dark curly hair, clean-shaven, wearing a simple dusty cream working tunic."
+    },
+    {
+      "nombre": "second son",
+      "aspecto": "A slender young man in his late teens with fair skin, neat dark hair, wearing a clean light-blue linen tunic."
+    }
+  ],
+  "run": "49084962814",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
