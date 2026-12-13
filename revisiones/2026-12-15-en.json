@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-15",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-13T11:43:01+01:00",
+  "revisado": "2026-12-13T12:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave en inglés es la pregunta de la parábola («Which of the two did the will of his father?»), distinta de la del español («los publicanos y las rameras os precederán…»): es literal y de Jesús, pero algo floja y no coincide entre idiomas.",
+    "En las escenas de la parábola sale Jesús (imágenes reutilizadas del español); en inglés no se puede repintar."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Idéntico al texto WEB Mt 21:28-32",
+    "voces": "✅ Jesús, fariseos (“The first.”) y narrador correctos",
+    "frase_clave": "⚠️ Literal y de Jesús, pero es una pregunta de la parábola y no coincide con el español",
+    "reflexion": "✅ En inglés, doctrinal, 3 frases cortas",
+    "tecnica": "✅ 84,1 s, -14,0 LUFS, sincronía ok",
+    "audio": "✅ Más lento 7,3 c/s (fragmento corto de 3 s), más rápido 16,1 c/s (20 s)",
+    "imagenes": "⚠️ Reutilizadas del español; Jesús aparece en escenas de la parábola; fotogramas legibles",
+    "metadatos": "✅ Título del evangelista y cita Matthew 21:28-32 coherentes"
+  }
+}
