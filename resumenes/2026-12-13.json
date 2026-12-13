@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-13",
+  "idioma": "es",
+  "dias": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "duracion_s": 586.8,
+  "titulo": "Evangelio de la semana · del 7 al 13 de diciembre de 2026 | Las lecturas del día con varias voces",
+  "capitulos": [
+    "0:00 Lunes 7 · Lucas 5, 17-26 · “Hombre, tus pecados te son perdonados”",
+    "1:47 Martes 8 · Lucas 1, 26-38 · “He aquí la esclava del Señor; hágase en mí según tu palabra”",
+    "3:52 Miércoles 9 · Mateo 11, 28-30 · “aprended de mí, que soy manso y humilde de corazón”",
+    "4:40 Jueves 10 · Mateo 11, 11-15 · “el reino de los cielos se alcanza con violencia”",
+    "5:45 Viernes 11 · Mateo 11, 16-19 · “Pero la sabiduría de Dios queda justificada por sus hijos”",
+    "6:43 Sábado 12 · Mateo 17, 10-13 · “el Hijo del hombre va a padecer a manos de ellos”",
+    "7:40 Domingo 13 · Juan 1, 6-8. 19-28 · “Enderezad el camino del Señor”"
+  ],
+  "youtube": {
+    "id": "lATrnZQ6opg",
+    "url": "https://youtu.be/lATrnZQ6opg",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-13T19:00:00Z",
+    "lista": {
+      "id": "PLFAKOYIzVTzs",
+      "titulo": "Evangelio de la semana",
+      "url": "https://www.youtube.com/playlist?list=PLFAKOYIzVTzs"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}

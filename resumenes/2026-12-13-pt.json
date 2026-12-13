@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-13",
+  "idioma": "pt",
+  "dias": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "duracion_s": 628.3,
+  "titulo": "Evangelho da semana · de 7 a 13 de dezembro de 2026 | Os Evangelhos do dia lidos com várias vozes",
+  "capitulos": [
+    "0:00 Segunda 7 · Lucas 5,17-26 · “Homem, os seus pecados estão perdoados”",
+    "2:11 Terça 8 · Lucas 1,26-38 · “o Santo que vai nascer de ti será chamado Filho de Deus”",
+    "4:19 Quarta 9 · Mateus 11,28-30 · “aprendam de mim, porque sou manso e humilde de coração”",
+    "5:11 Quinta 10 · Mateus 11,11-15 · “Quem tem ouvidos para ouvir, ouça”",
+    "6:12 Sexta 11 · Mateus 11,16-19 · “Mas a sabedoria foi justificada pelos seus filhos”",
+    "7:20 Sábado 12 · Mateus 17,10-13 · “o Filho do Homem vai sofrer nas mãos deles”",
+    "8:17 Domingo 13 · João 1,6-8.19-28 · “Endireitem o caminho do Senhor”"
+  ],
+  "youtube": {
+    "id": "yzbRHdeNZhU",
+    "url": "https://youtu.be/yzbRHdeNZhU",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-13T19:00:00Z",
+    "lista": {
+      "id": "PLGk6WPBk7z_c",
+      "titulo": "Evangelho da semana",
+      "url": "https://www.youtube.com/playlist?list=PLGk6WPBk7z_c"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}
