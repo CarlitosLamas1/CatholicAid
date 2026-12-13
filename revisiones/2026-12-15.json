@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-12-15",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-13T09:18:19+01:00",
+  "revisado": "2026-12-13T09:40:00+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a Mateo 21,28-32 (revisado) y cita coincide con citas.json",
+    "voces": "✅ Jesús, fariseos y narrador bien asignados",
+    "frase_clave": "✅ Literal, de Jesús, 12 palabras, se entiende sola",
+    "reflexion": "✅ Cálida, doctrinal, ~35 palabras",
+    "tecnica": "✅ 78,1 s, -13,9 LUFS",
+    "audio": "✅ Más lento 10,1 c/s (frag. corto), más rápido 16,4 c/s; sin anomalías",
+    "imagenes": "✅ Padre e hijos coherentes entre escenas; fotogramas legibles",
+    "metadatos": "✅ Mateo, fecha y cita coherentes"
+  }
+}
