@@ -3,18 +3,18 @@
   "idiomas": {
     "es": {
       "videos": 7,
-      "visitas": 4568,
-      "gustas": 160,
+      "visitas": 4661,
+      "gustas": 164,
       "comentarios": 12,
       "mejor": {
         "fecha": "2026-12-12",
         "frase": "el Hijo del hombre va a padecer a manos de ellos.",
-        "visitas": 1513
+        "visitas": 1582
       }
     },
     "en": {
       "videos": 7,
-      "visitas": 433,
+      "visitas": 463,
       "gustas": 24,
       "comentarios": 8,
       "mejor": {
@@ -25,7 +25,7 @@
     },
     "pt": {
       "videos": 7,
-      "visitas": 1077,
+      "visitas": 1105,
       "gustas": 53,
       "comentarios": 8,
       "mejor": {
@@ -39,11 +39,11 @@
     "lados": {
       "3.0": {
         "n": 1,
-        "mediana": 176
+        "mediana": 178
       },
       "3.3": {
         "n": 1,
-        "mediana": 101
+        "mediana": 102
       },
       "3.6": {
         "n": 3,
@@ -59,11 +59,11 @@
       },
       "4.8": {
         "n": 1,
-        "mediana": 1513
+        "mediana": 1582
       },
       "5.0": {
         "n": 1,
-        "mediana": 308
+        "mediana": 310
       }
     },
     "ganador": null
