@@ -2,13 +2,163 @@
   "fecha": "2026-12-14",
   "idioma": "en",
   "modo": "diario",
-  "estado": "fallido",
-  "error": "No se pudieron generar las voces (¿cupo de Gemini agotado?). No se publica para no cambiar las voces de los personajes: vuelve a lanzarlo más tarde.",
-  "cupo_agotado": [
+  "cita": "Matthew 21:23-27",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/14.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 13,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 85.3,
+  "imagenes": [
+    "dias/2026-12-14_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-14_e1.jpg",
+    "biblioteca/D04",
+    "dias/2026-12-14_e2.jpg",
+    "dias/2026-12-14_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R02",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "The baptism of John, where was it from?",
+  "reflexion": "To encounter God, you need a sincere and humble heart. When you seek the truth without fear or calculation, the Lord reveals Himself with all His power in your life.",
+  "lufs": -14.0,
+  "gancho_segundos": 3.9,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-14-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside the majestic portico of the Temple of Jerusalem, Jesus stands serenely while a group of stern chief priests and elders in ornate vestments confront Him.",
+      "busqueda": "Jesus temple priests",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "A group of Jewish elders and priests huddle together in the temple shadows, whispering anxiously to one another with troubled and conflicted expressions.",
+      "busqueda": "priests whispering council",
+      "personajes": [
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus stands before the crestfallen priests, looking at them with calm authority and solemn gentleness under the temple arches.",
+      "busqueda": "Jesus temple authority",
+      "personajes": [
+        "jesus",
+        "fariseos"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Matthew.",
+  "texto_evangelio": "At that time, when he had come into the temple, the chief priests and the elders of the people came to him as he was teaching, and said, “By what authority do you do these things? Who gave you this authority?” Jesus answered them, “I also will ask you one question, which if you tell me, I likewise will tell you by what authority I do these things. The baptism of John, where was it from? From heaven or from men?” They reasoned with themselves, saying, “If we say, ‘From heaven,’ he will ask us, ‘Why then did you not believe him?’ But if we say, ‘From men,’ we fear the multitude, for all hold John as a prophet.” They answered Jesus, and said, “We don’t know.” He also said to them, “Neither will I tell you by what authority I do these things.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.5,
+      "texto": "A reading from the holy Gospel according to Matthew."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.2,
+      "texto": "At that time, when he had come into the temple, the chief priests and the elders of the people came to him as he was teaching, and said,"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 1,
+      "inicio": 19.55,
+      "texto": "“By what authority do you do these things? Who gave you this authority?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 24.63,
+      "texto": "Jesus answered them,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 26.42,
+      "texto": "“I also will ask you one question, which if you tell me, I likewise will tell you by what authority I do these things. The baptism of John, where was it from? From heaven or from men?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 40.38,
+      "texto": "They reasoned with themselves, saying,"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 43.33,
+      "texto": "“If we say, ‘From heaven,’ he will ask us, ‘Why then did you not believe him?’ But if we say, ‘From men,’ we fear the multitude, for all hold John as a prophet.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 54.84,
+      "texto": "They answered Jesus, and said,"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 3,
+      "inicio": 57.84,
+      "texto": "“We don’t know.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 59.07,
+      "texto": "He also said to them,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 60.81,
+      "texto": "“Neither will I tell you by what authority I do these things.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 64.85,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 68.12,
+      "texto": "To encounter God, you need a sincere and humble heart. When you seek the truth without fear or calculation, the Lord reveals Himself with all His power in your life.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-13T09:13:06+01:00",
+  "run": "49084966525",
+  "libro": "Mateo",
+  "cita_es": "Mateo 21, 23-27",
+  "frase_es": "El bautismo de Juan, ¿de dónde era?",
+  "reflexion_es": "Para encontrarte con Dios hace falta un corazón sincero y humilde. Cuando buscas la verdad sin miedo ni cálculos, el Señor se revela con toda su fuerza a tu vida.",
+  "copiado_de": "2026-12-12T10:16:07+01:00",
+  "modelos_voz": [
     "gemini-3.1-flash-tts-preview"
   ],
-  "intento": "2026-12-12T11:41:50+01:00",
-  "avisos": [
-    "Falta cupo gratuito de Gemini (gemini-3.1-flash-tts-preview): se reintenta más tarde."
-  ]
+  "sincronia": {
+    "frases_oidas": 13,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [
+      "narrador"
+    ],
+    "ok": false
+  },
+  "revision": "pendiente"
 }
