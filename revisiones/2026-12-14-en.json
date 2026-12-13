@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-14",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-13T09:13:06+01:00",
+  "revisado": "2026-12-13T09:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La sincronía de subtítulos del narrador no se pudo comprobar de oído (sincronia.ok falso); el sistema puede rehacerlo una vez."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Idéntico a la WEB Católica Mt 21:23-27",
+    "voces": "✅ Jesús, fariseos y narrador correctos",
+    "frase_clave": "✅ Literal, de Jesús; es el mismo pasaje que el español",
+    "reflexion": "✅ En inglés, doctrinal",
+    "tecnica": "✅ 85,3 s, -14,0 LUFS; audio 7,0–15,3 c/s sin anomalías",
+    "audio": "✅ Sin silencios enormes",
+    "imagenes": "✅ Imágenes del español; fotogramas legibles",
+    "metadatos": "✅ Título y cita coherentes"
+  }
+}
