@@ -29,3 +29,4 @@ no se publica (`texto_figueiredo` lo comprueba).
 - 28/11/2026 (revisor portugués): Mateo 15,29-37; 7,21.24-27; 9,27-31; 9,35–10,1.6-8; Marcos 1,1-8; Lucas 5,17-26; 1,26-38 (lecturas del 2 al 8/12). Ojo: Mateo 10,6 abre comillas porque la lectura del 5/12 salta del 10,1 al 10,6; si otro día se lee 10,5-6 seguidos, revisar las comillas.
 - 05/12/2026 (revisor portugués): Mateo 11,11-19; 11,28-30; 17,10-13; 21,23-32; Juan 1,6-8.19-28 (lecturas del 9 al 15/12; Juan 1,7 y 1,20 tenían notas del OCR mezcladas: redactados desde la Vulgata/Figueiredo).
 - 13/12/2026 (revisor diario): Lucas 7,19-23; Mateo 1,1-24 (lecturas del 16 al 18/12; el OCR de Mateo 1 traía notas mezcladas: redactado desde Figueiredo).
+- 13/12/2026 (revisor portugués): Lucas 1,5-25 y 1,39-66 (lecturas del 19, 21, 22 y 23/12; Lucas 1,40 y 1,45 faltaban en el OCR). Arreglado el comienzo del 16/12 (Lucas 7,19: «Naquele tempo, e João…») y del 18/12 (Mateo 1,18: «Naquele tempo, ora…»).
