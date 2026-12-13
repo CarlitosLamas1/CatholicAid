@@ -1,0 +1,135 @@
+{
+  "fecha": "2026-12-15",
+  "modo": "diario",
+  "cita": "Matthew 21:28-32",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/15.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 84.1,
+  "imagenes": [
+    "dias/2026-12-15_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-15_e1.jpg",
+    "biblioteca/D05",
+    "dias/2026-12-15_e2.jpg",
+    "dias/2026-12-15_e3.jpg",
+    "biblioteca/D01",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R03",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Which of the two did the will of his father?",
+  "reflexion": "God does not look for pretty words, but a humble heart that repents and does his will. It is never too late to make things right through your actions. Will you take that step today?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-15-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "An elderly Jewish father stands by a sunlit vineyard talking earnestly to his two young sons, one turning away reluctantly while the other nods politely.",
+      "busqueda": "two sons vineyard",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The chief priests and elders in dignified robes confer together and answer Jesus with proud self-assurance in the temple courtyard.",
+      "busqueda": "Pharisees temple courtyard",
+      "personajes": [
+        "fariseos"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Jesus speaks with solemn authority and deep compassion under the temple colonnade, gesturing with open hands as he calls his listeners to true repentance.",
+      "busqueda": "Jesus temple teaching",
+      "personajes": [
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Matthew.",
+  "texto_evangelio": "At that time, “But what do you think? A man had two sons, and he came to the first, and said, ‘Son, go work today in my vineyard.’ He answered, ‘I will not,’ but afterward he changed his mind, and went. He came to the second, and said the same thing. He answered, ‘I’m going, sir,’ but he didn’t go. Which of the two did the will of his father?” They said to him, “The first.” Jesus said to them, “Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you. For John came to you in the way of righteousness, and you didn’t believe him; but the tax collectors and the prostitutes believed him. When you saw it, you didn’t even repent afterward, that you might believe him.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "A reading from the holy Gospel according to Matthew."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.63,
+      "texto": "At that time,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 11.14,
+      "texto": "“But what do you think? A man had two sons, and he came to the first, and said, ‘Son, go work today in my vineyard.’ He answered, ‘I will not,’ but afterward he changed his mind, and went. He came to the second, and said the same thing. He answered, ‘I’m going, sir,’ but he didn’t go. Which of the two did the will of his father?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 38.23,
+      "texto": "They said to him,"
+    },
+    {
+      "personaje": "fariseos",
+      "escena": 2,
+      "inicio": 39.78,
+      "texto": "“The first.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 41.13,
+      "texto": "Jesus said to them,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 43.12,
+      "texto": "“Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you. For John came to you in the way of righteousness, and you didn’t believe him; but the tax collectors and the prostitutes believed him. When you saw it, you didn’t even repent afterward, that you might believe him.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 63.6,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 66.74,
+      "texto": "God does not look for pretty words, but a humble heart that repents and does his will. It is never too late to make things right through your actions. Will you take that step today?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-13T11:43:01+01:00",
+  "run": "49098806773",
+  "idioma": "en",
+  "libro": "Mateo",
+  "cita_es": "Mateo 21, 28-32",
+  "frase_es": "los publicanos y las rameras os precederán en el reino de Dios.",
+  "reflexion_es": "Dios no busca palabras bonitas, sino un corazón humilde que se convierta y cumpla su voluntad. Siempre estás a tiempo de rectificar con tus obras. ¿Te animas a dar hoy ese paso?",
+  "copiado_de": "2026-12-13T09:18:19+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
