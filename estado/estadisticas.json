@@ -1,37 +1,37 @@
 {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-13",
   "idiomas": {
     "es": {
       "videos": 7,
-      "visitas": 1901,
-      "gustas": 108,
-      "comentarios": 14,
+      "visitas": 4568,
+      "gustas": 160,
+      "comentarios": 12,
       "mejor": {
-        "fecha": "2026-12-01",
-        "frase": "Mi Padre ha puesto todas las cosas en mis manos.",
-        "visitas": 921
+        "fecha": "2026-12-12",
+        "frase": "el Hijo del hombre va a padecer a manos de ellos.",
+        "visitas": 1513
       }
     },
     "en": {
       "videos": 7,
-      "visitas": 767,
-      "gustas": 53,
-      "comentarios": 10,
+      "visitas": 433,
+      "gustas": 24,
+      "comentarios": 8,
       "mejor": {
-        "fecha": "2026-11-29",
-        "frase": "What I tell you, I tell all: Watch!",
-        "visitas": 318
+        "fecha": "2026-12-09",
+        "frase": "learn from me, for I am gentle and humble in heart",
+        "visitas": 132
       }
     },
     "pt": {
       "videos": 7,
-      "visitas": 1015,
-      "gustas": 40,
+      "visitas": 1077,
+      "gustas": 53,
       "comentarios": 8,
       "mejor": {
-        "fecha": "2026-12-05",
-        "frase": "De graça vocês receberam, de graça deem.",
-        "visitas": 217
+        "fecha": "2026-12-07",
+        "frase": "Homem, os seus pecados estão perdoados.",
+        "visitas": 216
       }
     }
   },
@@ -39,35 +39,31 @@
     "lados": {
       "3.0": {
         "n": 1,
-        "mediana": 174
+        "mediana": 176
       },
       "3.3": {
-        "n": 3,
-        "mediana": 320
+        "n": 1,
+        "mediana": 101
       },
       "3.6": {
         "n": 3,
         "mediana": 81
       },
-      "3.9": {
-        "n": 1,
-        "mediana": 181
-      },
       "4.2": {
-        "n": 1,
-        "mediana": 199
+        "n": 3,
+        "mediana": 201
       },
       "4.5": {
-        "n": 2,
+        "n": 4,
         "mediana": 572
       },
       "4.8": {
-        "n": 2,
-        "mediana": 298
+        "n": 1,
+        "mediana": 1513
       },
       "5.0": {
         "n": 1,
-        "mediana": 275
+        "mediana": 308
       }
     },
     "ganador": null
@@ -87,6 +83,10 @@
     },
     {
       "semana": "2026-W49",
+      "ganador": null
+    },
+    {
+      "semana": "2026-W50",
       "ganador": null
     }
   ]
