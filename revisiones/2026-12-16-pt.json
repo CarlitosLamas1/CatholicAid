@@ -3,20 +3,18 @@
   "idioma": "pt",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-14T10:49:42+01:00",
-  "revisado": "2026-12-14T11:32:39+01:00",
+  "generado": "2026-12-14T11:43:59+01:00",
+  "revisado": "2026-12-14T12:35:00+01:00",
   "motivos": [],
-  "avisos": [
-    "La sincronía no fue del todo fiable: el corte del narrador no se pudo oír (sincronia.ok falso); el sistema puede rehacerlo una vez. En los fotogramas se ven bien los subtítulos."
-  ],
+  "avisos": [],
   "puntos": {
     "fidelidad": "✅ texto idéntico a Figueiredo revisado (Lucas 7,19-23)",
-    "voces": "✅ correctas",
+    "voces": "✅ Bautista, apóstol (discípulos), Jesús y narrador correctos",
     "frase_clave": "✅ literal, de Jesús, 9 palabras, se entiende sola",
     "reflexion": "✅ portugués de Brasil, con «você», doctrinal",
-    "tecnica": "✅ 84,4 s, -14 LUFS",
-    "audio": "✅ más lento 6,5 c/s (Palavra da Salvação, 3,1 s, normal); más rápido 16,1 c/s",
-    "imagenes": "✅ del español, coherentes",
-    "metadatos": "✅ cita y gancho 4,5 s, karaoke activado"
+    "tecnica": "✅ 78,8 s, -13,9 LUFS, sincronía ok",
+    "audio": "✅ más lento 6,7 c/s (Palavra da Salvação, 3 s, normal); más rápido 16,1 c/s",
+    "imagenes": "✅ del español, coherentes; subtítulos legibles en los fotogramas",
+    "metadatos": "✅ cita y título coherentes, gancho 4,5 s, karaoke activado"
   }
 }
