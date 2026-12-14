@@ -8,22 +8,22 @@
   "voces": "gemini",
   "peticiones_voz": 10,
   "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
-  "duracion_s": 84.4,
+  "duracion_s": 78.8,
   "imagenes": [
     "dias/2026-12-16_e1.jpg",
     "evangelistas/lucas.jpg",
     "dias/2026-12-16_e1.jpg",
     "dias/2026-12-16_e2.jpg",
-    "biblioteca/D04",
+    "biblioteca/D08",
     "dias/2026-12-16_e3.jpg",
-    "biblioteca/D07",
+    "biblioteca/D02",
     "evangelistas/lucas.jpg",
     "biblioteca/R04",
     "evangelistas/lucas.jpg"
   ],
   "frase_clave": "bem-aventurado aquele que não se escandalizar por minha causa.",
   "reflexion": "Às vezes Deus age de forma diferente do que você esperava. Não desanime nem duvide do Seu amor; você reconhece hoje os sinais de vida e salvação no seu caminho?",
-  "lufs": -14.0,
+  "lufs": -13.9,
   "gancho_segundos": 4.5,
   "subtitulos_karaoke": true,
   "miniatura": "miniatura.jpg",
@@ -71,79 +71,74 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 10.73,
+      "inicio": 10.35,
       "texto": "Naquele tempo, João chamou dois de seus discípulos e os enviou a Jesus para perguntar:"
     },
     {
       "personaje": "bautista",
       "escena": 1,
-      "inicio": 17.0,
+      "inicio": 16.52,
       "texto": "“Tu és aquele que há de vir, ou devemos esperar outro?”"
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 22.31,
+      "inicio": 21.83,
       "texto": "Chegando eles a Jesus, disseram:"
     },
     {
       "personaje": "apostol",
       "escena": 2,
-      "inicio": 25.34,
+      "inicio": 24.56,
       "texto": "“João Batista nos enviou a ti para perguntar: ‘Tu és aquele que há de vir, ou devemos esperar outro?’”"
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 31.66,
+      "inicio": 30.88,
       "texto": "Naquela mesma hora, Jesus curou muitas pessoas de enfermidades, doenças e espíritos malignos, e deu vista a muitos cegos."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 42.76,
+      "inicio": 40.04,
       "texto": "E, respondendo, disse-lhes:"
     },
     {
       "personaje": "jesus",
       "escena": 3,
-      "inicio": 45.98,
+      "inicio": 42.48,
       "texto": "“Ide e contai a João o que vistes e ouvistes: os cegos veem, os coxos andam, os leprosos ficam limpos, os surdos ouvem, os mortos ressuscitam, aos pobres é anunciado o Evangelho; e bem-aventurado aquele que não se escandalizar por minha causa.”"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 64.46,
+      "inicio": 60.96,
       "texto": "Palavra da Salvação."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 67.55,
+      "inicio": 63.94,
       "texto": "Às vezes Deus age de forma diferente do que você esperava. Não desanime nem duvide do Seu amor; você reconhece hoje os sinais de vida e salvação no seu caminho?",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-14T10:49:42+01:00",
-  "run": "49255312641",
+  "generado": "2026-12-14T11:43:59+01:00",
+  "run": "49266114134",
   "idioma": "pt",
   "libro": "Lucas",
   "cita_es": "Lucas 7, 19-23",
   "frase_es": "bienaventurado aquel que no se escandalizare de mi proceder.",
   "reflexion_es": "A veces Dios actúa de forma distinta a como tú esperabas. No te desanimes ni dudes de su amor; ¿reconoces hoy sus signos de vida y salvación en tu camino?",
   "copiado_de": "2026-12-14T09:16:42+01:00",
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview (pago)"
-  ],
   "sincronia": {
     "frases_oidas": 10,
     "frases_por_pausas": [],
-    "cortes_sin_oir": [
-      "narrador"
-    ],
+    "cortes_sin_oir": [],
     "regrabados_por_bordes": [],
-    "ok": false
+    "ok": true
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
