@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-16",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-14T09:16:42+01:00",
+  "revisado": "2026-12-14T09:32:21+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave usa «escandalizare», algo antigua, pero se entiende y es literal.",
+    "El texto empieza «En aquel tiempo, y Juan, llamando…», un poco forzado, aunque es el texto revisado y es fiel."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Lucas 7, 19-23 coincide con citas.json",
+    "voces": "✅ Juan Bautista, multitud y Jesús correctos",
+    "frase_clave": "⚠️ literal y de Jesús, 9 palabras; algo arcaica pero se entiende sola",
+    "reflexion": "✅ cálida y doctrinalmente correcta",
+    "tecnica": "✅ 78 s, -14 LUFS",
+    "audio": "✅ más lento 7,2 c/s (Palabra del Señor, 2,5 s, normal); más rápido 19,6 c/s",
+    "imagenes": "✅ tres imágenes devocionales, coherentes; hoja de fotogramas legible",
+    "metadatos": "✅ título Lucas, fecha y cita coherentes"
+  }
+}
