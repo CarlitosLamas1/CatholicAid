@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-16",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-14T10:47:47+01:00",
+  "revisado": "2026-12-14T11:32:39+01:00",
+  "motivos": [],
+  "avisos": [
+    "El texto dice «At that time, john,» con «john» en minúscula (se ve en el subtítulo); es un fallo menor del montaje del texto, no cambia el sentido."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a la unión de fragmentos y a la WEB (Lucas 7,19-23); salvo «john» en minúscula",
+    "voces": "✅ narrador, bautista, apostol y jesus correctos",
+    "frase_clave": "✅ literal, de Jesús, 11 palabras, se entiende sola",
+    "reflexion": "✅ inglés, cálida y doctrinal",
+    "tecnica": "✅ 77,8 s, -14 LUFS",
+    "audio": "✅ más lento 8,2 c/s (Gospel of the Lord, 2,8 s, normal); más rápido 16,8 c/s",
+    "imagenes": "✅ del español, coherentes; fotogramas legibles",
+    "metadatos": "✅ cita y gancho 4,8 s, karaoke activado"
+  }
+}

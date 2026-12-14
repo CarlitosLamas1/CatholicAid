@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-16",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-14T10:49:42+01:00",
+  "revisado": "2026-12-14T11:32:39+01:00",
+  "motivos": [],
+  "avisos": [
+    "La sincronía no fue del todo fiable: el corte del narrador no se pudo oír (sincronia.ok falso); el sistema puede rehacerlo una vez. En los fotogramas se ven bien los subtítulos."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a Figueiredo revisado (Lucas 7,19-23)",
+    "voces": "✅ correctas",
+    "frase_clave": "✅ literal, de Jesús, 9 palabras, se entiende sola",
+    "reflexion": "✅ portugués de Brasil, con «você», doctrinal",
+    "tecnica": "✅ 84,4 s, -14 LUFS",
+    "audio": "✅ más lento 6,5 c/s (Palavra da Salvação, 3,1 s, normal); más rápido 16,1 c/s",
+    "imagenes": "✅ del español, coherentes",
+    "metadatos": "✅ cita y gancho 4,5 s, karaoke activado"
+  }
+}
