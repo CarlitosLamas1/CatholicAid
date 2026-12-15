@@ -1,0 +1,141 @@
+{
+  "fecha": "2026-12-17",
+  "modo": "diario",
+  "cita": "Mateo 1, 1-17",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/17.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 131.1,
+  "imagenes": [
+    "dias/2026-12-17_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-17_e1.jpg",
+    "biblioteca/D10",
+    "biblioteca/D07",
+    "dias/2026-12-17_e2.jpg",
+    "biblioteca/D04",
+    "biblioteca/D01",
+    "dias/2026-12-17_e3.jpg",
+    "biblioteca/D03",
+    "dias/2026-12-17_e4.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R05",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Genealogía de Jesucristo, hijo de David, hijo de Abraham.",
+  "reflexion": "Jesús entra en nuestra historia real, con sus luces y sombras, para salvarte. Acoge al Señor en tu debilidad: ¿le permites transformar hoy tu vida?",
+  "lufs": -13.9,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-17.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "The patriarch Abraham stands under a starry sky outdoors, looking up toward heaven with deep reverence and faith.",
+      "busqueda": "patriarch Abraham",
+      "personajes": []
+    },
+    {
+      "numero": 2,
+      "descripcion": "King David sitting in his palace court, playing a harp with expression of prayerful adoration and devotion.",
+      "busqueda": "king David",
+      "personajes": []
+    },
+    {
+      "numero": 3,
+      "descripcion": "Saint Joseph and the Virgin Mary gazing tenderly at the infant Jesus wrapped in swaddling clothes in a humble home.",
+      "busqueda": "holy family",
+      "personajes": [
+        "maria",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "A majestic family tree bathed in heavenly golden sunlight symbolising the generations from Abraham to Christ.",
+      "busqueda": "genealogy tree",
+      "personajes": [
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "Genealogía de Jesucristo, hijo de David, hijo de Abraham. Abraham engendró a Isaac. Isaac engendró a Jacob. Jacob engendró a Judas y a sus hermanos. Judas engendró de Tamar a Fares y a Zara. Fares engendró a Esrón. Esrón engendró a Aram. Aram engendró a Aminadab. Aminadab engendró a Naasón. Naasón engendró a Salmón. Salmón engendró de Rahab a Booz. Booz engendró de Rut a Obed. Obed engendró a Jesé. Jesé engendró al rey David. El rey David engendró a Salomón de la que fue mujer de Urías. Salomón engendró a Roboam. Roboam engendró a Abías. Abías engendró a Asá. Asá engendró a Josafat. Josafat engendró a Joram. Joram engendró a Ozías. Ozías engendró a Joatam. Joatam engendró a Acaz. Acaz engendró a Ezequías. Ezequías engendró a Manasés. Manasés engendró a Amón. Amón engendró a Josías. Josías engendró a Jeconías y a sus hermanos, cerca del tiempo de la deportación de los judíos a Babilonia. Y después que fueron deportados a Babilonia: Jeconías engendró a Salatiel. Salatiel engendró a Zorobabel. Zorobabel engendró a Abiud. Abiud engendró a Eliacim. Eliacim engendró a Azor. Azor engendró a Sadoc. Sadoc engendró a Aquim. Aquim engendró a Eliud. Eliud engendró a Eleazar. Eleazar engendró a Matán. Matán engendró a Jacob. Y Jacob engendró a José, el esposo de María, de la cual nació Jesús, por sobrenombre Cristo. Así son catorce todas las generaciones desde Abraham hasta David; y las de David hasta la deportación a Babilonia, catorce generaciones; y también catorce las generaciones desde la deportación a Babilonia hasta Cristo.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.8,
+      "texto": "Genealogía de Jesucristo, hijo de David, hijo de Abraham. Abraham engendró a Isaac. Isaac engendró a Jacob. Jacob engendró a Judas y a sus hermanos. Judas engendró de Tamar a Fares y a Zara. Fares engendró a Esrón. Esrón engendró a Aram. Aram engendró a Aminadab. Aminadab engendró a Naasón. Naasón engendró a Salmón. Salmón engendró de Rahab a Booz. Booz engendró de Rut a Obed. Obed engendró a Jesé. Jesé engendró al rey David."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 44.8,
+      "texto": "El rey David engendró a Salomón de la que fue mujer de Urías. Salomón engendró a Roboam. Roboam engendró a Abías. Abías engendró a Asá. Asá engendró a Josafat. Josafat engendró a Joram. Joram engendró a Ozías. Ozías engendró a Joatam. Joatam engendró a Acaz. Acaz engendró a Ezequías. Ezequías engendró a Manasés. Manasés engendró a Amón. Amón engendró a Josías. Josías engendró a Jeconías y a sus hermanos, cerca del tiempo de la deportación de los judíos a Babilonia."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 77.08,
+      "texto": "Y después que fueron deportados a Babilonia: Jeconías engendró a Salatiel. Salatiel engendró a Zorobabel. Zorobabel engendró a Abiud. Abiud engendró a Eliacim. Eliacim engendró a Azor. Azor engendró a Sadoc. Sadoc engendró a Aquim. Aquim engendró a Eliud. Eliud engendró a Eleazar. Eleazar engendró a Matán. Matán engendró a Jacob. Y Jacob engendró a José, el esposo de María, de la cual nació Jesús, por sobrenombre Cristo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 104.04,
+      "texto": "Así son catorce todas las generaciones desde Abraham hasta David; y las de David hasta la deportación a Babilonia, catorce generaciones; y también catorce las generaciones desde la deportación a Babilonia hasta Cristo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 116.58,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 118.98,
+      "texto": "Jesús entra en nuestra historia real, con sus luces y sombras, para salvarte. Acoge al Señor en tu debilidad: ¿le permites transformar hoy tu vida?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-15T09:33:20+01:00",
+  "estilo_imagenes": "acuarela",
+  "reparto_visual": [
+    {
+      "nombre": "Abraham",
+      "aspecto": "An elderly patriarch with a long white beard, wearing a rustic brown wool tunic and beige cloak."
+    },
+    {
+      "nombre": "King David",
+      "aspecto": "A middle-aged king with a dark beard, wearing a royal blue tunic and golden crown."
+    },
+    {
+      "nombre": "Joseph",
+      "aspecto": "A gentle carpenter in his late thirties with a short brown beard, wearing a olive green tunic."
+    }
+  ],
+  "run": "49493540502",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
