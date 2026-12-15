@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-17",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-15T10:51:26+01:00",
+  "revisado": "2026-12-15T11:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave es el arranque de la genealogía (la lectura no tiene palabras de Jesús); es literal y se entiende, aunque no es memorable.",
+    "Una de las imágenes de la biblioteca muestra al Sagrado Corazón durante la lista de nombres (Aminadabe…); es devocional y no impide publicar."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a Figueiredo revisado, Mateus 1,1-17",
+    "voces": "✅ solo narrador (sin diálogo)",
+    "frase_clave": "⚠️ literal, 12 palabras, igual que la del español",
+    "reflexion": "✅ portugués de Brasil, 29 palabras, con «você»",
+    "tecnica": "✅ 167,1 s, -13,9 LUFS",
+    "audio": "✅ más lento: fragmento 5 (5,8 c/s, solo 3,5 s: «Palavra da Salvação.»); más rápido: fragmento 4 (10,7 c/s)",
+    "imagenes": "✅ acuarela devocional, fotogramas legibles, subtítulos visibles",
+    "metadatos": "✅ Mateus 1,1-17, título de São Mateus, subtítulos karaoke"
+  },
+  "idioma": "pt"
+}
