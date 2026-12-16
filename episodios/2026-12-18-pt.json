@@ -140,6 +140,14 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "pendiente",
-  "rehechos": 1
+  "revision": "ok",
+  "rehechos": 1,
+  "youtube": {
+    "id": "O_2PZINMHHk",
+    "url": "https://youtu.be/O_2PZINMHHk",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-18T06:30:00Z"
+  }
 }
