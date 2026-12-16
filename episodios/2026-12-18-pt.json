@@ -15,8 +15,8 @@
     "dias/2026-12-18_e1.jpg",
     "biblioteca/D09",
     "dias/2026-12-18_e2.jpg",
-    "biblioteca/D05",
     "biblioteca/D01",
+    "biblioteca/D03",
     "dias/2026-12-18_e3.jpg",
     "evangelistas/mateo.jpg",
     "biblioteca/D10",
@@ -123,17 +123,14 @@
       "reflexion": true
     }
   ],
-  "generado": "2026-12-16T09:58:11+01:00",
-  "run": "49756128042",
+  "generado": "2026-12-16T11:15:30+01:00",
+  "run": "49770600841",
   "idioma": "pt",
   "libro": "Mateo",
   "cita_es": "Mateo 1, 18-24",
   "frase_es": "Mirad: la virgen concebirá y dará a luz un hijo",
   "reflexion_es": "Dios entra en nuestra historia de manera humilde y pide nuestra confianza. Como san José, no temas acoger los planes del Señor en tu vida, aunque a veces no los comprendas del todo.",
   "copiado_de": "2026-12-16T09:23:00+01:00",
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview (pago)"
-  ],
   "sincronia": {
     "frases_oidas": 10,
     "frases_por_pausas": [],
@@ -143,6 +140,6 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
