@@ -140,5 +140,13 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "youtube": {
+    "id": "VRF_k_LbtT8",
+    "url": "https://youtu.be/VRF_k_LbtT8",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-18T06:30:00Z"
+  }
 }
