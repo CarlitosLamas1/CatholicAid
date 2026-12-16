@@ -73,10 +73,13 @@
       "por": "claude"
     },
     "UgwZJ90uCI9lI19klyx4AaABAg": {
-      "tipo": "pendiente",
+      "tipo": "ignorar",
       "publicado": "2026-12-16T07:42:19+00:00",
       "desde": "2026-12-16T09:33:23.324084+01:00",
-      "listo": "2026-12-16T09:56:19+00:00"
+      "listo": "2026-12-16T09:56:19+00:00",
+      "motivo": "solo emoji",
+      "respuesta": "",
+      "por": "claude"
     }
   },
   "respondidos": [
