@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-18",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-16T11:01:10+01:00",
+  "revisado": "2026-12-16T11:32:48+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave es del ángel (la lectura no tiene palabras de Jesús), literal y se entiende sola; en español es otro tramo del mismo pasaje (la virgen concebirá)."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Idéntico a la WEB Catholic, Mt 1,18-24",
+    "voces": "✅ narrador y ángel (hombre) correctos",
+    "frase_clave": "⚠️ «She shall give birth to a son.» literal, del ángel; algo floja pero se entiende",
+    "reflexion": "✅ en inglés, doctrinal, 2 frases",
+    "tecnica": "✅ 103,9 s, -14,1 LUFS, sincronía ok",
+    "audio": "✅ más lento 10,3 c/s (fragmento corto), más rápido 15,0 c/s",
+    "imagenes": "✅ reutilizadas del español; fotogramas legibles",
+    "metadatos": "✅ cita Matthew 1:18-24, gancho 3,6 s, karaoke"
+  }
+}
