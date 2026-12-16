@@ -132,5 +132,13 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "youtube": {
+    "id": "Qbj84QGnNws",
+    "url": "https://youtu.be/Qbj84QGnNws",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-17T06:30:00Z"
+  }
 }
