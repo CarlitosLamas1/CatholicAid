@@ -170,5 +170,10 @@
     "id": "1186835227642937",
     "enlace": "https://www.facebook.com/reel/1186835227642937"
   },
-  "instagram_historia": "18127748209989583"
+  "instagram_historia": "18127748209989583",
+  "tiktok": {
+    "publish_id": "v_pub_file~v2-1.7719785519781382166",
+    "estado": "PUBLISH_COMPLETE",
+    "privacidad": "SELF_ONLY"
+  }
 }
