@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-17",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-16T09:25:56+01:00",
+  "revisado": "2026-12-16T10:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave en inglés es un trozo final de la genealogía («from whom was born Jesus…»), algo floja; la del español es otra y se corrige allí.",
+    "Sale la imagen de Jesús durante la genealogía (biblioteca); mejorable."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a la WEB, Mateo 1:1-17",
+    "voces": "✅ todo narrador",
+    "frase_clave": "⚠️ literal pero floja",
+    "reflexion": "✅ inglés, 2 frases",
+    "tecnica": "✅ 170 s; -14,0 LUFS",
+    "audio": "✅ 7,8 c/s en fragmento de 3 s (normal); resto 12–15",
+    "imagenes": "✅ reutilizadas; subtítulos legibles",
+    "metadatos": "✅ cita y fecha coherentes"
+  }
+}

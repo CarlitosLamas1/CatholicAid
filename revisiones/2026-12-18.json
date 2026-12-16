@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-18",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-16T09:23:00+01:00",
+  "revisado": "2026-12-16T10:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave es del ángel/Isaías (la lectura no trae palabras de Jesús); sirve y se entiende sola.",
+    "En la escena del ángel sale la imagen de Jesús de la biblioteca mientras se lee la profecía; es mejorable, no grave."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Mateo 1, 18-24 coincide con citas.json",
+    "voces": "✅ ángel y profecía con «hombre», narración con narrador",
+    "frase_clave": "⚠️ literal, 10 palabras, de la lectura (no de Jesús, que no habla)",
+    "reflexion": "✅ cálida y fiel, ~30 palabras",
+    "tecnica": "✅ 94,9 s; -13,9 LUFS",
+    "audio": "✅ más lento 7,1 c/s (2,5 s, normal); más rápido 18,2 c/s",
+    "imagenes": "✅ tres óleos coherentes (José y el ángel iguales entre escenas); fotogramas legibles",
+    "metadatos": "✅ Mateo, fecha y cita coherentes"
+  }
+}
