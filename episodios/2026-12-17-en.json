@@ -2,13 +2,135 @@
   "fecha": "2026-12-17",
   "idioma": "en",
   "modo": "diario",
-  "estado": "fallido",
-  "error": "No se pudieron generar las voces (¿cupo de Gemini agotado?). No se publica para no cambiar las voces de los personajes: vuelve a lanzarlo más tarde.",
-  "cupo_agotado": [
+  "cita": "Matthew 1:1-17",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/17.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 170.0,
+  "imagenes": [
+    "dias/2026-12-17_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-17_e1.jpg",
+    "biblioteca/D01",
+    "biblioteca/D08",
+    "dias/2026-12-17_e2.jpg",
+    "biblioteca/D06",
+    "biblioteca/D07",
+    "biblioteca/D03",
+    "biblioteca/D02",
+    "dias/2026-12-17_e3.jpg",
+    "dias/2026-12-17_e4.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R05",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "from whom was born Jesus, who is called Christ.",
+  "reflexion": "Jesus enters our real history, with its lights and shadows, to save you. Welcome the Lord into your weakness: do you allow him to transform your life today?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-17-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "The patriarch Abraham stands under a starry sky outdoors, looking up toward heaven with deep reverence and faith.",
+      "busqueda": "Abraham starry sky",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "King David sitting in his palace court, playing a harp with expression of prayerful adoration and devotion.",
+      "busqueda": "King David harp",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Saint Joseph and the Virgin Mary gazing tenderly at the infant Jesus wrapped in swaddling clothes in a humble home.",
+      "busqueda": "Holy Family Nativity",
+      "personajes": [
+        "jesus",
+        "maria",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "A majestic family tree bathed in heavenly golden sunlight symbolising the generations from Abraham to Christ.",
+      "busqueda": "Jesse Tree sunlight",
+      "personajes": []
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Matthew.",
+  "texto_evangelio": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham. Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers. Judah became the father of Perez and Zerah by Tamar. Perez became the father of Hezron. Hezron became the father of Ram. Ram became the father of Amminadab. Amminadab became the father of Nahshon. Nahshon became the father of Salmon. Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse. Jesse became the father of King David. David the king became the father of Solomon by her who had been Uriah’s wife. Solomon became the father of Rehoboam. Rehoboam became the father of Abijah. Abijah became the father of Asa. Asa became the father of Jehoshaphat. Jehoshaphat became the father of Joram. Joram became the father of Uzziah. Uzziah became the father of Jotham. Jotham became the father of Ahaz. Ahaz became the father of Hezekiah. Hezekiah became the father of Manasseh. Manasseh became the father of Amon. Amon became the father of Josiah. Josiah became the father of Jechoniah and his brothers at the time of the exile to Babylon. After the exile to Babylon, Jechoniah became the father of Shealtiel. Shealtiel became the father of Zerubbabel. Zerubbabel became the father of Abiud. Abiud became the father of Eliakim. Eliakim became the father of Azor. Azor became the father of Zadok. Zadok became the father of Achim. Achim became the father of Eliud. Eliud became the father of Eleazar. Eleazar became the father of Matthan. Matthan became the father of Jacob. Jacob became the father of Joseph, the husband of Mary, from whom was born Jesus, who is called Christ. So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.74,
+      "texto": "A reading from the holy Gospel according to Matthew."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.57,
+      "texto": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham. Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers. Judah became the father of Perez and Zerah by Tamar. Perez became the father of Hezron. Hezron became the father of Ram. Ram became the father of Amminadab. Amminadab became the father of Nahshon. Nahshon became the father of Salmon. Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse. Jesse became the father of King David."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 55.25,
+      "texto": "David the king became the father of Solomon by her who had been Uriah’s wife. Solomon became the father of Rehoboam. Rehoboam became the father of Abijah. Abijah became the father of Asa. Asa became the father of Jehoshaphat. Jehoshaphat became the father of Joram. Joram became the father of Uzziah. Uzziah became the father of Jotham. Jotham became the father of Ahaz. Ahaz became the father of Hezekiah. Hezekiah became the father of Manasseh. Manasseh became the father of Amon. Amon became the father of Josiah. Josiah became the father of Jechoniah and his brothers at the time of the exile to Babylon. After the exile to Babylon, Jechoniah became the father of Shealtiel. Shealtiel became the father of Zerubbabel. Zerubbabel became the father of Abiud. Abiud became the father of Eliakim. Eliakim became the father of Azor. Azor became the father of Zadok. Zadok became the father of Achim. Achim became the father of Eliud. Eliud became the father of Eleazar. Eleazar became the father of Matthan. Matthan became the father of Jacob."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 126.7,
+      "texto": "Jacob became the father of Joseph, the husband of Mary, from whom was born Jesus, who is called Christ."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 135.02,
+      "texto": "So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 150.99,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 153.95,
+      "texto": "Jesus enters our real history, with its lights and shadows, to save you. Welcome the Lord into your weakness: do you allow him to transform your life today?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-16T09:25:56+01:00",
+  "run": "49749387447",
+  "libro": "Mateo",
+  "cita_es": "Mateo 1, 1-17",
+  "frase_es": "Genealogía de Jesucristo, hijo de David, hijo de Abraham.",
+  "reflexion_es": "Jesús entra en nuestra historia real, con sus luces y sombras, para salvarte. Acoge al Señor en tu debilidad: ¿le permites transformar hoy tu vida?",
+  "copiado_de": "2026-12-15T09:33:20+01:00",
+  "modelos_voz": [
     "gemini-3.1-flash-tts-preview"
   ],
-  "intento": "2026-12-15T10:43:57+01:00",
-  "avisos": [
-    "Falta cupo gratuito de Gemini (gemini-3.1-flash-tts-preview): se reintenta más tarde."
-  ]
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
 }
