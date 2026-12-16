@@ -1,0 +1,147 @@
+{
+  "fecha": "2026-12-18",
+  "modo": "diario",
+  "cita": "Mateus 1,18-24",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/18.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 10,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 105.6,
+  "imagenes": [
+    "dias/2026-12-18_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-18_e1.jpg",
+    "biblioteca/D09",
+    "dias/2026-12-18_e2.jpg",
+    "biblioteca/D05",
+    "biblioteca/D01",
+    "dias/2026-12-18_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/D10",
+    "biblioteca/D10",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Eis que a virgem conceberá e dará à luz um filho",
+  "reflexion": "Deus entra em nossa história de maneira humilde e pede nossa confiança. Como são José, não tenha medo de acolher os planos do Senhor em sua vida, mesmo sem compreendê-los totalmente.",
+  "lufs": -13.9,
+  "gancho_segundos": 4.8,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-18-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside a rustic Nazareth home, the Virgin Mary sits in quiet, graceful prayer, while Joseph sits apart in deep, thoughtful contemplation.",
+      "busqueda": "Joseph Mary Nazareth",
+      "personajes": [
+        "maria",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "While Joseph rests asleep on a simple mat, a radiant Angel appears beside him bathed in warm celestial light, gently speaking divine comfort.",
+      "busqueda": "dream of Joseph",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Awakened with peaceful conviction, Joseph tenderly welcomes the Virgin Mary into his home, holding her hand with protective affection.",
+      "busqueda": "Joseph takes Mary",
+      "personajes": [
+        "maria",
+        "hombre"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus.",
+  "texto_evangelio": "Ora, o nascimento de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José e, antes de viverem juntos, achou-se que ela tinha concebido por obra do Espírito Santo. José, seu esposo, que era justo e não queria difamá-la, resolveu deixá-la em segredo. Mas, enquanto ele pensava nisso, eis que lhe apareceu em sonhos um anjo do Senhor, que disse: “José, filho de Davi, não temas receber Maria, tua mulher, porque o que nela foi gerado é obra do Espírito Santo. Ela dará à luz um filho, e lhe darás o nome de Jesus, porque ele salvará o seu povo dos pecados deles.” Tudo isso aconteceu para que se cumprisse o que o Senhor disse pelo profeta: “Eis que a virgem conceberá e dará à luz um filho, e o chamarão pelo nome de Emanuel”, que quer dizer: Deus conosco. Despertando do sono, José fez como o anjo do Senhor lhe havia mandado e recebeu sua mulher.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.4,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Mateus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.9,
+      "texto": "Ora, o nascimento de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José e, antes de viverem juntos, achou-se que ela tinha concebido por obra do Espírito Santo. José, seu esposo, que era justo e não queria difamá-la, resolveu deixá-la em segredo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 33.54,
+      "texto": "Mas, enquanto ele pensava nisso, eis que lhe apareceu em sonhos um anjo do Senhor, que disse:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 40.67,
+      "texto": "“José, filho de Davi, não temas receber Maria, tua mulher, porque o que nela foi gerado é obra do Espírito Santo. Ela dará à luz um filho, e lhe darás o nome de Jesus, porque ele salvará o seu povo dos pecados deles.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 57.01,
+      "texto": "Tudo isso aconteceu para que se cumprisse o que o Senhor disse pelo profeta:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 62.66,
+      "texto": "“Eis que a virgem conceberá e dará à luz um filho, e o chamarão pelo nome de Emanuel”,"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 69.67,
+      "texto": "que quer dizer: Deus conosco."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 73.61,
+      "texto": "Despertando do sono, José fez como o anjo do Senhor lhe havia mandado e recebeu sua mulher."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 82.53,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 85.75,
+      "texto": "Deus entra em nossa história de maneira humilde e pede nossa confiança. Como são José, não tenha medo de acolher os planos do Senhor em sua vida, mesmo sem compreendê-los totalmente.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-16T09:58:11+01:00",
+  "run": "49756128042",
+  "idioma": "pt",
+  "libro": "Mateo",
+  "cita_es": "Mateo 1, 18-24",
+  "frase_es": "Mirad: la virgen concebirá y dará a luz un hijo",
+  "reflexion_es": "Dios entra en nuestra historia de manera humilde y pide nuestra confianza. Como san José, no temas acoger los planes del Señor en tu vida, aunque a veces no los comprendas del todo.",
+  "copiado_de": "2026-12-16T09:23:00+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 10,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [],
+    "ok": false
+  },
+  "revision": "pendiente"
+}
