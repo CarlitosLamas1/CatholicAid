@@ -1,24 +1,24 @@
 {
   "fecha": "2026-12-18",
+  "idioma": "pt",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-16T09:58:11+01:00",
-  "revisado": "2026-12-16T10:32:28+01:00",
+  "generado": "2026-12-16T11:15:30+01:00",
+  "revisado": "2026-12-16T11:32:48+01:00",
   "motivos": [],
   "avisos": [
-    "La frase clave es del ángel (la lectura no tiene palabras de Jesús); es literal y se entiende sola.",
-    "El registro marca sincronía no fiable en el narrador (cortes_sin_oir); publicar.py decidirá si rehace. En los fotogramas los subtítulos coinciden con el audio.",
-    "Durante las palabras del ángel salen imágenes de Jesús de la biblioteca; son devocionales y no impiden publicar."
+    "La frase clave es del ángel (sin palabras de Jesús); literal y se entiende sola.",
+    "El registro marca cortes_sin_oir del narrador (sincronía no fiable); ya es una versión rehecha. En los fotogramas los subtítulos coinciden con el audio.",
+    "Durante las palabras del ángel sale una imagen de Jesús de la biblioteca (devocional); no impide publicar."
   ],
   "puntos": {
-    "fidelidad": "✅ texto idéntico a Figueiredo revisado, Mateus 1,18-24",
-    "voces": "✅ ángel en «hombre», narrador en narrador",
-    "frase_clave": "⚠️ literal, 10 palabras, igual que la del español",
-    "reflexion": "✅ portugués de Brasil, 31 palabras, con «você»",
+    "fidelidad": "✅ Idéntico a Figueiredo revisado, Mt 1,18-24",
+    "voces": "✅ narrador y ángel (hombre) correctos",
+    "frase_clave": "✅ literal, del ángel, se entiende sola",
+    "reflexion": "✅ en portugués de Brasil, ‘você’",
     "tecnica": "✅ 105,6 s, -13,9 LUFS",
-    "audio": "✅ más lento: «Palavra da Salvação.» (6,2 c/s, solo 3,2 s); más rápido: fragmento 4 (13,5 c/s)",
-    "imagenes": "✅ óleo devocional, subtítulos legibles, coherencia correcta",
-    "metadatos": "✅ Mateus 1,18-24, São Mateus, karaoke"
-  },
-  "idioma": "pt"
+    "audio": "✅ más lento 6,2 c/s (fragmento corto de 3 s), más rápido 13,5 c/s",
+    "imagenes": "✅ reutilizadas del español; fotogramas legibles",
+    "metadatos": "✅ Mateus 1,18-24, karaoke"
+  }
 }
