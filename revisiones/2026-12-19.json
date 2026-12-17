@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-19",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-17T09:24:43+01:00",
+  "revisado": "2026-12-17T09:32:27+01:00",
+  "motivos": [],
+  "avisos": [
+    "Varias escenas del medio (hacia los segundos 59–103) usan imágenes de biblioteca con Jesús (rezando, abrazando a alguien) mientras habla el ángel Gabriel: Jesús no sale en esta lectura. Son imágenes genéricas de biblioteca, no se pueden repintar; mejorable, no impide publicar.",
+    "Las imágenes del día (Zacarías y Gabriel, la multitud, Isabel) son coherentes y devocionales; Zacarías se parece en las dos escenas con él. Aparece una firma pequeña en la esquina de las imágenes pintadas."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio (script)",
+    "voces": "✅ Zacarías, Gabriel (hombre) e Isabel correctos; sin palabras de Jesús",
+    "frase_clave": "✅ «Será para ti motivo de gozo y alegría», 8 palabras, literal, se entiende sola",
+    "reflexion": "✅ 28 palabras, cálida y doctrinalmente correcta",
+    "tecnica": "✅ 161,1 s; -13,9 LUFS; sincronía ok",
+    "audio": "✅ más lento: fragmento 10 «Palabra del Señor.» 7,6 car/s (2,4 s, normal); más rápido: fragmento 7, 18,5 car/s",
+    "imagenes": "⚠️ imágenes de biblioteca con Jesús en una lectura sin Jesús; las del día bien",
+    "metadatos": "✅ Lucas 1, 5-25 coherente con citas.json y evangelista Lucas"
+  }
+}
