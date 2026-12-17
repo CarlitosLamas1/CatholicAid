@@ -1,0 +1,163 @@
+{
+  "fecha": "2026-12-19",
+  "modo": "diario",
+  "cita": "Lucas 1, 5-25",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/19.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 12,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 161.1,
+  "imagenes": [
+    "dias/2026-12-19_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-19_e1.jpg",
+    "biblioteca/D07",
+    "biblioteca/D08",
+    "biblioteca/D05",
+    "biblioteca/D01",
+    "biblioteca/D10",
+    "biblioteca/D06",
+    "dias/2026-12-19_e2.jpg",
+    "dias/2026-12-19_e3.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R01",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Será para ti motivo de gozo y alegría",
+  "reflexion": "Dios nunca olvida tus oraciones, aunque a veces sientas que tarda en responder. Confía plenamente en su amor, pues Él siempre cumple sus promesas a su debido tiempo.",
+  "lufs": -13.9,
+  "gancho_segundos": 3.9,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-19.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside the dim, sacred sanctuary of the temple, the elderly priest Zechariah stands in awe before the incense altar as the angel Gabriel appears enveloped in heavenly light.",
+      "busqueda": "Zechariah angel altar",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "On the stone steps outside the sanctuary, Zechariah gestures silently with troubled awe to the astonished multitude waiting in the sunny temple court.",
+      "busqueda": "Zechariah temple steps",
+      "personajes": [
+        "hombre",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "In a peaceful, warm room in the Judean hill country, elderly Elizabeth rests her hands over her womb with serene, tearful gratitude.",
+      "busqueda": "Saint Elizabeth",
+      "personajes": [
+        "isabel"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, en tiempos de Herodes, rey de Judea, hubo un sacerdote llamado Zacarías, de la clase sacerdotal de Abías, cuya mujer, llamada Isabel, era también de la descendencia de Aarón. Ambos eran justos ante Dios, y cumplían irreprensiblemente todos los mandamientos y preceptos del Señor. No tenían hijos, porque Isabel era estéril, y ambos eran de edad avanzada. Sucedió que, mientras Zacarías ejercía el sacerdocio ante Dios por el turno de su clase, le tocó en suerte, según la costumbre de los sacerdotes, entrar en el santuario del Señor para ofrecer el incienso; y toda la multitud del pueblo estaba fuera, orando, durante la ofrenda del incienso. Entonces se le apareció un ángel del Señor, de pie a la derecha del altar del incienso. Al verlo, Zacarías se estremeció y quedó sobrecogido de temor. Pero el ángel le dijo: “No temas, Zacarías, porque tu oración ha sido escuchada: tu mujer, Isabel, te dará un hijo, y le pondrás por nombre Juan. Será para ti motivo de gozo y alegría, y muchos se alegrarán de su nacimiento, porque será grande ante el Señor. No beberá vino ni licor, y estará lleno del Espíritu Santo ya desde el seno de su madre; y convertirá a muchos de los hijos de Israel al Señor, su Dios. Irá delante de él con el espíritu y el poder de Elías, para reconciliar los corazones de los padres con los hijos, y llevar a los incrédulos a la prudencia de los justos, a fin de preparar al Señor un pueblo bien dispuesto.” Zacarías dijo al ángel: “¿Cómo podré estar seguro de esto? Porque yo soy viejo, y mi mujer es de edad avanzada.” El ángel le respondió: “Yo soy Gabriel, que asisto ante Dios, y he sido enviado para hablarte y darte esta buena noticia. Y desde ahora quedarás mudo y no podrás hablar hasta el día en que sucedan estas cosas, por no haber creído mis palabras, que se cumplirán a su tiempo.” Entre tanto, el pueblo estaba esperando a Zacarías y se extrañaba de que tardase tanto en el santuario. Cuando salió, no podía hablarles; y comprendieron que había tenido una visión en el santuario. Él les hacía señas y permanecía mudo. Cumplidos los días de su ministerio, volvió a su casa. Poco después, su mujer, Isabel, concibió, y estuvo cinco meses ocultándose. Decía: “Esto es lo que el Señor ha hecho conmigo, ahora que se ha dignado quitar mi oprobio de entre los hombres.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.5,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.22,
+      "texto": "En aquel tiempo, en tiempos de Herodes, rey de Judea, hubo un sacerdote llamado Zacarías, de la clase sacerdotal de Abías, cuya mujer, llamada Isabel, era también de la descendencia de Aarón. Ambos eran justos ante Dios, y cumplían irreprensiblemente todos los mandamientos y preceptos del Señor. No tenían hijos, porque Isabel era estéril, y ambos eran de edad avanzada. Sucedió que, mientras Zacarías ejercía el sacerdocio ante Dios por el turno de su clase, le tocó en suerte, según la costumbre de los sacerdotes, entrar en el santuario del Señor para ofrecer el incienso; y toda la multitud del pueblo estaba fuera, orando, durante la ofrenda del incienso. Entonces se le apareció un ángel del Señor, de pie a la derecha del altar del incienso. Al verlo, Zacarías se estremeció y quedó sobrecogido de temor. Pero el ángel le dijo:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 58.07,
+      "texto": "“No temas, Zacarías, porque tu oración ha sido escuchada: tu mujer, Isabel, te dará un hijo, y le pondrás por nombre Juan. Será para ti motivo de gozo y alegría, y muchos se alegrarán de su nacimiento, porque será grande ante el Señor. No beberá vino ni licor, y estará lleno del Espíritu Santo ya desde el seno de su madre; y convertirá a muchos de los hijos de Israel al Señor, su Dios. Irá delante de él con el espíritu y el poder de Elías, para reconciliar los corazones de los padres con los hijos, y llevar a los incrédulos a la prudencia de los justos, a fin de preparar al Señor un pueblo bien dispuesto.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 95.12,
+      "texto": "Zacarías dijo al ángel:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 97.19,
+      "texto": "“¿Cómo podré estar seguro de esto? Porque yo soy viejo, y mi mujer es de edad avanzada.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 102.4,
+      "texto": "El ángel le respondió:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 104.05,
+      "texto": "“Yo soy Gabriel, que asisto ante Dios, y he sido enviado para hablarte y darte esta buena noticia. Y desde ahora quedarás mudo y no podrás hablar hasta el día en que sucedan estas cosas, por no haber creído mis palabras, que se cumplirán a su tiempo.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 118.54,
+      "texto": "Entre tanto, el pueblo estaba esperando a Zacarías y se extrañaba de que tardase tanto en el santuario. Cuando salió, no podía hablarles; y comprendieron que había tenido una visión en el santuario. Él les hacía señas y permanecía mudo. Cumplidos los días de su ministerio, volvió a su casa."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 134.23,
+      "texto": "Poco después, su mujer, Isabel, concibió, y estuvo cinco meses ocultándose. Decía:"
+    },
+    {
+      "personaje": "isabel",
+      "escena": 3,
+      "inicio": 139.27,
+      "texto": "“Esto es lo que el Señor ha hecho conmigo, ahora que se ha dignado quitar mi oprobio de entre los hombres.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 145.92,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 148.29,
+      "texto": "Dios nunca olvida tus oraciones, aunque a veces sientas que tarda en responder. Confía plenamente en su amor, pues Él siempre cumple sus promesas a su debido tiempo.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-17T09:24:43+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [
+    {
+      "nombre": "Zechariah",
+      "aspecto": "An elderly priest of slender build with a long white beard, kind weathered eyes, wearing white linen priestly robes with a modest blue and gold sash."
+    },
+    {
+      "nombre": "Gabriel",
+      "aspecto": "A radiant, youthful angel with noble serene features, flowing wavy light-brown hair, white feathered wings, wearing a glowing ivory tunic draped in soft golden warmth."
+    }
+  ],
+  "run": "50006189958",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 12,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
