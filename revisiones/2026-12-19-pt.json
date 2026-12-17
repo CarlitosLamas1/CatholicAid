@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-19",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-17T10:10:58+01:00",
+  "revisado": "2026-12-17T10:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "Igual que en el español: varias escenas del medio usan imágenes de biblioteca con Jesús (rezando, partiendo pan, buen pastor) mientras habla el ángel; no se repintan en portugués. Mejorable, no impide publicar."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Idéntico al texto de Figueiredo revisado (Lucas 1,5-25).",
+    "voces": "✅ Ángel y Zacarías en 'hombre', Isabel en 'isabel', resto narrador.",
+    "frase_clave": "✅ «Tu ficarás cheio de alegria e de júbilo» literal, 8 palabras, de las palabras del ángel (mismo pasaje que el español).",
+    "reflexion": "✅ 29 palabras, portugués de Brasil, sin problemas doctrinales.",
+    "tecnica": "✅ 170 s, -14,0 LUFS; sincronía ok.",
+    "audio": "✅ Más lento: 7,7 c/s en 'Palavra da Salvação' (2,6 s, normal); fragmentos largos 11–19 c/s; más rápido 18,8.",
+    "imagenes": "⚠️ Imágenes del día coherentes; las de biblioteca con Jesús no encajan del todo.",
+    "metadatos": "✅ Fecha, cita y evangelista (Lucas) coherentes."
+  },
+  "idioma": "pt"
+}
