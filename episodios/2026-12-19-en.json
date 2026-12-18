@@ -2,13 +2,160 @@
   "fecha": "2026-12-19",
   "idioma": "en",
   "modo": "diario",
-  "estado": "fallido",
-  "error": "No se pudieron generar las voces (¿cupo de Gemini agotado?). No se publica para no cambiar las voces de los personajes: vuelve a lanzarlo más tarde.",
-  "cupo_agotado": [
+  "cita": "Luke 1:5-25",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/19.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 12,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 170.0,
+  "imagenes": [
+    "dias/2026-12-19_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-19_e1.jpg",
+    "biblioteca/D04",
+    "biblioteca/D07",
+    "biblioteca/D02",
+    "biblioteca/D08",
+    "biblioteca/D10",
+    "biblioteca/D06",
+    "dias/2026-12-19_e2.jpg",
+    "dias/2026-12-19_e3.jpg",
+    "biblioteca/D05",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R01",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "You will have joy and gladness",
+  "reflexion": "God never forgets your prayers, even when you feel He delays in answering. Trust completely in His love, because He always fulfills His promises in His proper time.",
+  "lufs": -14.2,
+  "gancho_segundos": 3.3,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-19-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside the dim, sacred sanctuary of the temple, the elderly priest Zechariah stands in awe before the incense altar as the angel Gabriel appears enveloped in heavenly light.",
+      "busqueda": "Zechariah angel altar",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "On the stone steps outside the sanctuary, Zechariah gestures silently with troubled awe to the astonished multitude waiting in the sunny temple court.",
+      "busqueda": "Zechariah mute temple",
+      "personajes": [
+        "hombre",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "In a peaceful, warm room in the Judean hill country, elderly Elizabeth rests her hands over her womb with serene, tearful gratitude.",
+      "busqueda": "Elizabeth conceives gratitude",
+      "personajes": [
+        "isabel"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Luke.",
+  "texto_evangelio": "At that time, there was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the priestly division of Abijah. He had a wife of the daughters of Aaron, and her name was Elizabeth. They were both righteous before God, walking blamelessly in all the commandments and ordinances of the Lord. But they had no child, because Elizabeth was barren, and they both were well advanced in years. Now while he executed the priest’s office before God in the order of his division according to the custom of the priest’s office, his lot was to enter into the temple of the Lord and burn incense. The whole multitude of the people were praying outside at the hour of incense. An angel of the Lord appeared to him, standing on the right side of the altar of incense. Zacharias was troubled when he saw him, and fear fell upon him. But the angel said to him, “Don’t be afraid, Zacharias, because your request has been heard. Your wife, Elizabeth, will bear you a son, and you shall call his name John. You will have joy and gladness, and many will rejoice at his birth. For he will be great in the sight of the Lord, and he will drink no wine nor strong drink. He will be filled with the Holy Spirit, even from his mother’s womb. He will turn many of the children of Israel to the Lord their God. He will go before him in the spirit and power of Elijah, ‘to turn the hearts of the fathers to the children,’ and the disobedient to the wisdom of the just; to prepare a people prepared for the Lord.” Zacharias said to the angel, “How can I be sure of this? For I am an old man, and my wife is well advanced in years.” The angel answered him, “I am Gabriel, who stands in the presence of God. I was sent to speak to you and to bring you this good news. Behold, you will be silent and not able to speak until the day that these things will happen, because you didn’t believe my words, which will be fulfilled in their proper time.” The people were waiting for Zacharias, and they marveled that he delayed in the temple. When he came out, he could not speak to them. They perceived that he had seen a vision in the temple. He continued making signs to them, and remained mute. When the days of his service were fulfilled, he departed to his house. After these days Elizabeth his wife conceived, and she hid herself five months, saying, “Thus has the Lord done to me in the days in which he looked at me, to take away my reproach among men.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.85,
+      "texto": "A reading from the holy Gospel according to Luke."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 7.67,
+      "texto": "At that time, there was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the priestly division of Abijah. He had a wife of the daughters of Aaron, and her name was Elizabeth. They were both righteous before God, walking blamelessly in all the commandments and ordinances of the Lord. But they had no child, because Elizabeth was barren, and they both were well advanced in years. Now while he executed the priest’s office before God in the order of his division according to the custom of the priest’s office, his lot was to enter into the temple of the Lord and burn incense. The whole multitude of the people were praying outside at the hour of incense. An angel of the Lord appeared to him, standing on the right side of the altar of incense. Zacharias was troubled when he saw him, and fear fell upon him. But the angel said to him,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 57.01,
+      "texto": "“Don’t be afraid, Zacharias, because your request has been heard. Your wife, Elizabeth, will bear you a son, and you shall call his name John. You will have joy and gladness, and many will rejoice at his birth. For he will be great in the sight of the Lord, and he will drink no wine nor strong drink. He will be filled with the Holy Spirit, even from his mother’s womb. He will turn many of the children of Israel to the Lord their God. He will go before him in the spirit and power of Elijah, ‘to turn the hearts of the fathers to the children,’ and the disobedient to the wisdom of the just; to prepare a people prepared for the Lord.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 92.79,
+      "texto": "Zacharias said to the angel,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 94.78,
+      "texto": "“How can I be sure of this? For I am an old man, and my wife is well advanced in years.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 99.81,
+      "texto": "The angel answered him,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 101.58,
+      "texto": "“I am Gabriel, who stands in the presence of God. I was sent to speak to you and to bring you this good news. Behold, you will be silent and not able to speak until the day that these things will happen, because you didn’t believe my words, which will be fulfilled in their proper time.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 117.46,
+      "texto": "The people were waiting for Zacharias, and they marveled that he delayed in the temple. When he came out, he could not speak to them. They perceived that he had seen a vision in the temple. He continued making signs to them, and remained mute."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 132.55,
+      "texto": "When the days of his service were fulfilled, he departed to his house. After these days Elizabeth his wife conceived, and she hid herself five months, saying,"
+    },
+    {
+      "personaje": "isabel",
+      "escena": 3,
+      "inicio": 143.91,
+      "texto": "“Thus has the Lord done to me in the days in which he looked at me, to take away my reproach among men.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 151.6,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 154.53,
+      "texto": "God never forgets your prayers, even when you feel He delays in answering. Trust completely in His love, because He always fulfills His promises in His proper time.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-18T09:18:15+01:00",
+  "run": "50253209014",
+  "libro": "Lucas",
+  "cita_es": "Lucas 1, 5-25",
+  "frase_es": "Será para ti motivo de gozo y alegría",
+  "reflexion_es": "Dios nunca olvida tus oraciones, aunque a veces sientas que tarda en responder. Confía plenamente en su amor, pues Él siempre cumple sus promesas a su debido tiempo.",
+  "copiado_de": "2026-12-17T09:24:43+01:00",
+  "modelos_voz": [
     "gemini-3.1-flash-tts-preview"
   ],
-  "intento": "2026-12-17T09:55:29+01:00",
-  "avisos": [
-    "Falta cupo gratuito de Gemini (gemini-3.1-flash-tts-preview): se reintenta más tarde."
-  ]
+  "sincronia": {
+    "frases_oidas": 12,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [
+      "narrador"
+    ],
+    "regrabados_por_bordes": [],
+    "ok": false
+  },
+  "revision": "pendiente"
 }
