@@ -1,0 +1,172 @@
+{
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "cita": "Lucas 1,26-38",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/20.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 14,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 128.4,
+  "imagenes": [
+    "dias/2026-12-20_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-20_e1.jpg",
+    "biblioteca/D09",
+    "dias/2026-12-20_e2.jpg",
+    "biblioteca/D07",
+    "biblioteca/D10",
+    "biblioteca/D03",
+    "dias/2026-12-20_e3.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R02",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Não tenhas medo, Maria, pois encontraste graça diante de Deus.",
+  "reflexion": "Maria se confia plenamente nas mãos do Senhor diante do desconhecido. Abra hoje você também o coração à sua graça: você tem coragem de confiar em Deus no seu dia a dia?",
+  "lufs": -14.1,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-20-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "The Archangel Gabriel appears with luminous white wings in a humble Nazareth home, greeting young Mary with reverence as she pauses from her prayer in modest surprise.",
+      "busqueda": "Annunciation Gabriel Mary",
+      "personajes": [
+        "maria",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Archangel Gabriel gently extends his hand in comfort, proclaiming the divine promise while Mary listens with wonder and quiet contemplation.",
+      "busqueda": "Archangel Gabriel Mary",
+      "personajes": [
+        "maria",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Mary bows her head in humble surrender with hands crossed over her chest in sweet obedience, surrounded by soft celestial light as the angel departs.",
+      "busqueda": "Mary Annunciation fiat",
+      "personajes": [
+        "maria",
+        "hombre"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Naquele tempo, estando Isabel no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia chamada Nazaré, a uma virgem prometida em casamento a um homem chamado José, da casa de Davi; e o nome da virgem era Maria. O anjo entrou onde ela estava e disse: “Deus te salve, cheia de graça! O Senhor está contigo; bendita és tu entre as mulheres”. Ao ouvir isso, ela ficou perturbada com essas palavras e se perguntava que saudação seria aquela. O anjo lhe disse: “Não tenhas medo, Maria, pois encontraste graça diante de Deus. Eis que conceberás no teu ventre e darás à luz um filho, e lhe porás o nome de Jesus. Ele será grande e será chamado Filho do Altíssimo; o Senhor Deus lhe dará o trono de seu pai Davi, e ele reinará para sempre sobre a casa de Jacó, e o seu Reino não terá fim”. Maria perguntou ao anjo: “Como acontecerá isso, se eu não conheço homem algum?” O anjo lhe respondeu: “O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso, o Santo que vai nascer de ti será chamado Filho de Deus. Também Isabel, tua parente, concebeu um filho na sua velhice, e este é o sexto mês para aquela que era chamada estéril, porque para Deus nada é impossível”. Maria disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra”. E o anjo se afastou dela.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.55,
+      "texto": "Naquele tempo, estando Isabel no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia chamada Nazaré, a uma virgem prometida em casamento a um homem chamado José, da casa de Davi; e o nome da virgem era Maria. O anjo entrou onde ela estava e disse:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 30.32,
+      "texto": "“Deus te salve, cheia de graça! O Senhor está contigo; bendita és tu entre as mulheres”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 38.51,
+      "texto": "Ao ouvir isso, ela ficou perturbada com essas palavras e se perguntava que saudação seria aquela. O anjo lhe disse:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 46.19,
+      "texto": "“Não tenhas medo, Maria, pois encontraste graça diante de Deus. Eis que conceberás no teu ventre e darás à luz um filho, e lhe porás o nome de Jesus. Ele será grande e será chamado Filho do Altíssimo; o Senhor Deus lhe dará o trono de seu pai Davi, e ele reinará para sempre sobre a casa de Jacó, e o seu Reino não terá fim”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 71.16,
+      "texto": "Maria perguntou ao anjo:"
+    },
+    {
+      "personaje": "maria",
+      "escena": 2,
+      "inicio": 73.1,
+      "texto": "“Como acontecerá isso, se eu não conheço homem algum?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 77.42,
+      "texto": "O anjo lhe respondeu:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 79.1,
+      "texto": "“O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso, o Santo que vai nascer de ti será chamado Filho de Deus. Também Isabel, tua parente, concebeu um filho na sua velhice, e este é o sexto mês para aquela que era chamada estéril, porque para Deus nada é impossível”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 101.11,
+      "texto": "Maria disse:"
+    },
+    {
+      "personaje": "maria",
+      "escena": 3,
+      "inicio": 102.46,
+      "texto": "“Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 108.69,
+      "texto": "E o anjo se afastou dela."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 111.28,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 114.01,
+      "texto": "Maria se confia plenamente nas mãos do Senhor diante do desconhecido. Abra hoje você também o coração à sua graça: você tem coragem de confiar em Deus no seu dia a dia?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-18T11:48:35+01:00",
+  "run": "50277024643",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 1, 26-38",
+  "frase_es": "He aquí la esclava del Señor; hágase en mí según tu palabra.",
+  "reflexion_es": "María se confía plenamente en las manos del Señor ante lo desconocido. Abre hoy tú también el corazón a su gracia: ¿te atreves a fiarte de Dios en tu vida cotidiana?",
+  "copiado_de": "2026-12-18T11:30:35+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 13,
+    "frases_por_pausas": [
+      "O anjo lhe respondeu:"
+    ],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
