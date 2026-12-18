@@ -2,22 +2,21 @@
   "fecha": "2026-12-20",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-18T09:32:27+01:00",
-  "revisado": "2026-12-18T10:32:37+01:00",
+  "generado": "2026-12-18T11:30:35+01:00",
+  "revisado": "2026-12-18T11:45:00+01:00",
   "motivos": [],
   "avisos": [
-    "Varias escenas usan imágenes de biblioteca donde sale Jesús (pan partido, abrazo) mientras se cuenta la Anunciación a María (ya aprobadas; no se repintan).",
-    "La frase clave es de las palabras del ángel (la lectura no tiene palabras de Jesús); se entiende sola.",
-    "El registro marca sincronia.ok = false (el corte del personaje «hombre» no se pudo oír): el sistema puede rehacer el vídeo una vez por su cuenta."
+    "La sincronía de subtítulos marca un corte del narrador sin poder escucharse (sincronia.ok falso): puede haber un pequeño desajuste; el vídeo ya es una versión rehecha.",
+    "La reflexión empieza «María se confía plenamente…», redacción algo forzada, pero correcta en doctrina."
   ],
   "puntos": {
-    "fidelidad": "✅ Unión de fragmentos idéntica a texto_evangelio (Lucas 1,26-38); cita coincide con citas.json.",
-    "voces": "✅ Ángel en 'hombre', María en 'maria', resto narrador. No hay palabras de Jesús.",
-    "frase_clave": "✅ «para Dios nada es imposible.» literal, 5 palabras, se entiende sola.",
-    "reflexion": "✅ Cálida y doctrinal, ligada a la Anunciación (~30 palabras).",
-    "tecnica": "✅ 113,9 s, -13,9 LUFS.",
-    "audio": "✅ Más lento: fragmento 12 «Palabra del Señor.» (6,7 car/s, 2,7 s, normal por ser corto); más rápido: fragmento 4 (15,9 car/s). Sin anomalías.",
-    "imagenes": "⚠️ Fotogramas legibles; subtítulos y gancho se leen. Imágenes de biblioteca con Jesús en escenas de la Anunciación; imágenes del día coherentes (Gabriel y María).",
-    "metadatos": "✅ Fecha, cita y título de Lucas coherentes."
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Lucas 1, 26-38 coincide con citas.json",
+    "voces": "✅ Gabriel (hombre), María y narrador correctos; no hay palabras de Jesús",
+    "frase_clave": "✅ literal, de María (lectura sin Jesús), se entiende sola",
+    "reflexion": "✅ cálida, católica, 28 palabras",
+    "tecnica": "✅ 114,4 s, -14,0 LUFS; más lento 6,7 car/s (fragmento corto de 2,7 s, normal); más rápido 18 car/s",
+    "audio": "✅ sin fragmentos anómalos",
+    "imagenes": "✅ e1, e2 y e3 devocionales y coherentes (Gabriel y María iguales en e1/e2); fotogramas legibles",
+    "metadatos": "✅ titulo de san Lucas, fecha y cita coherentes"
   }
 }
