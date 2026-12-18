@@ -4,37 +4,37 @@
   "cita": "Lucas 1, 26-38",
   "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/20.html",
   "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
-  "guion": "gemini-3.7-flash",
+  "guion": "gemini-3.8-flash",
   "voces": "gemini",
   "peticiones_voz": 14,
   "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
-  "duracion_s": 113.9,
+  "duracion_s": 114.4,
   "imagenes": [
     "dias/2026-12-20_e1.jpg",
     "evangelistas/lucas.jpg",
     "dias/2026-12-20_e1.jpg",
     "biblioteca/D08",
+    "biblioteca/D02",
     "dias/2026-12-20_e2.jpg",
-    "biblioteca/D09",
-    "biblioteca/D06",
     "biblioteca/D10",
     "dias/2026-12-20_e3.jpg",
+    "biblioteca/D09",
     "evangelistas/lucas.jpg",
     "biblioteca/R02",
     "evangelistas/lucas.jpg"
   ],
-  "frase_clave": "para Dios nada es imposible.",
-  "reflexion": "Ante las dudas y temores de tu vida, confía plenamente en el Señor como hizo la Virgen María. ¿Te atreves hoy a abrir tu corazón y dejar que Dios actúe en ti?",
-  "lufs": -13.9,
-  "gancho_segundos": 3.0,
+  "frase_clave": "He aquí la esclava del Señor; hágase en mí según tu palabra.",
+  "reflexion": "María se confía plenamente en las manos del Señor ante lo desconocido. Abre hoy tú también el corazón a su gracia: ¿te atreves a fiarte de Dios en tu vida cotidiana?",
+  "lufs": -14.0,
+  "gancho_segundos": 5.0,
   "subtitulos_karaoke": true,
   "miniatura": "miniatura.jpg",
   "fotogramas": "fotogramas/2026-12-20.jpg",
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "In a peaceful, humble room in Nazareth, Archangel Gabriel appears enveloped in heavenly light before young Mary, who looks up in gentle astonishment.",
-      "busqueda": "Annunciation Gabriel Mary",
+      "descripcion": "The Archangel Gabriel appears with luminous white wings in a humble Nazareth home, greeting young Mary with reverence as she pauses from her prayer in modest surprise.",
+      "busqueda": "Annunciation Gabriel",
       "personajes": [
         "maria",
         "hombre"
@@ -42,8 +42,8 @@
     },
     {
       "numero": 2,
-      "descripcion": "Archangel Gabriel gently extends his hand holding a white lily while speaking the divine promise, as Mary listens attentively with reverence and wonder.",
-      "busqueda": "Annunciation archangel message",
+      "descripcion": "Archangel Gabriel gently extends his hand in comfort, proclaiming the divine promise while Mary listens with wonder and quiet contemplation.",
+      "busqueda": "Annunciation angel speaking",
       "personajes": [
         "maria",
         "hombre"
@@ -51,10 +51,11 @@
     },
     {
       "numero": 3,
-      "descripcion": "Mary kneels in peaceful acceptance with her hands crossed over her heart, bathed in soft golden light from above in her quiet room.",
-      "busqueda": "Virgin Mary fiat",
+      "descripcion": "Mary bows her head in humble surrender with hands crossed over her chest in sweet obedience, surrounded by soft celestial light as the angel departs.",
+      "busqueda": "Mary Annunciation fiat",
       "personajes": [
-        "maria"
+        "maria",
+        "hombre"
       ]
     }
   ],
@@ -64,90 +65,90 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 3.6,
+      "inicio": 5.6,
       "texto": "Lectura del santo evangelio según san Lucas."
     },
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 7.82,
+      "inicio": 9.84,
       "texto": "En aquel tiempo, al sexto mes, envió Dios al ángel Gabriel a Nazaret, ciudad de Galilea, a una virgen desposada con un hombre de la casa de David, llamado José; el nombre de la virgen era María. Y entrando el ángel donde ella estaba, le dijo:"
     },
     {
       "personaje": "hombre",
       "escena": 1,
-      "inicio": 24.87,
+      "inicio": 27.28,
       "texto": "“Dios te salve, llena de gracia, el Señor está contigo; bendita tú eres entre las mujeres.”"
     },
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 31.15,
+      "inicio": 34.05,
       "texto": "Al oír estas palabras, ella se turbó y se puso a considerar qué significaría tal saludo. Pero el ángel le dijo:"
     },
     {
       "personaje": "hombre",
       "escena": 2,
-      "inicio": 38.79,
+      "inicio": 42.12,
       "texto": "“No temas, María, porque has hallado gracia ante Dios. Sabe que concebirás en tu seno y darás a luz un hijo, a quien pondrás por nombre Jesús. Este será grande y será llamado Hijo del Altísimo; el Señor Dios le dará el trono de su padre David y reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin.”"
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 58.62,
+      "inicio": 61.15,
       "texto": "María dijo al ángel:"
     },
     {
       "personaje": "maria",
       "escena": 2,
-      "inicio": 60.68,
+      "inicio": 62.89,
       "texto": "“¿Cómo será esto, pues no conozco varón?”"
     },
     {
       "personaje": "narrador",
-      "escena": 2,
-      "inicio": 63.45,
+      "escena": 3,
+      "inicio": 66.42,
       "texto": "El ángel le respondió:"
     },
     {
       "personaje": "hombre",
-      "escena": 2,
-      "inicio": 65.3,
+      "escena": 3,
+      "inicio": 68.06,
       "texto": "“El Espíritu Santo descenderá sobre ti y el poder del Altísimo te cubrirá con su sombra; por eso el fruto santo que nacerá de ti será llamado Hijo de Dios. Y ahí tienes a tu pariente Isabel, que en su vejez ha concebido también un hijo; y la que se decía estéril está ya en su sexto mes, porque para Dios nada es imposible.”"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 87.67,
+      "inicio": 86.08,
       "texto": "Entonces dijo María:"
     },
     {
       "personaje": "maria",
       "escena": 3,
-      "inicio": 89.68,
+      "inicio": 87.93,
       "texto": "“He aquí la esclava del Señor; hágase en mí según tu palabra.”"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 94.32,
+      "inicio": 93.3,
       "texto": "Y el ángel se retiró de su presencia."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 97.49,
+      "inicio": 96.51,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 100.16,
-      "texto": "Ante las dudas y temores de tu vida, confía plenamente en el Señor como hizo la Virgen María. ¿Te atreves hoy a abrir tu corazón y dejar que Dios actúe en ti?",
+      "inicio": 99.21,
+      "texto": "María se confía plenamente en las manos del Señor ante lo desconocido. Abre hoy tú también el corazón a su gracia: ¿te atreves a fiarte de Dios en tu vida cotidiana?",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-18T09:32:27+01:00",
+  "generado": "2026-12-18T11:30:35+01:00",
   "estilo_imagenes": "oleo",
   "reparto_visual": [
     {
@@ -155,7 +156,7 @@
       "aspecto": "A radiant, youthful celestial messenger with serene features, wavy golden hair, majestic white wings, and a flowing white tunic bordered with gold."
     }
   ],
-  "run": "50253201731",
+  "run": "50272257580",
   "modelos_voz": [
     "gemini-2.5-flash-preview-tts"
   ],
@@ -163,14 +164,17 @@
     "frases_oidas": 14,
     "frases_por_pausas": [],
     "cortes_sin_oir": [
-      "hombre"
+      "narrador"
     ],
-    "regrabados_por_bordes": [
-      "hombre",
-      "maria"
-    ],
+    "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "rechazada",
-  "rehechos": 1
+  "revision": "pendiente",
+  "rehechos": 1,
+  "cupo_agotado": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "reserva_pago": [
+    "gemini-2.5-flash-preview-tts"
+  ]
 }
