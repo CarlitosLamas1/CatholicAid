@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-19",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-18T09:18:15+01:00",
+  "revisado": "2026-12-18T09:32:44+01:00",
+  "motivos": [],
+  "avisos": [
+    "Varias escenas intermedias usan imágenes de biblioteca con Jesús mientras se cuenta lo de Zacarías y el ángel (ya aprobadas; en inglés no se repinta).",
+    "El registro marca sincronia.ok = false (el corte del narrador no se pudo oír): el sistema puede rehacer el vídeo una vez por su cuenta."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Unión de fragmentos idéntica a texto_evangelio (WEB, Lucas 1,5-25, con «At that time,»).",
+    "voces": "✅ Zacarías/ángel en 'hombre', Isabel en 'isabel', el resto narrador. No hay palabras de Jesús.",
+    "frase_clave": "✅ «You will have joy and gladness» literal, 6 palabras, se entiende sola.",
+    "reflexion": "✅ Cálida, doctrinal, relacionada con la lectura (algo larga, ~28 palabras).",
+    "tecnica": "✅ 170 s, -14.2 LUFS.",
+    "audio": "✅ Más lento: fragmento 3 (14,1 car/s, 2,0 s); más rápido: fragmento 4 (17,5 y fragmento 6 18,1 car/s). Sin anomalías.",
+    "imagenes": "⚠️ Fotogramas legibles; subtítulos y gancho se leen. Imágenes de Jesús de biblioteca en una escena de Zacarías.",
+    "metadatos": "✅ Cita Luke 1:5-25 y título de Lucas coherentes."
+  }
+}
