@@ -1,3 +1,2 @@
-fecha=2026-11-13
-idioma=pt
-video_run=43422519400
+fecha=2026-12-18
+idioma=es en pt
