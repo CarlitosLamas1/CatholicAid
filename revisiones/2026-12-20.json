@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-20",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-18T11:30:35+01:00",
+  "revisado": "2026-12-18T11:45:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La sincronía de subtítulos marca un corte del narrador sin poder escucharse (sincronia.ok falso): puede haber un pequeño desajuste; el vídeo ya es una versión rehecha.",
+    "La reflexión empieza «María se confía plenamente…», redacción algo forzada, pero correcta en doctrina."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Lucas 1, 26-38 coincide con citas.json",
+    "voces": "✅ Gabriel (hombre), María y narrador correctos; no hay palabras de Jesús",
+    "frase_clave": "✅ literal, de María (lectura sin Jesús), se entiende sola",
+    "reflexion": "✅ cálida, católica, 28 palabras",
+    "tecnica": "✅ 114,4 s, -14,0 LUFS; más lento 6,7 car/s (fragmento corto de 2,7 s, normal); más rápido 18 car/s",
+    "audio": "✅ sin fragmentos anómalos",
+    "imagenes": "✅ e1, e2 y e3 devocionales y coherentes (Gabriel y María iguales en e1/e2); fotogramas legibles",
+    "metadatos": "✅ titulo de san Lucas, fecha y cita coherentes"
+  }
+}

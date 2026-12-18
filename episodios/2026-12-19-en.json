@@ -14,15 +14,15 @@
     "dias/2026-12-19_e1.jpg",
     "evangelistas/lucas.jpg",
     "dias/2026-12-19_e1.jpg",
-    "biblioteca/D04",
-    "biblioteca/D07",
-    "biblioteca/D02",
-    "biblioteca/D08",
-    "biblioteca/D10",
     "biblioteca/D06",
+    "biblioteca/D02",
+    "biblioteca/D05",
+    "biblioteca/D04",
+    "biblioteca/D10",
+    "biblioteca/D08",
     "dias/2026-12-19_e2.jpg",
     "dias/2026-12-19_e3.jpg",
-    "biblioteca/D05",
+    "biblioteca/D01",
     "evangelistas/lucas.jpg",
     "biblioteca/R01",
     "evangelistas/lucas.jpg"
@@ -138,16 +138,13 @@
       "reflexion": true
     }
   ],
-  "generado": "2026-12-18T09:18:15+01:00",
-  "run": "50253209014",
+  "generado": "2026-12-18T09:51:48+01:00",
+  "run": "50257819999",
   "libro": "Lucas",
   "cita_es": "Lucas 1, 5-25",
   "frase_es": "Será para ti motivo de gozo y alegría",
   "reflexion_es": "Dios nunca olvida tus oraciones, aunque a veces sientas que tarda en responder. Confía plenamente en su amor, pues Él siempre cumple sus promesas a su debido tiempo.",
   "copiado_de": "2026-12-17T09:24:43+01:00",
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview"
-  ],
   "sincronia": {
     "frases_oidas": 12,
     "frases_por_pausas": [],
@@ -157,5 +154,27 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "rehechos": 1,
+  "youtube": {
+    "id": "ryXJZzlFAdg",
+    "url": "https://youtu.be/ryXJZzlFAdg",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-19T06:30:00Z",
+    "lista": {
+      "id": "PLE6wYiZ-BMK0",
+      "titulo": "Gospel according to St. Luke",
+      "url": "https://www.youtube.com/playlist?list=PLE6wYiZ-BMK0"
+    },
+    "lista_liturgica": {
+      "id": "PLTG-zlKmclhU",
+      "titulo": "Daily Gospel · Advent",
+      "url": "https://www.youtube.com/playlist?list=PLTG-zlKmclhU"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
 }
