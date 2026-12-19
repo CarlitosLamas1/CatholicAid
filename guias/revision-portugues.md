@@ -30,3 +30,4 @@ no se publica (`texto_figueiredo` lo comprueba).
 - 05/12/2026 (revisor portugués): Mateo 11,11-19; 11,28-30; 17,10-13; 21,23-32; Juan 1,6-8.19-28 (lecturas del 9 al 15/12; Juan 1,7 y 1,20 tenían notas del OCR mezcladas: redactados desde la Vulgata/Figueiredo).
 - 13/12/2026 (revisor diario): Lucas 7,19-23; Mateo 1,1-24 (lecturas del 16 al 18/12; el OCR de Mateo 1 traía notas mezcladas: redactado desde Figueiredo).
 - 13/12/2026 (revisor portugués): Lucas 1,5-25 y 1,39-66 (lecturas del 19, 21, 22 y 23/12; Lucas 1,40 y 1,45 faltaban en el OCR). Arreglado el comienzo del 16/12 (Lucas 7,19: «Naquele tempo, e João…») y del 18/12 (Mateo 1,18: «Naquele tempo, ora…»).
+- 19/12/2026 (revisor portugués): Lucas 1,67-79; Lucas 2,1-40; Mateo 10,17-22; Mateo 2,13-18 (lecturas del 24 al 29/12 y siguientes). El OCR de Lucas 2,7-40 faltaba (y 2,1-6 venía mezclado con notas): redactado desde la Vulgata/Figueiredo; conviene repasarlo.
