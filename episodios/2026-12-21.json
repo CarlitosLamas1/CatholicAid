@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-12-21",
+  "modo": "diario",
+  "cita": "Lucas 1, 39-45",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/21.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 6,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 70.9,
+  "imagenes": [
+    "dias/2026-12-21_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-21_e1.jpg",
+    "dias/2026-12-21_e2.jpg",
+    "dias/2026-12-21_e3.jpg",
+    "biblioteca/D09",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R03",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Dichosa tú, que has creído!",
+  "reflexion": "María se fía plenamente de Dios y se pone en camino para servir. Confía tú también en sus promesas y lleva hoy su alegría a quienes te rodean.",
+  "lufs": -14.0,
+  "gancho_segundos": 3.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-21.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Young Mary walks joyfully and with haste along a sunny path through the rolling hills and olive trees of the hill country of Judah.",
+      "busqueda": "Mary journey Judah",
+      "personajes": [
+        "maria"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Mary arrives at the doorway of Zechariah's home and tenderly embraces the elderly Elizabeth, both filled with radiant spiritual joy.",
+      "busqueda": "Visitation Mary Elizabeth",
+      "personajes": [
+        "maria",
+        "isabel"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Elderly Elizabeth raises her hands in deep reverence and inspired joy, speaking words of blessing over Mary inside the warm home.",
+      "busqueda": "Elizabeth blessing Mary",
+      "personajes": [
+        "maria",
+        "isabel"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, en aquellos días, María se puso en camino y fue deprisa a la montaña, a una ciudad de Judá; entró en casa de Zacarías y saludó a Isabel. Y sucedió que, apenas oyó Isabel el saludo de María, el niño saltó de gozo en su vientre, e Isabel quedó llena del Espíritu Santo; y exclamando en voz alta, dijo: “Bendita tú entre las mujeres, y bendito el fruto de tu vientre. ¿De dónde a mí que la madre de mi Señor venga a visitarme? Pues, apenas llegó la voz de tu saludo a mis oídos, el niño saltó de gozo en mi vientre. ¡Dichosa tú, que has creído! Porque se cumplirá lo que se te ha dicho de parte del Señor.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.6,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 7.94,
+      "texto": "En aquel tiempo, en aquellos días, María se puso en camino y fue deprisa a la montaña, a una ciudad de Judá;"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 16.22,
+      "texto": "entró en casa de Zacarías y saludó a Isabel. Y sucedió que, apenas oyó Isabel el saludo de María, el niño saltó de gozo en su vientre, e Isabel quedó llena del Espíritu Santo; y exclamando en voz alta, dijo:"
+    },
+    {
+      "personaje": "isabel",
+      "escena": 3,
+      "inicio": 31.83,
+      "texto": "“Bendita tú entre las mujeres, y bendito el fruto de tu vientre. ¿De dónde a mí que la madre de mi Señor venga a visitarme? Pues, apenas llegó la voz de tu saludo a mis oídos, el niño saltó de gozo en mi vientre. ¡Dichosa tú, que has creído! Porque se cumplirá lo que se te ha dicho de parte del Señor.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 55.25,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 57.79,
+      "texto": "María se fía plenamente de Dios y se pone en camino para servir. Confía tú también en sus promesas y lleva hoy su alegría a quienes te rodean.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-19T09:13:58+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [],
+  "run": "50463027569",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 6,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
