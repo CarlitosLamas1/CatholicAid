@@ -110,5 +110,13 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "youtube": {
+    "id": "cMGkfFMQM3g",
+    "url": "https://youtu.be/cMGkfFMQM3g",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-21T06:30:00Z"
+  }
 }
