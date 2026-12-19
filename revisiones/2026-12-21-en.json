@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-21",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-19T09:54:04+01:00",
+  "revisado": "2026-12-19T10:32:39+01:00",
+  "motivos": [],
+  "avisos": [
+    "Una imagen de la biblioteca (Buen Pastor) no encaja con la escena de la Visitación; está aprobada y no impide publicar."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico al revisado (Lucas 1,39-45)",
+    "voces": "✅ Isabel en sus palabras, resto narrador",
+    "frase_clave": "✅ Literal, de Isabel, se entiende sola (3 palabras o más)",
+    "reflexion": "✅ Breve, fiel a la doctrina, sin política",
+    "tecnica": "✅ 75.2 s, -14.0 LUFS; ritmo 10–14 c/s en fragmentos largos",
+    "audio": "✅ Sin anomalías; sincronía ok",
+    "imagenes": "⚠️ Imágenes del día coherentes (Visitación); una de biblioteca (Buen Pastor) no encaja",
+    "metadatos": "✅ Título, cita y gancho coherentes"
+  }
+}

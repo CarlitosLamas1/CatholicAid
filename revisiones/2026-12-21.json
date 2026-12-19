@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-12-21",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-19T09:13:58+01:00",
+  "revisado": "2026-12-19T09:32:35+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita coincide con citas.json (Lucas 1, 39-45)",
+    "voces": "✅ narrador e Isabel correctos (Isabel dice toda la cita entre comillas)",
+    "frase_clave": "✅ «Dichosa tú, que has creído!» literal, 5 palabras, se entiende sola",
+    "reflexion": "✅ cálida, fiel a la lectura, ~27 palabras",
+    "tecnica": "✅ 70,9 s; -14,0 LUFS",
+    "audio": "✅ más lento: 'Palabra del Señor' 7,1 c/s (2,5 s, normal); más rápido: 13,3 c/s",
+    "imagenes": "✅ tres imágenes devocionales coherentes (María e Isabel iguales en todas); fotogramas legibles",
+    "metadatos": "✅ fecha, cita y título de san Lucas coherentes"
+  }
+}

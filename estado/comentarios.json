@@ -91,10 +91,31 @@
       "por": "claude"
     },
     "Ugz9iU22nkC53yLhAT54AaABAg": {
-      "tipo": "pendiente",
+      "tipo": "ignorar",
       "publicado": "2026-12-18T09:38:12+00:00",
       "desde": "2026-12-18T11:33:22.450619+01:00",
-      "listo": "2026-12-18T12:03:12+00:00"
+      "listo": "2026-12-18T12:03:12+00:00",
+      "motivo": "solo «Amén» repetido y emojis",
+      "respuesta": "",
+      "por": "claude"
+    },
+    "UgzrFawWChwhNCNaUYZ4AaABAg": {
+      "tipo": "responder",
+      "publicado": "2026-12-18T14:25:22+00:00",
+      "desde": "2026-12-18T15:27:07.968018+01:00",
+      "listo": "2026-12-18T17:36:22+00:00",
+      "motivo": "alabanza sencilla",
+      "respuesta": "Amén. Que el Señor, que entra en nuestra historia como lo vimos hoy en su genealogía, te bendiga y te acompañe. 🙏",
+      "por": "claude"
+    },
+    "UgxAhTVTS-8etifFNxx4AaABAg": {
+      "tipo": "responder",
+      "publicado": "2026-12-18T14:25:20+00:00",
+      "desde": "2026-12-18T15:27:07.968018+01:00",
+      "listo": "2026-12-18T19:23:20+00:00",
+      "motivo": "alabanza sencilla",
+      "respuesta": "Gloria a Él. Qué lección la de san José: confiar aun sin entenderlo todo. Gracias por acompañarnos cada día.",
+      "por": "claude"
     }
   },
   "respondidos": [
@@ -115,7 +136,9 @@
     "UgwnOgd3fV6J3P75a9N4AaABAg",
     "UgyDWsJDhsvHzXHh_ct4AaABAg",
     "UgwWZxnOJ0_q6-RIN-d4AaABAg",
-    "UgwrlolQj1a-nXkz2bV4AaABAg"
+    "UgwrlolQj1a-nXkz2bV4AaABAg",
+    "UgzrFawWChwhNCNaUYZ4AaABAg",
+    "UgxAhTVTS-8etifFNxx4AaABAg"
   ],
   "recientes": [
     "Gracias por estar ahí cada día. Que la Palabra de Jesús te acompañe y te bendiga.",
@@ -135,10 +158,12 @@
     "Gracias a ti por acompañarnos. Que Dios Padre te bendiga hoy y siempre. ¡Hasta mañana con el Evangelio!",
     "Gloria a Él, y qué buen Evangelio el de hoy: «Según vuestra fe, así os sea hecho». Que tu confianza no se apague. ¡Bendiciones!",
     "Amén. Que el Señor bendiga y cuide a tu familia, y que su paz llene vuestro hogar. Gracias por estar aquí cada día.",
-    "Amén. Qué hermosa manera de empezar el día con el Salmo del Pastor. Que el Señor sea tu luz y tu refugio hoy y siempre."
+    "Amén. Qué hermosa manera de empezar el día con el Salmo del Pastor. Que el Señor sea tu luz y tu refugio hoy y siempre.",
+    "Amén. Que el Señor, que entra en nuestra historia como lo vimos hoy en su genealogía, te bendiga y te acompañe. 🙏",
+    "Gloria a Él. Qué lección la de san José: confiar aun sin entenderlo todo. Gracias por acompañarnos cada día."
   ],
-  "dia": "2026-12-18",
+  "dia": "2026-12-19",
   "hoy": 0,
-  "ultima": "2026-12-17T15:48:42.742218+01:00",
-  "proxima": "2026-12-17T18:53:42.742238+01:00"
+  "ultima": "2026-12-18T20:23:51.641167+01:00",
+  "proxima": "2026-12-18T23:22:51.641183+01:00"
 }

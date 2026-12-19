@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-21",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-19T09:54:40+01:00",
+  "revisado": "2026-12-19T10:32:39+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico al revisado (Lucas 1,39-45)",
+    "voces": "✅ Isabel en sus palabras, resto narrador",
+    "frase_clave": "✅ Literal, de Isabel, se entiende sola (3 palabras o más)",
+    "reflexion": "✅ Breve, fiel a la doctrina, sin política",
+    "tecnica": "✅ 73.7 s, -14.0 LUFS; ritmo 10–14 c/s en fragmentos largos",
+    "audio": "✅ Sin anomalías; sincronía ok",
+    "imagenes": "✅ Imágenes del día coherentes; subtítulos legibles",
+    "metadatos": "✅ Título, cita y gancho coherentes"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "fecha": "2026-12-21",
+  "modo": "diario",
+  "cita": "Lucas 1,39-45",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/21.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 73.7,
+  "imagenes": [
+    "dias/2026-12-21_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-21_e1.jpg",
+    "dias/2026-12-21_e2.jpg",
+    "dias/2026-12-21_e3.jpg",
+    "biblioteca/D03",
+    "biblioteca/D04",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R03",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Bem-aventurada és tu, que acreditaste",
+  "reflexion": "Maria confia plenamente em Deus e se põe a caminho para servir. Confie você também em suas promessas e leve hoje a sua alegria a quem está ao seu redor.",
+  "lufs": -14.0,
+  "gancho_segundos": 3.3,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-21-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Young Mary walks joyfully and with haste along a sunny path through the rolling hills and olive trees of the hill country of Judah.",
+      "busqueda": "Mary hill country",
+      "personajes": [
+        "maria"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Mary arrives at the doorway of Zechariah's home and tenderly embraces the elderly Elizabeth, both filled with radiant spiritual joy.",
+      "busqueda": "Visitation embrace",
+      "personajes": [
+        "maria",
+        "isabel"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Elderly Elizabeth raises her hands in deep reverence and inspired joy, speaking words of blessing over Mary inside the warm home.",
+      "busqueda": "Visitation blessing",
+      "personajes": [
+        "maria",
+        "isabel"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Naqueles dias, Maria se levantou e foi às pressas para a região montanhosa, a uma cidade de Judá. Entrou na casa de Zacarias e saudou Isabel. Quando Isabel ouviu a saudação de Maria, o menino saltou no seu ventre, e Isabel ficou cheia do Espírito Santo. Com um grande grito, exclamou: “Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre! Como mereço que a mãe do meu Senhor venha me visitar? Pois, logo que a voz da tua saudação chegou aos meus ouvidos, o menino saltou de alegria no meu ventre. Bem-aventurada és tu, que acreditaste, porque vai se cumprir o que o Senhor te prometeu”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.9,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.17,
+      "texto": "Naqueles dias, Maria se levantou e foi às pressas para a região montanhosa, a uma cidade de Judá."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 16.56,
+      "texto": "Entrou na casa de Zacarias e saudou Isabel."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 20.31,
+      "texto": "Quando Isabel ouviu a saudação de Maria, o menino saltou no seu ventre, e Isabel ficou cheia do Espírito Santo. Com um grande grito, exclamou:"
+    },
+    {
+      "personaje": "isabel",
+      "escena": 3,
+      "inicio": 31.37,
+      "texto": "“Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre! Como mereço que a mãe do meu Senhor venha me visitar? Pois, logo que a voz da tua saudação chegou aos meus ouvidos, o menino saltou de alegria no meu ventre. Bem-aventurada és tu, que acreditaste, porque vai se cumprir o que o Senhor te prometeu”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 55.39,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 58.52,
+      "texto": "Maria confia plenamente em Deus e se põe a caminho para servir. Confie você também em suas promessas e leve hoje a sua alegria a quem está ao seu redor.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-19T09:54:40+01:00",
+  "run": "50466720536",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 1, 39-45",
+  "frase_es": "Dichosa tú, que has creído!",
+  "reflexion_es": "María se fía plenamente de Dios y se pone en camino para servir. Confía tú también en sus promesas y lleva hoy su alegría a quienes te rodean.",
+  "copiado_de": "2026-12-19T09:13:58+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "zU1qk2Wqab4",
+    "url": "https://youtu.be/zU1qk2Wqab4",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-21T06:30:00Z",
+    "lista": {
+      "id": "PLC35zBQk7mN8",
+      "titulo": "Evangelho segundo São Lucas",
+      "url": "https://www.youtube.com/playlist?list=PLC35zBQk7mN8"
+    },
+    "lista_liturgica": {
+      "id": "PLdyXnFyl8nyw",
+      "titulo": "Evangelho do dia · Advento",
+      "url": "https://www.youtube.com/playlist?list=PLdyXnFyl8nyw"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-20",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-18T11:48:36+01:00",
+  "revisado": "2026-12-18T12:32:47+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave («For nothing spoken by God is impossible.») es literal y se entiende sola, pero no es la misma que la del español del día.",
+    "Imágenes reutilizadas del español: en la escena del saludo del ángel sale una imagen de Jesús de la biblioteca; ya aprobada, mejorable."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico al revisado (script)",
+    "voces": "✅ ángel, María y narrador correctos",
+    "frase_clave": "⚠️ La frase clave («For nothing spoken by God is impossible.») es literal y se entiende sola, pero no es la misma que la del español del día.",
+    "reflexion": "✅ coherente con la lectura y la doctrina",
+    "tecnica": "✅ 121.9 s, LUFS -14.1",
+    "audio": "✅ más lento «Mary said,» 8,6 c/s (fragmento corto, normal); resto 10–16 c/s",
+    "imagenes": "⚠️ coherentes entre sí; una de biblioteca con Jesús en escena de la Anunciación",
+    "metadatos": "✅ cita y título coherentes"
+  }
+}
