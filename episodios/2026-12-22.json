@@ -117,12 +117,20 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "repintar": [
     {
       "escena": 2,
       "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): En la escena 2 se usa una imagen de biblioteca (D05) donde aparece un hombre con aspecto de Jesús mientras habla María; es una imagen ya aprobada, no impide publicar."
     }
   ],
-  "repintados": 1
+  "repintados": 1,
+  "youtube": {
+    "id": "OmOxDoF39fE",
+    "url": "https://youtu.be/OmOxDoF39fE",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-22T06:30:00Z"
+  }
 }
