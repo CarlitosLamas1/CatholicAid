@@ -1,4 +1,38 @@
 {
+ "1": {
+  "1": "Livro da genealogia de Jesus Cristo, filho de Davi, filho de Abraão.",
+  "2": "Abraão gerou Isaac. Isaac gerou Jacó. Jacó gerou Judá e seus irmãos.",
+  "3": "Judá gerou Farés e Zara, de Tamar. Farés gerou Esrom. Esrom gerou Arão.",
+  "4": "Arão gerou Aminadabe. Aminadabe gerou Naassom. Naassom gerou Salmom.",
+  "5": "Salmom gerou Booz, de Raabe. Booz gerou Obede, de Rute. Obede gerou Jessé. Jessé gerou o rei Davi.",
+  "6": "O rei Davi gerou Salomão, daquela que foi mulher de Urias.",
+  "7": "Salomão gerou Roboão. Roboão gerou Abias. Abias gerou Asá.",
+  "8": "Asá gerou Josafá. Josafá gerou Jorão. Jorão gerou Ozias.",
+  "9": "Ozias gerou Joatão. Joatão gerou Acaz. Acaz gerou Ezequias.",
+  "10": "Ezequias gerou Manassés. Manassés gerou Amon. Amon gerou Josias.",
+  "11": "Josias gerou Jeconias e seus irmãos, no tempo da deportação para a Babilônia.",
+  "12": "E, depois da deportação para a Babilônia, Jeconias gerou Salatiel. Salatiel gerou Zorobabel.",
+  "13": "Zorobabel gerou Abiúde. Abiúde gerou Eliaquim. Eliaquim gerou Azor.",
+  "14": "Azor gerou Sadoc. Sadoc gerou Aquim. Aquim gerou Eliúde.",
+  "15": "Eliúde gerou Eleazar. Eleazar gerou Matã. Matã gerou Jacó.",
+  "16": "E Jacó gerou José, esposo de Maria, da qual nasceu Jesus, que se chama o Cristo.",
+  "17": "De maneira que todas as gerações, de Abraão até Davi, são catorze; de Davi até a deportação para a Babilônia, catorze; e da deportação para a Babilônia até Cristo, catorze.",
+  "18": "Ora, o nascimento de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José e, antes de viverem juntos, achou-se que ela tinha concebido por obra do Espírito Santo.",
+  "19": "José, seu esposo, que era justo e não queria difamá-la, resolveu deixá-la em segredo.",
+  "20": "Mas, enquanto ele pensava nisso, eis que lhe apareceu em sonhos um anjo do Senhor, que disse: “José, filho de Davi, não temas receber Maria, tua mulher, porque o que nela foi gerado é obra do Espírito Santo.",
+  "21": "Ela dará à luz um filho, e lhe darás o nome de Jesus, porque ele salvará o seu povo dos pecados deles.”",
+  "22": "Tudo isso aconteceu para que se cumprisse o que o Senhor disse pelo profeta:",
+  "23": "“Eis que a virgem conceberá e dará à luz um filho, e o chamarão pelo nome de Emanuel”, que quer dizer: Deus conosco.",
+  "24": "Despertando do sono, José fez como o anjo do Senhor lhe havia mandado e recebeu sua mulher."
+ },
+ "2": {
+  "13": "Depois que os magos partiram, um anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, toma o menino e sua mãe e foge para o Egito; fica lá até que eu te avise, porque Herodes vai procurar o menino para matá-lo”.",
+  "14": "José se levantou de noite, tomou o menino e sua mãe e partiu para o Egito.",
+  "15": "Ali ficou até a morte de Herodes, para que se cumprisse o que o Senhor tinha dito pelo profeta: “Do Egito chamei o meu filho”.",
+  "16": "Quando Herodes percebeu que tinha sido enganado pelos magos, ficou muito irado e mandou matar todos os meninos de Belém e de todos os arredores, de dois anos para baixo, conforme o tempo que tinha averiguado com os magos.",
+  "17": "Então se cumpriu o que tinha sido dito pelo profeta Jeremias:",
+  "18": "“Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora os seus filhos e não quer ser consolada, porque já não existem”."
+ },
  "4": {
   "18": "Caminhando Jesus ao longo do mar da Galileia, viu dois irmãos, Simão, chamado Pedro, e seu irmão André, que lançavam a rede ao mar, porque eram pescadores.",
   "19": "E lhes disse: “Venham atrás de mim, e eu farei de vocês pescadores de homens”.",
@@ -28,7 +62,13 @@
   "1": "Jesus chamou os seus doze discípulos e deu-lhes poder sobre os espíritos impuros, para expulsá-los e para curar toda doença e toda enfermidade.",
   "6": "“Vão antes às ovelhas perdidas da casa de Israel.",
   "7": "No caminho, preguem, dizendo: ‘O Reino dos Céus está próximo’.",
-  "8": "Curem os doentes, ressuscitem os mortos, purifiquem os leprosos, expulsem os demônios. De graça vocês receberam, de graça deem”."
+  "8": "Curem os doentes, ressuscitem os mortos, purifiquem os leprosos, expulsem os demônios. De graça vocês receberam, de graça deem”.",
+  "17": "“Tenham cuidado com os homens, porque eles vão entregar vocês aos tribunais e vão açoitá-los nas suas sinagogas.",
+  "18": "Vocês serão levados diante de governadores e reis por minha causa, para dar testemunho diante deles e dos pagãos.",
+  "19": "Quando entregarem vocês, não se preocupem com o modo ou com o que vão falar, porque naquela hora lhes será dado o que devem dizer.",
+  "20": "Pois não serão vocês que vão falar, mas o Espírito do Pai de vocês é que falará em vocês.",
+  "21": "O irmão entregará à morte o próprio irmão, e o pai entregará o filho; os filhos se levantarão contra os pais e os farão morrer.",
+  "22": "Vocês serão odiados por todos por causa do meu nome. Mas quem perseverar até o fim será salvo”."
  },
  "11": {
   "11": "“Em verdade eu digo a vocês: entre os nascidos de mulher não surgiu ninguém maior do que João Batista. No entanto, o menor no Reino dos Céus é maior do que ele.",
@@ -124,32 +164,7 @@
   "11:16": "Naquele tempo, Jesus disse às multidões:",
   "11:28": "Naquele tempo, Jesus disse:",
   "21:28": "Naquele tempo, Jesus disse aos sumos sacerdotes e aos anciãos do povo:",
-  "1:18": ""
- },
- "1": {
-  "1": "Livro da genealogia de Jesus Cristo, filho de Davi, filho de Abraão.",
-  "2": "Abraão gerou Isaac. Isaac gerou Jacó. Jacó gerou Judá e seus irmãos.",
-  "3": "Judá gerou Farés e Zara, de Tamar. Farés gerou Esrom. Esrom gerou Arão.",
-  "4": "Arão gerou Aminadabe. Aminadabe gerou Naassom. Naassom gerou Salmom.",
-  "5": "Salmom gerou Booz, de Raabe. Booz gerou Obede, de Rute. Obede gerou Jessé. Jessé gerou o rei Davi.",
-  "6": "O rei Davi gerou Salomão, daquela que foi mulher de Urias.",
-  "7": "Salomão gerou Roboão. Roboão gerou Abias. Abias gerou Asá.",
-  "8": "Asá gerou Josafá. Josafá gerou Jorão. Jorão gerou Ozias.",
-  "9": "Ozias gerou Joatão. Joatão gerou Acaz. Acaz gerou Ezequias.",
-  "10": "Ezequias gerou Manassés. Manassés gerou Amon. Amon gerou Josias.",
-  "11": "Josias gerou Jeconias e seus irmãos, no tempo da deportação para a Babilônia.",
-  "12": "E, depois da deportação para a Babilônia, Jeconias gerou Salatiel. Salatiel gerou Zorobabel.",
-  "13": "Zorobabel gerou Abiúde. Abiúde gerou Eliaquim. Eliaquim gerou Azor.",
-  "14": "Azor gerou Sadoc. Sadoc gerou Aquim. Aquim gerou Eliúde.",
-  "15": "Eliúde gerou Eleazar. Eleazar gerou Matã. Matã gerou Jacó.",
-  "16": "E Jacó gerou José, esposo de Maria, da qual nasceu Jesus, que se chama o Cristo.",
-  "17": "De maneira que todas as gerações, de Abraão até Davi, são catorze; de Davi até a deportação para a Babilônia, catorze; e da deportação para a Babilônia até Cristo, catorze.",
-  "18": "Ora, o nascimento de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José e, antes de viverem juntos, achou-se que ela tinha concebido por obra do Espírito Santo.",
-  "19": "José, seu esposo, que era justo e não queria difamá-la, resolveu deixá-la em segredo.",
-  "20": "Mas, enquanto ele pensava nisso, eis que lhe apareceu em sonhos um anjo do Senhor, que disse: “José, filho de Davi, não temas receber Maria, tua mulher, porque o que nela foi gerado é obra do Espírito Santo.",
-  "21": "Ela dará à luz um filho, e lhe darás o nome de Jesus, porque ele salvará o seu povo dos pecados deles.”",
-  "22": "Tudo isso aconteceu para que se cumprisse o que o Senhor disse pelo profeta:",
-  "23": "“Eis que a virgem conceberá e dará à luz um filho, e o chamarão pelo nome de Emanuel”, que quer dizer: Deus conosco.",
-  "24": "Despertando do sono, José fez como o anjo do Senhor lhe havia mandado e recebeu sua mulher."
+  "1:18": "",
+  "10:17": "Naquele tempo, Jesus disse aos seus apóstolos:"
  }
 }
