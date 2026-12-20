@@ -121,5 +121,13 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "youtube": {
+    "id": "cav-cE4rpiM",
+    "url": "https://youtu.be/cav-cE4rpiM",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-22T06:30:00Z"
+  }
 }
