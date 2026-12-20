@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-22",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-20T09:16:22+01:00",
+  "revisado": "2026-12-20T09:32:34+01:00",
+  "motivos": [],
+  "avisos": [
+    "En la escena 2 se usa una imagen de biblioteca (D05) donde aparece un hombre con aspecto de Jesús mientras habla María; es una imagen ya aprobada, no impide publicar.",
+    "La frase clave es de María (la lectura no tiene palabras de Jesús); es literal y se entiende sola."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a texto_evangelio; cita Lucas 1,46-56 coincide con citas.json",
+    "voces": "✅ El Magnificat lo dice María y la narración el narrador",
+    "frase_clave": "✅ «ha hecho en mí cosas grandes el Todopoderoso» (7 palabras), literal en el fragmento de María",
+    "reflexion": "✅ Cálida, doctrinalmente correcta, ~25 palabras, relacionada con la lectura",
+    "tecnica": "✅ 82,5 s; -13,9 LUFS",
+    "audio": "✅ Más lento: fragmento «Palabra del Señor» 7,1 car/s (corto, normal); más rápido: María 14,3 car/s",
+    "imagenes": "⚠️ Escenas 1-3 coherentes (María e Isabel iguales); fotogramas legibles; la imagen de biblioteca D05 muestra a Jesús durante las palabras de María",
+    "metadatos": "✅ Título de Lucas, fecha y cita coherentes"
+  }
+}
