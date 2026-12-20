@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-22",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-20T10:47:52+01:00",
+  "revisado": "2026-12-20T11:32:39+01:00",
+  "motivos": [],
+  "avisos": [
+    "En las escenas 4–5 aparece una imagen de biblioteca (ya aprobada) con Jesús mientras habla María; no impide publicar."
+  ],
+  "puntos": {
+    "fidelidad": "✅ El texto coincide con la World English Bible (Lucas 1:46-56) más la introducción «At that time, Mary said,».",
+    "voces": "✅ Todo el Magníficat es de María; narración del narrador.",
+    "frase_clave": "✅ «he who is mighty has done great things for me.» es literal, 8 palabras, se entiende sola (la lectura no tiene palabras de Jesús).",
+    "reflexion": "✅ Cálida, breve y fiel a la doctrina; coincide con la del español.",
+    "tecnica": "✅ 90,3 s, LUFS -14,0.",
+    "audio": "✅ Más lento: fragmento 5 («The Gospel of the Lord.», 3,1 s) 7,4 c/s (corto, normal); más rápido: fragmento 3 con 14,9 c/s; largos 10–15 c/s.",
+    "imagenes": "⚠️ En las escenas 4–5 aparece una imagen de biblioteca (ya aprobada) con Jesús mientras habla María; no impide publicar. Fotogramas legibles, subtítulos claros.",
+    "metadatos": "✅ Título, cita Luke 1:46-56, gancho 4,5 s, karaoke activo."
+  }
+}
