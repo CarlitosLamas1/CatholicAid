@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-20",
+  "idioma": "en",
+  "dias": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "duracion_s": 797.9,
+  "titulo": "Gospel of the week · December 14–20, 2026 | The daily Gospels read with several voices",
+  "capitulos": [
+    "0:00 Monday 14 · Matthew 21:23-27 · “The baptism of John, where was it from?”",
+    "1:22 Tuesday 15 · Matthew 21:28-32 · “Which of the two did the will of his father?”",
+    "2:44 Wednesday 16 · Luke 7:19-23 · “Blessed is he who finds no occasion for stumbling in me”",
+    "3:59 Thursday 17 · Matthew 1:1-17 · “from whom was born Jesus, who is called Christ”",
+    "6:47 Friday 18 · Matthew 1:18-24 · “She shall give birth to a son”",
+    "8:28 Saturday 19 · Luke 1:5-25 · “You will have joy and gladness”",
+    "11:15 Sunday 20 · Luke 1:26-38 · “For nothing spoken by God is impossible”"
+  ],
+  "youtube": {
+    "id": "q7jRmNpvooI",
+    "url": "https://youtu.be/q7jRmNpvooI",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-20T19:00:00Z",
+    "lista": {
+      "id": "PLbecoA0yrObk",
+      "titulo": "Gospel of the week",
+      "url": "https://www.youtube.com/playlist?list=PLbecoA0yrObk"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}
