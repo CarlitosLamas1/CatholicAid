@@ -118,5 +118,12 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "repintar": [
+    {
+      "escena": 2,
+      "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): En la escena 2 se usa una imagen de biblioteca (D05) donde aparece un hombre con aspecto de Jesús mientras habla María; es una imagen ya aprobada, no impide publicar."
+    }
+  ],
+  "repintados": 1
 }
