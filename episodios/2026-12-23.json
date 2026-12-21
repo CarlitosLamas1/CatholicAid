@@ -175,8 +175,16 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "frases_descartadas": [
     "Porque, en verdad, la mano del Señor estaba con él."
-  ]
+  ],
+  "youtube": {
+    "id": "MG7WRrOWpzE",
+    "url": "https://youtu.be/MG7WRrOWpzE",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-23T06:30:00Z"
+  }
 }
