@@ -1,0 +1,138 @@
+{
+  "fecha": "2026-12-22",
+  "modo": "diario",
+  "cita": "Lucas 1, 46-56",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/22.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 88.2,
+  "imagenes": [
+    "dias/2026-12-22_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-22_e1.jpg",
+    "biblioteca/D09",
+    "dias/2026-12-22_e2.jpg",
+    "biblioteca/D07",
+    "dias/2026-12-22_e3.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R04",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "ha hecho en mí cosas grandes el Todopoderoso",
+  "reflexion": "Dios se fija siempre en lo pequeño y transforma tu sencillez en bendición. Abre hoy tu corazón con humildad y confía en todo lo que Él quiere hacer en ti.",
+  "lufs": -13.9,
+  "gancho_segundos": 3.9,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-22.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Young Mary stands with hands raised in joyful prayer and adoration, with Elizabeth looking at her with deep affection inside a humble stone home.",
+      "busqueda": "Magnificat Mary",
+      "personajes": [
+        "maria",
+        "isabel"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The Virgin Mary looks up toward heaven with reverence and radiant joy, her hands crossed gently over her chest in humble gratitude.",
+      "busqueda": "Virgin Mary prayer",
+      "personajes": [
+        "maria"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Mary tenderly embraces elderly Elizabeth outside the house before setting out along a sunlit countryside path.",
+      "busqueda": "Visitation farewell",
+      "personajes": [
+        "maria",
+        "isabel"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, entonces María dijo: “Mi alma glorifica al Señor, y mi espíritu se alegra en Dios, mi salvador, porque ha puesto los ojos en la humildad de su esclava; por eso, desde ahora me llamarán bienaventurada todas las generaciones. Porque ha hecho en mí cosas grandes el Todopoderoso, cuyo nombre es santo, y cuya misericordia se extiende de generación en generación sobre los que le temen. Desplegó el poder de su brazo: dispersó a los soberbios de corazón. Derribó del trono a los poderosos y ensalzó a los humildes. Colmó de bienes a los hambrientos y despidió vacíos a los ricos. Acogió a Israel, su siervo, acordándose de su misericordia, según lo que prometió a nuestros padres, a Abraham y a su descendencia para siempre.” María se quedó con Isabel unos tres meses, y después se volvió a su casa.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.5,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.97,
+      "texto": "En aquel tiempo, entonces María dijo:"
+    },
+    {
+      "personaje": "maria",
+      "escena": 1,
+      "inicio": 12.31,
+      "texto": "“Mi alma glorifica al Señor, y mi espíritu se alegra en Dios, mi salvador, porque ha puesto los ojos en la humildad de su esclava; por eso, desde ahora me llamarán bienaventurada todas las generaciones. Porque ha hecho en mí cosas grandes el Todopoderoso, cuyo nombre es santo, y cuya misericordia se extiende de generación en generación sobre los que le temen."
+    },
+    {
+      "personaje": "maria",
+      "escena": 2,
+      "inicio": 38.34,
+      "texto": "Desplegó el poder de su brazo: dispersó a los soberbios de corazón. Derribó del trono a los poderosos y ensalzó a los humildes. Colmó de bienes a los hambrientos y despidió vacíos a los ricos. Acogió a Israel, su siervo, acordándose de su misericordia, según lo que prometió a nuestros padres, a Abraham y a su descendencia para siempre.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 64.34,
+      "texto": "María se quedó con Isabel unos tres meses, y después se volvió a su casa."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 70.55,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 73.08,
+      "texto": "Dios se fija siempre en lo pequeño y transforma tu sencillez en bendición. Abre hoy tu corazón con humildad y confía en todo lo que Él quiere hacer en ti.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-20T09:46:42+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [],
+  "run": "50602409925",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "repintar": [
+    {
+      "escena": 2,
+      "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): En la escena 2 se usa una imagen de biblioteca (D05) donde aparece un hombre con aspecto de Jesús mientras habla María; es una imagen ya aprobada, no impide publicar."
+    }
+  ],
+  "repintados": 1,
+  "youtube": {
+    "id": "OmOxDoF39fE",
+    "url": "https://youtu.be/OmOxDoF39fE",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-22T06:30:00Z",
+    "miniatura": "ok",
+    "miniatura_shorts": "ok"
+  }
+}

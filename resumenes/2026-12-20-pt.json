@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-20",
+  "idioma": "pt",
+  "dias": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "duracion_s": 818.7,
+  "titulo": "Evangelho da semana · de 14 a 20 de dezembro de 2026 | Os Evangelhos do dia lidos com várias vozes",
+  "capitulos": [
+    "0:00 Segunda 14 · Mateus 21,23-27 · “O batismo de João, de onde vinha?”",
+    "1:28 Terça 15 · Mateus 21,28-32 · “os cobradores de impostos e as prostitutas acreditaram”",
+    "2:58 Quarta 16 · Lucas 7,19-23 · “bem-aventurado aquele que não se escandalizar por minha causa”",
+    "4:15 Quinta 17 · Mateus 1,1-17 · “Livro da genealogia de Jesus Cristo, filho de Davi, filho de Abraão”",
+    "6:59 Sexta 18 · Mateus 1,18-24 · “Eis que a virgem conceberá e dará à luz um filho”",
+    "8:42 Sábado 19 · Lucas 1,5-25 · “Tu ficarás cheio de alegria e de júbilo”",
+    "11:30 Domingo 20 · Lucas 1,26-38 · “Não tenhas medo, Maria, pois encontraste graça diante de Deus”"
+  ],
+  "youtube": {
+    "id": "5L8pSnJ_xAo",
+    "url": "https://youtu.be/5L8pSnJ_xAo",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-20T19:00:00Z",
+    "lista": {
+      "id": "PLGk6WPBk7z_c",
+      "titulo": "Evangelho da semana",
+      "url": "https://www.youtube.com/playlist?list=PLGk6WPBk7z_c"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}

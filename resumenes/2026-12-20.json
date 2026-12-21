@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-20",
+  "idioma": "es",
+  "dias": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "duracion_s": 725.0,
+  "titulo": "Evangelio de la semana · del 14 al 20 de diciembre de 2026 | Las lecturas del día con varias voces",
+  "capitulos": [
+    "0:00 Lunes 14 · Mateo 21, 23-27 · “El bautismo de Juan, ¿de dónde era?”",
+    "1:19 Martes 15 · Mateo 21, 28-32 · “los publicanos y las rameras os precederán en el reino de Dios”",
+    "2:35 Miércoles 16 · Lucas 7, 19-23 · “bienaventurado aquel que no se escandalizare de mi proceder”",
+    "3:51 Jueves 17 · Mateo 1, 1-17 · “Genealogía de Jesucristo, hijo de David, hijo de Abraham”",
+    "5:59 Viernes 18 · Mateo 1, 18-24 · “Mirad: la virgen concebirá y dará a luz un hijo”",
+    "7:32 Sábado 19 · Lucas 1, 5-25 · “Será para ti motivo de gozo y alegría”",
+    "10:10 Domingo 20 · Lucas 1, 26-38 · “He aquí la esclava del Señor; hágase en mí según tu palabra”"
+  ],
+  "youtube": {
+    "id": "4dHjWH6rCGc",
+    "url": "https://youtu.be/4dHjWH6rCGc",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-20T19:00:00Z",
+    "lista": {
+      "id": "PLFAKOYIzVTzs",
+      "titulo": "Evangelio de la semana",
+      "url": "https://www.youtube.com/playlist?list=PLFAKOYIzVTzs"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}

@@ -3,29 +3,29 @@
   "idiomas": {
     "es": {
       "videos": 7,
-      "visitas": 8133,
-      "gustas": 336,
+      "visitas": 8226,
+      "gustas": 337,
       "comentarios": 19,
       "mejor": {
         "fecha": "2026-12-13",
         "frase": "Enderezad el camino del Señor",
-        "visitas": 1972
+        "visitas": 1974
       }
     },
     "en": {
       "videos": 7,
-      "visitas": 1062,
-      "gustas": 77,
+      "visitas": 1101,
+      "gustas": 76,
       "comentarios": 13,
       "mejor": {
         "fecha": "2026-12-19",
         "frase": "You will have joy and gladness",
-        "visitas": 365
+        "visitas": 397
       }
     },
     "pt": {
       "videos": 7,
-      "visitas": 914,
+      "visitas": 940,
       "gustas": 39,
       "comentarios": 9,
       "mejor": {
@@ -39,7 +39,7 @@
     "lados": {
       "3.0": {
         "n": 1,
-        "mediana": 1972
+        "mediana": 1974
       },
       "3.3": {
         "n": 1,
@@ -47,11 +47,11 @@
       },
       "3.6": {
         "n": 1,
-        "mediana": 1128
+        "mediana": 1129
       },
       "3.9": {
         "n": 1,
-        "mediana": 470
+        "mediana": 557
       },
       "4.2": {
         "n": 4,
@@ -59,7 +59,7 @@
       },
       "4.5": {
         "n": 3,
-        "mediana": 1155
+        "mediana": 1158
       },
       "4.8": {
         "n": 1,

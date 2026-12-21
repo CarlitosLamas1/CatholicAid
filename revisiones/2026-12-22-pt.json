@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-22",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-20T10:43:59+01:00",
+  "revisado": "2026-12-20T11:32:39+01:00",
+  "motivos": [],
+  "avisos": [
+    "En las escenas 4–5 aparece una imagen de biblioteca (ya aprobada) con Jesús mientras habla María; no impide publicar."
+  ],
+  "puntos": {
+    "fidelidad": "✅ El texto coincide con Figueiredo revisado (Lucas 1,46-56); la introducción es «Maria disse então:».",
+    "voces": "✅ Todo el Magníficat es de Maria; narración del narrador.",
+    "frase_clave": "✅ «o Poderoso fez em mim grandes coisas.» es literal, 6 palabras, se entiende sola.",
+    "reflexion": "✅ Cálida, breve y fiel a la doctrina; coincide con la del español.",
+    "tecnica": "✅ 92,5 s, LUFS -13,9.",
+    "audio": "✅ Más lento: fragmento 5 («Palavra da Salvação.», 3,1 s) 6,5 c/s (corto, normal); más rápido: fragmento 2 con 12,5 c/s; largos 10–12 c/s.",
+    "imagenes": "⚠️ En las escenas 4–5 aparece una imagen de biblioteca (ya aprobada) con Jesús mientras habla María; no impide publicar. Fotogramas legibles, subtítulos claros.",
+    "metadatos": "✅ Título, cita Lucas 1,46-56, karaoke activo."
+  }
+}
