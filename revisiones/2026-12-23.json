@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-23",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-21T09:24:21+01:00",
+  "revisado": "2026-12-21T09:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave es de la narración (no hay palabras de Jesús en la lectura) y empieza con «Porque», algo floja pero se entiende."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Lucas 1, 57-66 coincide con citas.json",
+    "voces": "✅ Isabel, multitud y hombre (Zacarías) correctos; narrador el resto",
+    "frase_clave": "⚠️ literal pero algo floja (narración, empieza con «Porque»)",
+    "reflexion": "✅ cálida, doctrinalmente correcta, relacionada con la lectura",
+    "tecnica": "✅ 87,7 s; -13,9 LUFS",
+    "audio": "✅ más lento 7,3 c/s (fragmento corto «Palabra del Señor.»); más rápido 16,8 c/s",
+    "imagenes": "✅ coherentes y devocionales; Zacarías consistente; subtítulos legibles en la hoja de fotogramas",
+    "metadatos": "✅ fecha, cita y título (san Lucas) coherentes"
+  }
+}
