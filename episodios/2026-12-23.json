@@ -1,0 +1,177 @@
+{
+  "fecha": "2026-12-23",
+  "modo": "diario",
+  "cita": "Lucas 1, 57-66",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/23.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 14,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 87.7,
+  "imagenes": [
+    "dias/2026-12-23_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-23_e1.jpg",
+    "dias/2026-12-23_e2.jpg",
+    "dias/2026-12-23_e3.jpg",
+    "dias/2026-12-23_e4.jpg",
+    "biblioteca/D07",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R05",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Porque, en verdad, la mano del Señor estaba con él.",
+  "reflexion": "Dios actúa siempre con fidelidad y llena nuestra vida de alegría. Al fiarnos de su voluntad, recuperamos la fuerza para alabarle. ¿Dejas que la mano del Señor guíe hoy tu vida?",
+  "lufs": -13.9,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-23.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside a warm, sunlit Judean home, an elderly Elizabeth tenderly cradles her newborn son while joyous female neighbors gather around with smiles of wonder.",
+      "busqueda": "birth John Baptist",
+      "personajes": [
+        "isabel",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Relatives and neighbors gather intently around Elizabeth, who gestures firmly yet serenely to protect the naming of her child.",
+      "busqueda": "naming John Baptist",
+      "personajes": [
+        "isabel",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The elderly Zechariah writes intently on a small wax tablet, looking up with tears of praise and gratitude as astonishment fills the surrounding onlookers.",
+      "busqueda": "Zechariah writing tablet",
+      "personajes": [
+        "hombre",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "Small groups of villagers converse in awe and deep contemplation along a tranquil pathway in the radiant hill country of Judea.",
+      "busqueda": "Judean hill country",
+      "personajes": [
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, entre tanto, a Isabel le llegó el tiempo de dar a luz, y tuvo un hijo. Sus vecinos y parientes supieron la gran misericordia que el Señor le había mostrado, y se congratulaban con ella. Al octavo día vinieron a circuncidar al niño, y querían llamarlo Zacarías, como su padre. Pero su madre dijo: “No; se llamará Juan.” Le dijeron: “Nadie hay en tu familia que se llame así.” Entonces preguntaban por señas al padre cómo quería que se llamase. Él pidió una tablilla y escribió: “Juan es su nombre.” Y todos quedaron admirados. Al instante se le abrió la boca y se le soltó la lengua, y empezó a bendecir a Dios. Un santo temor se apoderó de todos sus vecinos, y todas estas cosas se divulgaron por toda la montaña de Judea; y cuantos las oían las guardaban en su corazón, diciendo: “¿Quién pensáis que llegará a ser este niño?” Porque, en verdad, la mano del Señor estaba con él.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.31,
+      "texto": "En aquel tiempo, entre tanto, a Isabel le llegó el tiempo de dar a luz, y tuvo un hijo. Sus vecinos y parientes supieron la gran misericordia que el Señor le había mostrado, y se congratulaban con ella."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 22.82,
+      "texto": "Al octavo día vinieron a circuncidar al niño, y querían llamarlo Zacarías, como su padre. Pero su madre dijo:"
+    },
+    {
+      "personaje": "isabel",
+      "escena": 2,
+      "inicio": 30.09,
+      "texto": "“No; se llamará Juan.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 32.62,
+      "texto": "Le dijeron:"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 2,
+      "inicio": 33.82,
+      "texto": "“Nadie hay en tu familia que se llame así.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 36.82,
+      "texto": "Entonces preguntaban por señas al padre cómo quería que se llamase. Él pidió una tablilla y escribió:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 43.48,
+      "texto": "“Juan es su nombre.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 45.12,
+      "texto": "Y todos quedaron admirados. Al instante se le abrió la boca y se le soltó la lengua, y empezó a bendecir a Dios."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 52.33,
+      "texto": "Un santo temor se apoderó de todos sus vecinos, y todas estas cosas se divulgaron por toda la montaña de Judea; y cuantos las oían las guardaban en su corazón, diciendo:"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 4,
+      "inicio": 62.92,
+      "texto": "“¿Quién pensáis que llegará a ser este niño?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 65.6,
+      "texto": "Porque, en verdad, la mano del Señor estaba con él."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 69.42,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 71.88,
+      "texto": "Dios actúa siempre con fidelidad y llena nuestra vida de alegría. Al fiarnos de su voluntad, recuperamos la fuerza para alabarle. ¿Dejas que la mano del Señor guíe hoy tu vida?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-21T09:24:21+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [
+    {
+      "nombre": "Zechariah",
+      "aspecto": "An elderly Jewish priest with weathered, gentle features, long white hair, a full silver beard, wearing a cream linen tunic and an earth-toned mantle."
+    }
+  ],
+  "run": "50756410693",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 14,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
