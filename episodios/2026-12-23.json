@@ -173,5 +173,8 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "frases_descartadas": [
+    "Porque, en verdad, la mano del Señor estaba con él."
+  ]
 }
