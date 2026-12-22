@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-24",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-22T09:24:15+01:00",
+  "revisado": "2026-12-22T09:32:39+01:00",
+  "motivos": [],
+  "avisos": [
+    "En el texto revisado aparece «zacarías» con minúscula («En aquel tiempo, zacarías, su padre…»): debería ser «Zacarías». Es un fallo del texto revisado de Lucas 1, no del vídeo.",
+    "La frase clave es de Zacarías (la lectura no tiene palabras de Jesús); es breve pero se entiende sola."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Lucas 1, 67-79 coincide con citas.json",
+    "voces": "✅ narrador para la introducción y Zacarías como «hombre»",
+    "frase_clave": "✅ literal, 6 palabras (dentro del fragmento de Zacarías)",
+    "reflexion": "✅ cálida, 3 frases, coherente con la lectura y la doctrina",
+    "tecnica": "✅ duración 105,5 s, LUFS -13,9",
+    "audio": "✅ más lento: «Palabra del Señor.» 6,9 car/s (fragmento corto, normal); más rápido: 17,2 car/s",
+    "imagenes": "✅ Zacarías coherente en las escenas; sin deformidades; fotogramas legibles",
+    "metadatos": "✅ fecha, cita y título de san Lucas coherentes"
+  }
+}
