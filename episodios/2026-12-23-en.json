@@ -1,0 +1,200 @@
+{
+  "fecha": "2026-12-23",
+  "modo": "diario",
+  "cita": "Luke 1:57-66",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/23.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3-flash-preview",
+  "voces": "gemini",
+  "peticiones_voz": 14,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 97.2,
+  "imagenes": [
+    "dias/2026-12-23_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-23_e1.jpg",
+    "dias/2026-12-23_e2.jpg",
+    "biblioteca/D04",
+    "dias/2026-12-23_e3.jpg",
+    "biblioteca/D10",
+    "dias/2026-12-23_e4.jpg",
+    "biblioteca/D02",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R05",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "His name is John.",
+  "reflexion": "God always fulfills his promises and fills our lives with wonder. Welcome his will with faith, praising him from the heart, and let his grace guide your every step today.",
+  "lufs": -14.1,
+  "gancho_segundos": 3.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-23-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "In a humble rustic home, elderly Elizabeth rests while lovingly holding newborn baby John, as Zechariah and rejoicing neighbors look on with joy.",
+      "busqueda": "Birth of John",
+      "personajes": [
+        "isabel",
+        "hombre",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Inside the house on the eighth day, Elizabeth gently but firmly insists on the baby's name, while surrounding relatives debate with surprised gestures.",
+      "busqueda": "Naming of John",
+      "personajes": [
+        "isabel",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Zechariah carefully writes on a wooden tablet with tears of joy, his face illuminated with praise as speech returns to him before the astonished guests.",
+      "busqueda": "Zechariah writing",
+      "personajes": [
+        "hombre",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "On the sun-drenched terraced hills of Judea, local villagers gather in awe-filled conversation, thoughtfully pondering the miraculous news.",
+      "busqueda": "Judean hills",
+      "personajes": [
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Luke.",
+  "texto_evangelio": "At that time, now the time that Elizabeth should give birth was fulfilled, and she gave birth to a son. Her neighbors and her relatives heard that the Lord had magnified his mercy toward her, and they rejoiced with her. On the eighth day, they came to circumcise the child; and they would have called him Zacharias, after the name of his father. His mother answered, “Not so; but he will be called John.” They said to her, “There is no one among your relatives who is called by this name.” They made signs to his father, what he would have him called. He asked for a writing tablet, and wrote, “His name is John.” They all marveled. His mouth was opened immediately and his tongue freed, and he spoke, blessing God. Fear came on all who lived around them, and all these sayings were talked about throughout all the hill country of Judea. All who heard them laid them up in their heart, saying, “What then will this child be?” The hand of the Lord was with him.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.6,
+      "texto": "A reading from the holy Gospel according to Luke."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.05,
+      "texto": "At that time, now the time that Elizabeth should give birth was fulfilled, and she gave birth to a son. Her neighbors and her relatives heard that the Lord had magnified his mercy toward her, and they rejoiced with her."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 23.48,
+      "texto": "On the eighth day, they came to circumcise the child; and they would have called him Zacharias, after the name of his father. His mother answered,"
+    },
+    {
+      "personaje": "isabel",
+      "escena": 2,
+      "inicio": 33.23,
+      "texto": "“Not so; but he will be called John.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 37.69,
+      "texto": "They said to her,"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 2,
+      "inicio": 39.15,
+      "texto": "“There is no one among your relatives who is called by this name.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 42.82,
+      "texto": "They made signs to his father, what he would have him called. He asked for a writing tablet, and wrote,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 50.31,
+      "texto": "“His name is John.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 51.87,
+      "texto": "They all marveled. His mouth was opened immediately and his tongue freed, and he spoke, blessing God."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 60.42,
+      "texto": "Fear came on all who lived around them, and all these sayings were talked about throughout all the hill country of Judea. All who heard them laid them up in their heart, saying,"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 4,
+      "inicio": 72.69,
+      "texto": "“What then will this child be?”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 75.34,
+      "texto": "The hand of the Lord was with him."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 78.15,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 81.15,
+      "texto": "God always fulfills his promises and fills our lives with wonder. Welcome his will with faith, praising him from the heart, and let his grace guide your every step today.",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-21T11:03:22+01:00",
+  "run": "50770990490",
+  "idioma": "en",
+  "libro": "Lucas",
+  "cita_es": "Lucas 1, 57-66",
+  "frase_es": "Juan es su nombre.",
+  "reflexion_es": "Dios cumple siempre sus promesas y llena de asombro nuestra vida. Acoge con fe su voluntad, alabándole de corazón, y deja que su gracia guíe hoy cada uno de tus pasos.",
+  "copiado_de": "2026-12-21T09:56:52+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 14,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "sz9lu45WSxU",
+    "url": "https://youtu.be/sz9lu45WSxU",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-23T06:30:00Z",
+    "lista": {
+      "id": "PLE6wYiZ-BMK0",
+      "titulo": "Gospel according to St. Luke",
+      "url": "https://www.youtube.com/playlist?list=PLE6wYiZ-BMK0"
+    },
+    "lista_liturgica": {
+      "id": "PLTG-zlKmclhU",
+      "titulo": "Daily Gospel · Advent",
+      "url": "https://www.youtube.com/playlist?list=PLTG-zlKmclhU"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}

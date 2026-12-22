@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-23",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-21T11:03:06+01:00",
+  "revisado": "2026-12-21T11:32:46+01:00",
+  "motivos": [],
+  "avisos": [
+    "Imágenes de biblioteca con Jesús (D02/D04/D06/D08 y R05) en escenas donde habla otro personaje: ya aprobadas, solo es un detalle visual."
+  ],
+  "puntos": {
+    "fidelidad": "✅ 1,57-66 Figueiredo revisado, idéntico (texto unido = texto_evangelio)",
+    "voces": "✅ Isabel, multidão y Zacarías (hombre) bien asignados",
+    "frase_clave": "⚠️ “João é o seu nome.” (la lectura no tiene palabras de Jesús); literal y se entiende sola",
+    "reflexion": "✅ cálida, fiel a la doctrina, sin política, igual que la del español",
+    "tecnica": "✅ 105.5 s, lufs -13.9",
+    "audio": "✅ sin anomalías; más rápido ~15.3 c/s, más lento los cortos (7–8 c/s, normales por pausas)",
+    "imagenes": "✅ las del español, coherentes entre escenas; fotogramas legibles",
+    "metadatos": "✅ fecha, cita y evangelista (Lucas) coherentes; frase y reflexión copiadas del español"
+  }
+}
