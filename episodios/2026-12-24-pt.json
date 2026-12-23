@@ -1,0 +1,149 @@
+{
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "cita": "Lucas 1,67-79",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/24.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3-flash-preview",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 97.4,
+  "imagenes": [
+    "dias/2026-12-24_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-24_e1.jpg",
+    "biblioteca/D05",
+    "biblioteca/D01",
+    "dias/2026-12-24_e2.jpg",
+    "dias/2026-12-24_e3.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/D10",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Bendito seja o Senhor, Deus de Israel",
+  "reflexion": "Deus cumpre suas promessas e vem iluminar qualquer canto escuro da sua vida. Deixe-o entrar hoje no seu coração e transformar seus medos em paz. Você está preparado para acolher sua salvação?",
+  "lufs": -14.0,
+  "gancho_segundos": 3.6,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-24-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Elderly Zechariah stands in his modest home with his hands raised in prayerful praise and awe, filled with the Holy Spirit.",
+      "busqueda": "Zechariah praying",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Zechariah looks tenderly at newborn baby John swaddled in the arms of Elizabeth, speaking his prophetic blessing over the infant.",
+      "busqueda": "Zechariah Elizabeth John",
+      "personajes": [
+        "hombre",
+        "isabel"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "A radiant golden sunrise breaks over peaceful hills, sending bright rays of dawn across a quiet path to dispel darkness.",
+      "busqueda": "sunrise hills",
+      "personajes": []
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Zacarias, seu pai, ficou cheio do Espírito Santo e profetizou, dizendo: “Bendito seja o Senhor, Deus de Israel, porque visitou e redimiu o seu povo, e fez surgir para nós um salvador poderoso na casa de Davi, seu servo, como tinha prometido pela boca dos seus santos profetas, desde os tempos antigos, para nos salvar dos nossos inimigos e das mãos de todos os que nos odeiam, para mostrar a sua misericórdia para com os nossos pais e se lembrar da sua santa aliança, do juramento que fez a Abraão, nosso pai, de nos conceder que, libertos das mãos dos inimigos, o sirvamos sem medo, em santidade e justiça diante dele, todos os dias da nossa vida. E tu, menino, serás chamado profeta do Altíssimo, porque irás à frente do Senhor para preparar os seus caminhos, para dar ao seu povo o conhecimento da salvação, pelo perdão dos seus pecados, graças à misericórdia profunda do nosso Deus, pela qual nos visitará o Sol que nasce do alto, para iluminar os que estão nas trevas e na sombra da morte, e para guiar os nossos passos no caminho da paz”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.2,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.34,
+      "texto": "Zacarias, seu pai, ficou cheio do Espírito Santo e profetizou, dizendo:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 15.65,
+      "texto": "“Bendito seja o Senhor, Deus de Israel, porque visitou e redimiu o seu povo, e fez surgir para nós um salvador poderoso na casa de Davi, seu servo, como tinha prometido pela boca dos seus santos profetas, desde os tempos antigos, para nos salvar dos nossos inimigos e das mãos de todos os que nos odeiam, para mostrar a sua misericórdia para com os nossos pais e se lembrar da sua santa aliança, do juramento que fez a Abraão, nosso pai, de nos conceder que, libertos das mãos dos inimigos, o sirvamos sem medo, em santidade e justiça diante dele, todos os dias da nossa vida."
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 52.51,
+      "texto": "E tu, menino, serás chamado profeta do Altíssimo, porque irás à frente do Senhor para preparar os seus caminhos, para dar ao seu povo o conhecimento da salvação, pelo perdão dos seus pecados, graças à misericórdia profunda do nosso Deus,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 67.36,
+      "texto": "pela qual nos visitará o Sol que nasce do alto, para iluminar os que estão nas trevas e na sombra da morte, e para guiar os nossos passos no caminho da paz”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 77.22,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 80.06,
+      "texto": "Deus cumpre suas promessas e vem iluminar qualquer canto escuro da sua vida. Deixe-o entrar hoje no seu coração e transformar seus medos em paz. Você está preparado para acolher sua salvação?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-22T09:57:18+01:00",
+  "run": "51011793202",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 1, 67-79",
+  "frase_es": "Bendito sea el Señor, Dios de Israel",
+  "reflexion_es": "Dios cumple sus promesas y viene a iluminar cualquier rincón oscuro de tu vida. Déjale entrar hoy en tu corazón y transformar tus temores en paz. ¿Estás preparado para acoger su salvación?",
+  "copiado_de": "2026-12-22T09:24:15+01:00",
+  "cupo_agotado": [
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "dR0kxhIEXdA",
+    "url": "https://youtu.be/dR0kxhIEXdA",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-24T06:30:00Z",
+    "lista": {
+      "id": "PLC35zBQk7mN8",
+      "titulo": "Evangelho segundo São Lucas",
+      "url": "https://www.youtube.com/playlist?list=PLC35zBQk7mN8"
+    },
+    "lista_liturgica": {
+      "id": "PLdyXnFyl8nyw",
+      "titulo": "Evangelho do dia · Advento",
+      "url": "https://www.youtube.com/playlist?list=PLdyXnFyl8nyw"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}

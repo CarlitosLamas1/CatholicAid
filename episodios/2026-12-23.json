@@ -199,5 +199,24 @@
     "miniatura": "ok",
     "subtitulos": "ok",
     "miniatura_shorts": "ok"
+  },
+  "comentario_canal": {
+    "id": "Ugx1izf_XaNjods6LsJ4AaABAg",
+    "texto": "🕊️ ¿Qué palabra de este Evangelio te llevas hoy?\n\nTe leemos en los comentarios 👇 Y si te ha ayudado, compártelo con quien lo necesite hoy.\n\n📿 Hoy se rezan los misterios gloriosos: tienes el Santo Rosario completo en la lista «Santo Rosario» del canal.",
+    "fecha": "2026-12-23T07:33:42+01:00"
+  },
+  "instagram": {
+    "id": "18103747373445288",
+    "enlace": "https://www.instagram.com/reel/DhR_PTsyGtY/"
+  },
+  "facebook": {
+    "id": "2566667333829838",
+    "enlace": "https://www.facebook.com/reel/2566667333829838"
+  },
+  "instagram_historia": "18108466412375426",
+  "tiktok": {
+    "publish_id": "v_pub_file~v2-1.7722401555369986070",
+    "estado": "PUBLISH_COMPLETE",
+    "privacidad": "SELF_ONLY"
   }
 }

@@ -1,0 +1,147 @@
+{
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "cita": "Luke 1:67-79",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/24.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3-flash-preview",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 101.0,
+  "imagenes": [
+    "dias/2026-12-24_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-24_e1.jpg",
+    "biblioteca/D10",
+    "biblioteca/D07",
+    "dias/2026-12-24_e2.jpg",
+    "dias/2026-12-24_e3.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/D10",
+    "biblioteca/D10",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Blessed be the Lord, the God of Israel",
+  "reflexion": "God fulfills his promises and enlightens every dark corner of your life. Let him enter your heart today and transform your fears into peace. Are you ready to welcome his salvation?",
+  "lufs": -14.1,
+  "gancho_segundos": 3.9,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-24-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Elderly Zechariah stands in his modest home with his hands raised in prayerful praise and awe, filled with the Holy Spirit.",
+      "busqueda": "Zechariah prophecy",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Zechariah looks tenderly at newborn baby John swaddled in the arms of Elizabeth, speaking his prophetic blessing over the infant.",
+      "busqueda": "Zechariah baby John",
+      "personajes": [
+        "hombre",
+        "isabel"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "A radiant golden sunrise breaks over peaceful hills, sending bright rays of dawn across a quiet path to dispel darkness.",
+      "busqueda": "sunrise hills",
+      "personajes": []
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Luke.",
+  "texto_evangelio": "At that time, his father Zacharias was filled with the Holy Spirit, and prophesied, saying, “Blessed be the Lord, the God of Israel, for he has visited and redeemed his people; and has raised up a horn of salvation for us in the house of his servant David (as he spoke by the mouth of his holy prophets who have been from of old), salvation from our enemies and from the hand of all who hate us; to show mercy toward our fathers, to remember his holy covenant, the oath which he swore to Abraham our father, to grant to us that we, being delivered out of the hand of our enemies, should serve him without fear, in holiness and righteousness before him all the days of our life. And you, child, will be called a prophet of the Most High; for you will go before the face of the Lord to prepare his ways, to give knowledge of salvation to his people by the remission of their sins, because of the tender mercy of our God, by which the dawn from on high will visit us, to shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.5,
+      "texto": "A reading from the holy Gospel according to Luke."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.06,
+      "texto": "At that time, his father Zacharias was filled with the Holy Spirit, and prophesied, saying,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 17.36,
+      "texto": "“Blessed be the Lord, the God of Israel, for he has visited and redeemed his people; and has raised up a horn of salvation for us in the house of his servant David (as he spoke by the mouth of his holy prophets who have been from of old), salvation from our enemies and from the hand of all who hate us; to show mercy toward our fathers, to remember his holy covenant, the oath which he swore to Abraham our father, to grant to us that we, being delivered out of the hand of our enemies, should serve him without fear, in holiness and righteousness before him all the days of our life."
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 54.4,
+      "texto": "And you, child, will be called a prophet of the Most High; for you will go before the face of the Lord to prepare his ways, to give knowledge of salvation to his people by the remission of their sins,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 66.78,
+      "texto": "because of the tender mercy of our God, by which the dawn from on high will visit us, to shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 78.99,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 82.29,
+      "texto": "God fulfills his promises and enlightens every dark corner of your life. Let him enter your heart today and transform your fears into peace. Are you ready to welcome his salvation?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-22T10:03:47+01:00",
+  "run": "51011788284",
+  "idioma": "en",
+  "libro": "Lucas",
+  "cita_es": "Lucas 1, 67-79",
+  "frase_es": "Bendito sea el Señor, Dios de Israel",
+  "reflexion_es": "Dios cumple sus promesas y viene a iluminar cualquier rincón oscuro de tu vida. Déjale entrar hoy en tu corazón y transformar tus temores en paz. ¿Estás preparado para acoger su salvación?",
+  "copiado_de": "2026-12-22T09:24:15+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "lheUxTagp_Q",
+    "url": "https://youtu.be/lheUxTagp_Q",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-24T06:30:00Z",
+    "lista": {
+      "id": "PLE6wYiZ-BMK0",
+      "titulo": "Gospel according to St. Luke",
+      "url": "https://www.youtube.com/playlist?list=PLE6wYiZ-BMK0"
+    },
+    "lista_liturgica": {
+      "id": "PLTG-zlKmclhU",
+      "titulo": "Daily Gospel · Advent",
+      "url": "https://www.youtube.com/playlist?list=PLTG-zlKmclhU"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}

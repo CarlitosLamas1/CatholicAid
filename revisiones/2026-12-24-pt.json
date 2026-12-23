@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-24",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-22T09:57:18+01:00",
+  "revisado": "2026-12-22T10:32:57+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico al Figueiredo revisado (Lucas 1,67-79); la unión de fragmentos coincide con texto_evangelio",
+    "voces": "✅ el cántico de Zacarías (todo entre comillas) en voz «hombre» y la narración en narrador; no hay palabras de Jesús en la lectura",
+    "frase_clave": "✅ «Bendito seja o Senhor, Deus de Israel», literal, del cántico de Zacarías, se entiende sola",
+    "reflexion": "✅ reflexão em português do Brasil, «você», cálida y fiel",
+    "tecnica": "✅ duración 97.4 s, LUFS -14.0, sincronía ok",
+    "audio": "✅ entre 11,0 (reflexión) y 16,0 c/s (los cortos «Palabra del Señor» son lentos por las pausas, normal)",
+    "imagenes": "✅ escenas de Zacarías y de Zacarías con Isabel y el niño coherentes entre sí; hoja de fotogramas con subtítulos legibles y acento de Adviento",
+    "metadatos": "✅ fecha y cita Lucas 1,67-79 coherentes, evangelista Lucas, gancho 3.6 s, karaoke activo"
+  }
+}
