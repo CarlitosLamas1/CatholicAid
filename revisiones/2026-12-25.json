@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-25",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-23T09:33:14+01:00",
+  "revisado": "2026-12-23T10:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "Mientras habla el ángel (≈72 s) sale la imagen del Buen Pastor con una oveja (biblioteca G08), que puede confundirse con Jesús adulto en la escena del nacimiento; mejorable, no grave.",
+    "La escena 1 lleva una firma pequeña en la esquina inferior derecha (apenas visible)."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio (Lucas 2,1-14)",
+    "voces": "✅ ángel como «hombre» y coro como «multitud»; no hay palabras de Jesús",
+    "frase_clave": "✅ literal, 9 palabras, se entiende sola",
+    "reflexion": "✅ cálida, doctrinalmente correcta, 27 palabras",
+    "tecnica": "✅ 111,2 s, -14,0 LUFS",
+    "audio": "✅ más lento: fragmento 7 (2,5 s, 7,3 c/s, corto); más rápido: fragmento 3 (16,5 c/s)",
+    "imagenes": "✅ oleos devocionales coherentes (José, María, ángel); ⚠️ ver avisos",
+    "metadatos": "✅ Lucas 2,1-14, título de san Lucas"
+  }
+}
