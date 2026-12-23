@@ -151,6 +151,18 @@
     "privacyStatus": "private",
     "selfDeclaredMadeForKids": false,
     "containsSyntheticMedia": true,
-    "publishAt": "2026-12-25T06:30:00Z"
+    "publishAt": "2026-12-25T06:30:00Z",
+    "lista": {
+      "id": "PLC35zBQk7mN8",
+      "titulo": "Evangelho segundo São Lucas",
+      "url": "https://www.youtube.com/playlist?list=PLC35zBQk7mN8"
+    },
+    "lista_liturgica": {
+      "id": "PLA08L8CMCzF4",
+      "titulo": "Evangelho do dia · Natal",
+      "url": "https://www.youtube.com/playlist?list=PLA08L8CMCzF4"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
   }
 }
