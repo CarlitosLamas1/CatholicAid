@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-25",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-23T10:49:18+01:00",
+  "revisado": "2026-12-23T11:32:34+01:00",
+  "idioma": "pt",
+  "motivos": [],
+  "avisos": [
+    "Algunas imágenes de biblioteca (retrato de Jesús y el pan partido) no encajan del todo con la escena del Nacimiento; son las mismas que el español ya aprobado.",
+    "El título del registro es la fórmula de apertura; se espera que el título de YouTube lo monte publicar.py."
+  ],
+  "puntos": {
+    "fidelidad": "✅ idéntico a Figueiredo revisado, Lucas 2,1-14",
+    "voces": "✅ anjo=hombre, coro=multitud, igual que el español",
+    "frase_clave": "✅ literal, del anjo, coincide con el español",
+    "reflexion": "✅ portugués de Brasil, ~30 palabras",
+    "tecnica": "✅ 121,3 s, -14,1 LUFS; más lento 10,2 c/s (título), más rápido 15,2 c/s",
+    "audio": "✅ sin anomalías",
+    "imagenes": "⚠️ reutilizadas del español; textos legibles en fotogramas",
+    "metadatos": "✅ cita Lucas 2,1-14, evangelista Lucas"
+  }
+}
