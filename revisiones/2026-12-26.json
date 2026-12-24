@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-26",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-24T09:27:46+01:00",
+  "revisado": "2026-12-24T09:33:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La reflexión dura 16,8 s y va algo lenta (9,5 car/s): normal por la pausa final."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a Mateo 10,17-22 (citas.json coincide).",
+    "voces": "✅ Palabras de Jesús en jesus, narración en narrador.",
+    "frase_clave": "✅ «el que persevere hasta el fin, ese se salvará», literal y de Jesús, 9 palabras.",
+    "reflexion": "✅ 26 palabras, cálida y fiel a la doctrina.",
+    "tecnica": "✅ 74,3 s, -13,9 LUFS. Audio: más lento 9,5 car/s (reflexión), más rápido 16,4 car/s.",
+    "audio": "✅ Sin anomalías.",
+    "imagenes": "✅ Devocionales, coherentes, subtítulos legibles en los fotogramas.",
+    "metadatos": "✅ Fecha, cita y evangelista (Mateo) coherentes."
+  }
+}
