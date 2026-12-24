@@ -123,5 +123,13 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "youtube": {
+    "id": "MsDEEpREYeQ",
+    "url": "https://youtu.be/MsDEEpREYeQ",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-26T06:30:00Z"
+  }
 }
