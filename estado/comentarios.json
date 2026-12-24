@@ -92,10 +92,13 @@
       "avisado": true
     },
     "UgzhMNwvmo8hGBtRNm94AaABAg": {
-      "tipo": "pendiente",
+      "tipo": "ignorar",
       "publicado": "2026-12-24T08:49:17+00:00",
       "desde": "2026-12-24T10:28:10.114898+01:00",
-      "listo": "2026-12-24T13:25:17+00:00"
+      "listo": "2026-12-24T13:25:17+00:00",
+      "motivo": "Solo «Amén» con emojis",
+      "respuesta": "",
+      "por": "claude"
     }
   },
   "respondidos": [
