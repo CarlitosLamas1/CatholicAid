@@ -130,6 +130,18 @@
     "privacyStatus": "private",
     "selfDeclaredMadeForKids": false,
     "containsSyntheticMedia": true,
-    "publishAt": "2026-12-26T06:30:00Z"
+    "publishAt": "2026-12-26T06:30:00Z",
+    "lista": {
+      "id": "PLXdNKbtzVLWk",
+      "titulo": "Gospel according to St. Matthew",
+      "url": "https://www.youtube.com/playlist?list=PLXdNKbtzVLWk"
+    },
+    "lista_liturgica": {
+      "id": "PLU6DBdUyyM-g",
+      "titulo": "Daily Gospel · Christmas",
+      "url": "https://www.youtube.com/playlist?list=PLU6DBdUyyM-g"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
   }
 }
