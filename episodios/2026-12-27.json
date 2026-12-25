@@ -4,11 +4,11 @@
   "cita": "Lucas 2, 22. 39-40",
   "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/27.html",
   "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
-  "guion": "gemini-3.6-flash",
+  "guion": "gemini-3.7-flash",
   "voces": "gemini",
   "peticiones_voz": 6,
   "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
-  "duracion_s": 51.4,
+  "duracion_s": 55.8,
   "imagenes": [
     "dias/2026-12-27_e1.jpg",
     "evangelistas/lucas.jpg",
@@ -19,35 +19,37 @@
     "biblioteca/R03",
     "evangelistas/lucas.jpg"
   ],
-  "frase_clave": "la gracia de Dios estaba en él.",
-  "reflexion": "Jesús creció en el seno de una familia sencilla y obediente a Dios. ¿Dejas que la gracia del Señor impulse hoy tu crecimiento personal y espiritual?",
-  "lufs": -13.9,
-  "gancho_segundos": 3.6,
+  "frase_clave": "el niño iba creciendo y fortaleciéndose, lleno de sabiduría",
+  "reflexion": "Jesús creció en la sencillez del hogar de Nazaret. Pon hoy tu vida y tu familia en manos de Dios para que crezcáis siempre en su amor y sabiduría. ¿Confías en Él?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.2,
   "subtitulos_karaoke": true,
   "miniatura": "miniatura.jpg",
   "fotogramas": "fotogramas/2026-12-27.jpg",
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "Mary holding the infant Jesus alongside Joseph inside the majestic Temple of Jerusalem, presenting the child with deep devotion and serenity.",
-      "busqueda": "presentation temple jesus",
+      "descripcion": "Inside the sacred stone Temple in Jerusalem, Mary tenderly holds the infant Jesus swaddled in white cloth while Joseph stands reverently beside them in quiet devotion.",
+      "busqueda": "presentation in temple",
       "personajes": [
         "maria",
-        "jesus"
+        "jesus",
+        "hombre"
       ]
     },
     {
       "numero": 2,
-      "descripcion": "Mary and Joseph walking along a sunny path through the rolling green hills of Galilee, holding the young child Jesus by the hand as they return home.",
-      "busqueda": "return to nazareth",
+      "descripcion": "Mary holds baby Jesus close in her arms while walking along a sunny path toward the green hills of Galilee, accompanied lovingly by Joseph under the morning sky.",
+      "busqueda": "holy family journey",
       "personajes": [
         "maria",
-        "jesus"
+        "jesus",
+        "hombre"
       ]
     },
     {
       "numero": 3,
-      "descripcion": "The young child Jesus playing peacefully near his family home in Nazareth under warm sunlight, surrounded by flowers and filled with grace.",
+      "descripcion": "The young child Jesus stands in a luminous courtyard in Nazareth with gentle eyes full of divine wisdom and serenity, surrounded by soft golden sunlight and wildflowers.",
       "busqueda": "child jesus nazareth",
       "personajes": [
         "jesus"
@@ -60,42 +62,42 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 4.2,
+      "inicio": 4.8,
       "texto": "Lectura del santo evangelio según san Lucas."
     },
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 8.4,
+      "inicio": 9.21,
       "texto": "En aquel tiempo, cumplido asimismo el tiempo de la purificación de la madre, según la ley de Moisés, llevaron al niño a Jerusalén para presentarlo al Señor,"
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 18.5,
+      "inicio": 20.09,
       "texto": "Y cuando cumplieron todas las cosas ordenadas en la Ley del Señor, María y José regresaron con el niño Jesús a Galilea, a su ciudad de Nazaret."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 27.87,
+      "inicio": 29.74,
       "texto": "Entre tanto, el niño iba creciendo y fortaleciéndose, lleno de sabiduría; y la gracia de Dios estaba en él."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 36.06,
+      "inicio": 38.34,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 38.58,
-      "texto": "Jesús creció en el seno de una familia sencilla y obediente a Dios. ¿Dejas que la gracia del Señor impulse hoy tu crecimiento personal y espiritual?",
+      "inicio": 40.94,
+      "texto": "Jesús creció en la sencillez del hogar de Nazaret. Pon hoy tu vida y tu familia en manos de Dios para que crezcáis siempre en su amor y sabiduría. ¿Confías en Él?",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-25T09:19:10+01:00",
+  "generado": "2026-12-25T09:48:21+01:00",
   "estilo_imagenes": "acuarela",
   "reparto_visual": [
     {
@@ -103,7 +105,7 @@
       "aspecto": "A gentle middle-aged man with dark hair, a neat beard, and wearing a modest brown tunic with a dark mantle."
     }
   ],
-  "run": "51751986578",
+  "run": "51755926700",
   "modelos_voz": [
     "gemini-2.5-flash-preview-tts"
   ],
@@ -114,8 +116,14 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "frases_descartadas": [
     "la gracia de Dios estaba en él."
+  ],
+  "cupo_agotado": [
+    "gemini-3.7-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.7-flash"
   ]
 }
