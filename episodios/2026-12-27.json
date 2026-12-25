@@ -116,7 +116,7 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "frases_descartadas": [
     "la gracia de Dios estaba en él."
   ],
@@ -125,5 +125,13 @@
   ],
   "reserva_pago": [
     "gemini-3.7-flash"
-  ]
+  ],
+  "youtube": {
+    "id": "E_VCCy1uIZc",
+    "url": "https://youtu.be/E_VCCy1uIZc",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-27T06:30:00Z"
+  }
 }
