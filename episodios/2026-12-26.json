@@ -1,0 +1,140 @@
+{
+  "fecha": "2026-12-26",
+  "modo": "diario",
+  "cita": "Mateo 10, 17-22",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/26.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 74.3,
+  "imagenes": [
+    "dias/2026-12-26_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-26_e1.jpg",
+    "biblioteca/D04",
+    "dias/2026-12-26_e2.jpg",
+    "dias/2026-12-26_e3.jpg",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R02",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "el que persevere hasta el fin, ese se salvará.",
+  "reflexion": "Aunque dar testimonio traiga incomprensión, confía siempre en la fuerza del Espíritu Santo y persevera con amor. ¿Le pides hoy ayuda al Señor para no rendirte?",
+  "lufs": -13.9,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-26.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus sitting in a warm, intimate interior setting surrounded by his apostles, speaking to them with gentle solemnity.",
+      "busqueda": "Jesus teaching disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "A humble apostle standing calmly in a court interior before quiet listeners, bathed in a bright beam of heavenly divine light.",
+      "busqueda": "apostle speaking boldly",
+      "personajes": [
+        "apostol"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "A faithful disciple standing under a twilight sky looking upward with serene hope and endurance.",
+      "busqueda": "perseverance faith disciple",
+      "personajes": [
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Mateo.",
+  "texto_evangelio": "En aquel tiempo, dijo Jesús a sus apóstoles: “Guardaos de los hombres, pues os entregarán a los tribunales y os azotarán en sus sinagogas; y por mi causa seréis llevados ante gobernadores y reyes, para dar testimonio ante ellos y ante las naciones. Pero cuando os entreguen, no os preocupéis por cómo o qué habéis de hablar, porque en aquella misma hora se os dará lo que hayáis de decir; pues no sois vosotros los que habláis, sino el Espíritu de vuestro Padre, que habla en vosotros. Un hermano entregará a su hermano a la muerte, y el padre a su hijo; los hijos se levantarán contra los padres y los harán morir; y seréis odiados de todos por causa de mi nombre; pero el que persevere hasta el fin, ese se salvará”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Lectura del santo evangelio según san Mateo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.76,
+      "texto": "En aquel tiempo, dijo Jesús a sus apóstoles:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 12.16,
+      "texto": "“Guardaos de los hombres, pues os entregarán a los tribunales y os azotarán en sus sinagogas; y por mi causa seréis llevados ante gobernadores y reyes, para dar testimonio ante ellos y ante las naciones."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 25.57,
+      "texto": "Pero cuando os entreguen, no os preocupéis por cómo o qué habéis de hablar, porque en aquella misma hora se os dará lo que hayáis de decir; pues no sois vosotros los que habláis, sino el Espíritu de vuestro Padre, que habla en vosotros."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 39.93,
+      "texto": "Un hermano entregará a su hermano a la muerte, y el padre a su hijo; los hijos se levantarán contra los padres y los harán morir; y seréis odiados de todos por causa de mi nombre; pero el que persevere hasta el fin, ese se salvará”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 54.74,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 57.5,
+      "texto": "Aunque dar testimonio traiga incomprensión, confía siempre en la fuerza del Espíritu Santo y persevera con amor. ¿Le pides hoy ayuda al Señor para no rendirte?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-24T09:27:46+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [],
+  "run": "51541540542",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "tsstojiVyxs",
+    "url": "https://youtu.be/tsstojiVyxs",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-26T06:30:00Z",
+    "lista": {
+      "id": "PLDWdFjTnQWpE",
+      "titulo": "Evangelio según san Mateo",
+      "url": "https://www.youtube.com/playlist?list=PLDWdFjTnQWpE"
+    },
+    "lista_liturgica": {
+      "id": "PLUmVKwUmNnNY",
+      "titulo": "Evangelio del día · Navidad",
+      "url": "https://www.youtube.com/playlist?list=PLUmVKwUmNnNY"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}

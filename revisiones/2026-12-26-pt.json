@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-26",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-24T09:50:10+01:00",
+  "revisado": "2026-12-24T10:35:00+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a Mateus 10,17-22 (Figueiredo revisado) más la introducción «Naquele tempo, Jesus disse aos seus apóstolos:».",
+    "voces": "✅ Palabras de Jesús en jesus, narración en narrador.",
+    "frase_clave": "✅ «Mas quem perseverar até o fim será salvo», literal y de Jesús, misma que el español.",
+    "reflexion": "✅ 28 palabras, portugués de Brasil, cálida y fiel a la doctrina.",
+    "tecnica": "✅ 80,9 s, -13,9 LUFS. Audio: más lento 6,3 car/s (fragmento corto, normal), reflexión 9,2 car/s, más rápido 15,2 car/s.",
+    "audio": "✅ Sin anomalías.",
+    "imagenes": "✅ Reutilizadas del español, devocionales y coherentes; subtítulos legibles en los fotogramas.",
+    "metadatos": "✅ Fecha, cita y evangelista (Mateus) coherentes."
+  },
+  "idioma": "pt"
+}

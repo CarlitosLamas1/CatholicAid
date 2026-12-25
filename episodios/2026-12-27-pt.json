@@ -1,0 +1,125 @@
+{
+  "fecha": "2026-12-27",
+  "modo": "diario",
+  "cita": "Lucas 2,22.39-40",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/27.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 6,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 54.6,
+  "imagenes": [
+    "dias/2026-12-27_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-27_e1.jpg",
+    "dias/2026-12-27_e2.jpg",
+    "dias/2026-12-27_e3.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R03",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "O menino crescia e se fortalecia, cheio de sabedoria",
+  "reflexion": "Jesus cresceu na simplicidade do lar de Nazaré. Coloque hoje sua vida e sua família nas mãos de Deus para crescerem sempre em seu amor e sabedoria. Você confia Nele?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-27-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside the sacred stone Temple in Jerusalem, Mary tenderly holds the infant Jesus swaddled in white cloth while Joseph stands reverently beside them in quiet devotion.",
+      "busqueda": "Presentation Temple",
+      "personajes": [
+        "maria",
+        "jesus",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Mary holds baby Jesus close in her arms while walking along a sunny path toward the green hills of Galilee, accompanied lovingly by Joseph under the morning sky.",
+      "busqueda": "Holy Family Nazareth",
+      "personajes": [
+        "maria",
+        "jesus",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The young child Jesus stands in a luminous courtyard in Nazareth with gentle eyes full of divine wisdom and serenity, surrounded by soft golden sunlight and wildflowers.",
+      "busqueda": "Child Jesus Nazareth",
+      "personajes": [
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Naquele tempo, quando se completaram os dias da purificação de Maria, segundo a Lei de Moisés, levaram o menino a Jerusalém para apresentá-lo ao Senhor, Depois de cumprirem tudo conforme a Lei do Senhor, voltaram para a Galileia, para Nazaré, a sua cidade. O menino crescia e se fortalecia, cheio de sabedoria, e a graça de Deus estava com ele.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.87,
+      "texto": "Naquele tempo, quando se completaram os dias da purificação de Maria, segundo a Lei de Moisés, levaram o menino a Jerusalém para apresentá-lo ao Senhor,"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 20.13,
+      "texto": "Depois de cumprirem tudo conforme a Lei do Senhor, voltaram para a Galileia, para Nazaré, a sua cidade."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 27.5,
+      "texto": "O menino crescia e se fortalecia, cheio de sabedoria, e a graça de Deus estava com ele."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 34.85,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 37.75,
+      "texto": "Jesus cresceu na simplicidade do lar de Nazaré. Coloque hoje sua vida e sua família nas mãos de Deus para crescerem sempre em seu amor e sabedoria. Você confia Nele?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-25T10:41:24+01:00",
+  "run": "51763659422",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 2, 22. 39-40",
+  "frase_es": "el niño iba creciendo y fortaleciéndose, lleno de sabiduría",
+  "reflexion_es": "Jesús creció en la sencillez del hogar de Nazaret. Pon hoy tu vida y tu familia en manos de Dios para que crezcáis siempre en su amor y sabiduría. ¿Confías en Él?",
+  "copiado_de": "2026-12-25T09:48:21+01:00",
+  "cupo_agotado": [
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 6,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}

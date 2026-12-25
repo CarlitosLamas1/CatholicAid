@@ -1,0 +1,184 @@
+{
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "cita": "Lucas 2,1-14",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/25.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 121.3,
+  "imagenes": [
+    "dias/2026-12-25_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-25_e1.jpg",
+    "biblioteca/D01",
+    "dias/2026-12-25_e2.jpg",
+    "dias/2026-12-25_e3.jpg",
+    "biblioteca/D08",
+    "biblioteca/D03",
+    "dias/2026-12-25_e4.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R01",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "hoje, na cidade de Davi, nasceu para vocês um Salvador",
+  "reflexion": "Deus se faz pequeno para que você não tenha medo de se aproximar Dele. Na simplicidade deste Menino, você é capaz de reconhecer o imenso amor que o Pai tem por você?",
+  "lufs": -14.1,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-25-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Joseph gently leads a donkey carrying pregnant Mary along a winding path toward Bethlehem under a warm golden sunset sky.",
+      "busqueda": "journey to bethlehem",
+      "personajes": [
+        "maria",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Mary gazes tenderly at the newborn baby Jesus lying peacefully wrapped in swaddling clothes inside a quiet wooden manger.",
+      "busqueda": "nativity manger jesus",
+      "personajes": [
+        "maria",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "A radiant angel surrounded by glowing divine light appears in the night sky to humble shepherds watching over their sheep.",
+      "busqueda": "angel to shepherds",
+      "personajes": [
+        "hombre",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "A glorious host of shining angels fills the starry night sky with heavenly rays and tender joy above quiet pastures.",
+      "busqueda": "angelic host night",
+      "personajes": [
+        "multitud"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Naqueles dias, saiu um decreto de César Augusto, mandando fazer o recenseamento de toda a terra. Este primeiro recenseamento foi feito quando Quirino era governador da Síria. Todos iam se alistar, cada um na sua cidade. Também José subiu da Galileia, da cidade de Nazaré, para a Judeia, à cidade de Davi chamada Belém, porque era da casa e da família de Davi, para se alistar com Maria, sua esposa, que estava grávida. Enquanto estavam ali, completaram-se os dias para o parto, e ela deu à luz o seu filho primogênito, envolveu-o em faixas e o deitou numa manjedoura, porque não havia lugar para eles na hospedaria. Naquela região havia pastores que passavam a noite nos campos, tomando conta do seu rebanho. Um anjo do Senhor apareceu-lhes, e a glória do Senhor os envolveu de luz; e eles ficaram com muito medo. Mas o anjo lhes disse: “Não tenham medo! Eu lhes anuncio uma grande alegria, que será para todo o povo: hoje, na cidade de Davi, nasceu para vocês um Salvador, que é o Cristo Senhor. E isto lhes servirá de sinal: vocês encontrarão um menino envolto em faixas e deitado numa manjedoura”. E de repente juntou-se ao anjo uma multidão do exército celeste, que louvava a Deus, dizendo: “Glória a Deus no mais alto dos céus, e paz na terra aos homens de boa vontade!”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.88,
+      "texto": "Naqueles dias, saiu um decreto de César Augusto, mandando fazer o recenseamento de toda a terra. Este primeiro recenseamento foi feito quando Quirino era governador da Síria. Todos iam se alistar, cada um na sua cidade. Também José subiu da Galileia, da cidade de Nazaré, para a Judeia, à cidade de Davi chamada Belém, porque era da casa e da família de Davi, para se alistar com Maria, sua esposa, que estava grávida."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 42.73,
+      "texto": "Enquanto estavam ali, completaram-se os dias para o parto, e ela deu à luz o seu filho primogênito, envolveu-o em faixas e o deitou numa manjedoura, porque não havia lugar para eles na hospedaria."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 55.64,
+      "texto": "Naquela região havia pastores que passavam a noite nos campos, tomando conta do seu rebanho. Um anjo do Senhor apareceu-lhes, e a glória do Senhor os envolveu de luz; e eles ficaram com muito medo. Mas o anjo lhes disse:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 70.83,
+      "texto": "“Não tenham medo! Eu lhes anuncio uma grande alegria, que será para todo o povo: hoje, na cidade de Davi, nasceu para vocês um Salvador, que é o Cristo Senhor. E isto lhes servirá de sinal: vocês encontrarão um menino envolto em faixas e deitado numa manjedoura”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 90.86,
+      "texto": "E de repente juntou-se ao anjo uma multidão do exército celeste, que louvava a Deus, dizendo:"
+    },
+    {
+      "personaje": "multitud",
+      "escena": 4,
+      "inicio": 97.65,
+      "texto": "“Glória a Deus no mais alto dos céus, e paz na terra aos homens de boa vontade!”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 103.85,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 106.84,
+      "texto": "Deus se faz pequeno para que você não tenha medo de se aproximar Dele. Na simplicidade deste Menino, você é capaz de reconhecer o imenso amor que o Pai tem por você?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-23T10:49:18+01:00",
+  "run": "51299060791",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 2, 1-14",
+  "frase_es": "hoy os ha nacido en la ciudad de David el Salvador",
+  "reflexion_es": "Dios se hace pequeño para que no tengas miedo de acercarte a Él. En la sencillez de este Niño, ¿eres capaz de reconocer el inmenso amor que te tiene el Padre?",
+  "copiado_de": "2026-12-23T09:33:14+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "BckVZudVDLs",
+    "url": "https://youtu.be/BckVZudVDLs",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-25T06:30:00Z",
+    "lista": {
+      "id": "PLC35zBQk7mN8",
+      "titulo": "Evangelho segundo São Lucas",
+      "url": "https://www.youtube.com/playlist?list=PLC35zBQk7mN8"
+    },
+    "lista_liturgica": {
+      "id": "PLA08L8CMCzF4",
+      "titulo": "Evangelho do dia · Natal",
+      "url": "https://www.youtube.com/playlist?list=PLA08L8CMCzF4"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  },
+  "telegram_youtube": true,
+  "comentario_canal": {
+    "id": "UgyR00jLUnB4RH7VU114AaABAg",
+    "texto": "🕊️ Na simplicidade deste Menino, você é capaz de reconhecer o imenso amor que o Pai tem por você?\n\nConte nos comentários 👇 E se isso te ajudou, compartilhe com quem precisa hoje.\n\n📿 Hoje rezamos os mistérios dolorosos: o Santo Rosário completo está na playlist “Santo Rosário” do canal.",
+    "fecha": "2026-12-25T07:33:03+01:00"
+  },
+  "instagram": {
+    "id": "18082178000774631",
+    "enlace": "https://www.instagram.com/reel/DhXJV-hMFlp/"
+  },
+  "facebook": {
+    "id": "29990690143901811",
+    "enlace": "https://www.facebook.com/reel/29990690143901811"
+  },
+  "instagram_historia": "17943771093407632"
+}

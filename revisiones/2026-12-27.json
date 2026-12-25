@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-12-27",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-25T09:48:21+01:00",
+  "revisado": "2026-12-25T10:35:00+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita coincide con citas.json",
+    "voces": "✅ solo narrador, sin diálogos",
+    "frase_clave": "✅ «el niño iba creciendo y fortaleciéndose, lleno de sabiduría»: literal, 9 palabras, se entiende sola",
+    "reflexion": "✅ 30 palabras, cálida y acorde con la lectura",
+    "tecnica": "✅ 55,8 s; LUFS -14,0",
+    "audio": "✅ más lento: fragmento 5 (10,9 c/s; el corto de 18 caracteres a 6,9 es normal); más rápido: fragmento 3 (14,8 c/s)",
+    "imagenes": "✅ acuarela devocional, María, José y el niño coherentes; fotogramas legibles",
+    "metadatos": "✅ fecha, cita y título (san Lucas) coherentes"
+  }
+}

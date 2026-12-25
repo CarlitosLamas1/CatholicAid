@@ -1,0 +1,148 @@
+{
+  "fecha": "2026-12-26",
+  "modo": "diario",
+  "cita": "Matthew 10:17-22",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/26.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 74.7,
+  "imagenes": [
+    "dias/2026-12-26_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-26_e1.jpg",
+    "dias/2026-12-26_e2.jpg",
+    "dias/2026-12-26_e3.jpg",
+    "biblioteca/D06",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R02",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "he who endures to the end will be saved.",
+  "reflexion": "Even if bearing witness brings misunderstanding, always trust in the power of the Holy Spirit and persevere with love. Do you ask the Lord for help today so as not to give up?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-26-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Jesus sitting in a warm, intimate interior setting surrounded by his apostles, speaking to them with gentle solemnity.",
+      "busqueda": "Jesus teaching apostles",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "A humble apostle standing calmly in a court interior before quiet listeners, bathed in a bright beam of heavenly divine light.",
+      "busqueda": "apostle standing court",
+      "personajes": [
+        "apostol"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "A faithful disciple standing under a twilight sky looking upward with serene hope and endurance.",
+      "busqueda": "disciple twilight sky",
+      "personajes": [
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Matthew.",
+  "texto_evangelio": "At that time, but beware of men, for they will deliver you up to councils, and in their synagogues they will scourge you. Yes, and you will be brought before governors and kings for my sake, for a testimony to them and to the nations. But when they deliver you up, don’t be anxious how or what you will say, for it will be given you in that hour what you will say. For it is not you who speak, but the Spirit of your Father who speaks in you. “Brother will deliver up brother to death, and the father his child. Children will rise up against parents and cause them to be put to death. You will be hated by all men for my name’s sake, but he who endures to the end will be saved.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "A reading from the holy Gospel according to Matthew."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.16,
+      "texto": "At that time,"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 1,
+      "inicio": 10.61,
+      "texto": "but beware of men, for they will deliver you up to councils, and in their synagogues they will scourge you. Yes, and you will be brought before governors and kings for my sake, for a testimony to them and to the nations."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 25.04,
+      "texto": "But when they deliver you up, don’t be anxious how or what you will say, for it will be given you in that hour what you will say. For it is not you who speak, but the Spirit of your Father who speaks in you."
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 37.89,
+      "texto": "“Brother will deliver up brother to death, and the father his child. Children will rise up against parents and cause them to be put to death. You will be hated by all men for my name’s sake, but he who endures to the end will be saved.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 54.23,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 57.46,
+      "texto": "Even if bearing witness brings misunderstanding, always trust in the power of the Holy Spirit and persevere with love. Do you ask the Lord for help today so as not to give up?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-24T11:01:07+01:00",
+  "run": "51558181452",
+  "idioma": "en",
+  "libro": "Mateo",
+  "cita_es": "Mateo 10, 17-22",
+  "frase_es": "el que persevere hasta el fin, ese se salvará.",
+  "reflexion_es": "Aunque dar testimonio traiga incomprensión, confía siempre en la fuerza del Espíritu Santo y persevera con amor. ¿Le pides hoy ayuda al Señor para no rendirte?",
+  "copiado_de": "2026-12-24T09:27:46+01:00",
+  "cupo_agotado": [
+    "gemini-3.7-flash",
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "MsDEEpREYeQ",
+    "url": "https://youtu.be/MsDEEpREYeQ",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-26T06:30:00Z",
+    "lista": {
+      "id": "PLXdNKbtzVLWk",
+      "titulo": "Gospel according to St. Matthew",
+      "url": "https://www.youtube.com/playlist?list=PLXdNKbtzVLWk"
+    },
+    "lista_liturgica": {
+      "id": "PLU6DBdUyyM-g",
+      "titulo": "Daily Gospel · Christmas",
+      "url": "https://www.youtube.com/playlist?list=PLU6DBdUyyM-g"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}

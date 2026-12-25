@@ -1,23 +1,5 @@
 {
   "vistos": {
-    "UgzNMTmhdKN67B3GoBp4AaABAg": {
-      "tipo": "ignorar",
-      "publicado": "2026-12-14T06:53:11+00:00",
-      "desde": "2026-12-14T08:32:51.098145+01:00",
-      "listo": "2026-12-14T08:09:11+00:00",
-      "motivo": "Solo una jaculatoria (Honor y gloria) sin nada que contestar",
-      "respuesta": "",
-      "por": "claude"
-    },
-    "UgyCOctvMf4HIfcpSzd4AaABAg": {
-      "tipo": "ignorar",
-      "publicado": "2026-12-15T06:59:12+00:00",
-      "desde": "2026-12-15T08:32:53.463091+01:00",
-      "listo": "2026-12-15T09:06:12+00:00",
-      "motivo": "Solo emojis",
-      "respuesta": "",
-      "por": "claude"
-    },
     "UgwWZxnOJ0_q6-RIN-d4AaABAg": {
       "tipo": "responder",
       "publicado": "2026-12-15T16:29:54+00:00",
@@ -99,6 +81,15 @@
       "respuesta": "",
       "por": "claude",
       "avisado": true
+    },
+    "UgzhMNwvmo8hGBtRNm94AaABAg": {
+      "tipo": "ignorar",
+      "publicado": "2026-12-24T08:49:17+00:00",
+      "desde": "2026-12-24T10:28:10.114898+01:00",
+      "listo": "2026-12-24T13:25:17+00:00",
+      "motivo": "Solo «Amén» con emojis",
+      "respuesta": "",
+      "por": "claude"
     }
   },
   "respondidos": [
@@ -145,7 +136,7 @@
     "Amén. Que el Señor, que entra en nuestra historia como lo vimos hoy en su genealogía, te bendiga y te acompañe. 🙏",
     "Gloria a Él. Qué lección la de san José: confiar aun sin entenderlo todo. Gracias por acompañarnos cada día."
   ],
-  "dia": "2026-12-23",
+  "dia": "2026-12-25",
   "hoy": 0,
   "ultima": "2026-12-18T20:23:51.641167+01:00",
   "proxima": "2026-12-18T23:22:51.641183+01:00"
