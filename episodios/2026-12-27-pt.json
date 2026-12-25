@@ -121,5 +121,13 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "youtube": {
+    "id": "jalhafIjhsA",
+    "url": "https://youtu.be/jalhafIjhsA",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-27T06:30:00Z"
+  }
 }
