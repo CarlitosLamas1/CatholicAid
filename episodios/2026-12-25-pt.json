@@ -165,5 +165,6 @@
     "miniatura": "ok",
     "subtitulos": "ok",
     "miniatura_shorts": "ok"
-  }
+  },
+  "telegram_youtube": true
 }
