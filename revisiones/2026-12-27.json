@@ -2,20 +2,18 @@
   "fecha": "2026-12-27",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-25T09:19:10+01:00",
-  "revisado": "2026-12-25T09:40:00+01:00",
+  "generado": "2026-12-25T09:48:21+01:00",
+  "revisado": "2026-12-25T10:35:00+01:00",
   "motivos": [],
-  "avisos": [
-    "La frase clave «la gracia de Dios estaba en él» es algo floja: «él» no se entiende sin haber oído la lectura (no hay palabras de Jesús en este pasaje). No impide publicar."
-  ],
+  "avisos": [],
   "puntos": {
-    "fidelidad": "✅ texto idéntico a texto_evangelio; cita Lucas 2, 22. 39-40 coincide con citas.json",
-    "voces": "✅ solo narrador (no hay diálogos)",
-    "frase_clave": "⚠️ literal (fragmento 3) y 7 palabras, pero «él» no se entiende sola",
-    "reflexion": "✅ 25 palabras, cálida y acorde con la lectura",
-    "tecnica": "✅ duración 51,4 s; LUFS -13,9",
-    "audio": "✅ más lento: fragmento 5 (reflexión, 11,5 c/s) salvo los cortos normales; más rápido: fragmento 1 (15,4 c/s)",
-    "imagenes": "✅ 3 escenas en acuarela, devocionales y coherentes (María, José y el niño iguales en todas); fotogramas legibles",
+    "fidelidad": "✅ texto idéntico a texto_evangelio; cita coincide con citas.json",
+    "voces": "✅ solo narrador, sin diálogos",
+    "frase_clave": "✅ «el niño iba creciendo y fortaleciéndose, lleno de sabiduría»: literal, 9 palabras, se entiende sola",
+    "reflexion": "✅ 30 palabras, cálida y acorde con la lectura",
+    "tecnica": "✅ 55,8 s; LUFS -14,0",
+    "audio": "✅ más lento: fragmento 5 (10,9 c/s; el corto de 18 caracteres a 6,9 es normal); más rápido: fragmento 3 (14,8 c/s)",
+    "imagenes": "✅ acuarela devocional, María, José y el niño coherentes; fotogramas legibles",
     "metadatos": "✅ fecha, cita y título (san Lucas) coherentes"
   }
 }
