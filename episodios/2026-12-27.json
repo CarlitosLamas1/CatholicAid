@@ -114,5 +114,8 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "frases_descartadas": [
+    "la gracia de Dios estaba en él."
+  ]
 }
