@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-28",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-26T12:50:21+01:00",
+  "revisado": "2026-12-26T13:32:45+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ El texto del vídeo coincide con el texto de la WEB Catholic (Mateo 2,13-18).",
+    "voces": "✅ Palabras del ángel y profecías en 'hombre', narración en narrador.",
+    "frase_clave": "✅ «Out of Egypt I called my son.» literal, la misma que en español.",
+    "reflexion": "✅ Fiel a la doctrina, traducción de la española.",
+    "tecnica": "✅ 102.7 s, -14.1 LUFS.",
+    "audio": "✅ Fragmentos largos entre 10 y 15 caracteres/s; sincronía ok.",
+    "imagenes": "✅ Reutilizadas del español y biblioteca. Subtítulos legibles.",
+    "metadatos": "✅ Título, cita y fecha coherentes con Mateo."
+  }
+}

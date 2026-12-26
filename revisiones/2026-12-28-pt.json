@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-28",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-26T12:48:59+01:00",
+  "revisado": "2026-12-26T13:32:45+01:00",
+  "motivos": [],
+  "avisos": [
+    "En el fotograma del segundo 10 del vídeo en portugués la pantalla sale negra (¿corte o fundido entre el evangelista y la primera escena?). Si se repite, revisar el montaje."
+  ],
+  "puntos": {
+    "fidelidad": "✅ El texto del vídeo coincide con el texto de Figueiredo revisado (Mateo 2,13-18).",
+    "voces": "✅ Palabras del ángel y profecías en 'hombre', narración en narrador.",
+    "frase_clave": "✅ «Do Egito chamei o meu filho.» literal, la misma que en español.",
+    "reflexion": "✅ Fiel a la doctrina, traducción de la española.",
+    "tecnica": "✅ 93.6 s, -13.8 LUFS.",
+    "audio": "✅ Fragmentos largos entre 10 y 15 caracteres/s; sincronía ok. Más lento: reflexión 10,2 c/s.",
+    "imagenes": "✅ Reutilizadas del español y biblioteca. ⚠️ un fotograma negro.",
+    "metadatos": "✅ Título, cita y fecha coherentes con Mateo."
+  }
+}
