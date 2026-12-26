@@ -144,12 +144,19 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "pendiente",
+  "revision": "rechazada",
   "rehechos": 1,
   "cupo_agotado": [
     "gemini-2.5-flash-preview-tts"
   ],
   "reserva_pago": [
     "gemini-2.5-flash-preview-tts"
-  ]
+  ],
+  "repintar": [
+    {
+      "escena": 3,
+      "corregir": "No signature, no handwriting or marks in any corner; Rachel is an ordinary grieving Judean mother with a veil and no halo, clearly distinct from Mary"
+    }
+  ],
+  "repintados": 1
 }
