@@ -2,22 +2,28 @@
   "fecha": "2026-12-28",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-26T09:33:23+01:00",
-  "revisado": "2026-12-26T10:32:26+01:00",
+  "generado": "2026-12-26T11:02:59+01:00",
+  "revisado": "2026-12-26T11:32:38+01:00",
   "motivos": [],
   "avisos": [
-    "Las imágenes de biblioteca de Jesús (rezando, abrazando a una persona) salen en una lectura donde Jesús no aparece; es mejorable pero no grave.",
-    "En la escena 3 Raquel lleva halo y se parece a María; aceptable.",
-    "La sincronía del registro marca ok=false (corte del narrador sin poder escucharse, regrabado por bordes): el vídeo puede rehacerse una vez solo."
+    "La imagen de la escena 3 (Raquel llorando) parece llevar una firma o garabato en la esquina inferior derecha y un halo de santa; se pide repintarla.",
+    "Imágenes de biblioteca con manos de Jesús partiendo pan y con María salen en una lectura donde Jesús no aparece; mejorable, no grave.",
+    "El registro marca sincronia.ok=false (corte del narrador sin poder escucharse): el sistema puede decidir rehacer una vez."
   ],
   "puntos": {
     "fidelidad": "✅ texto idéntico a texto_evangelio; cita Mateo 2, 13-18 coincide con citas.json",
     "voces": "✅ ángel (hombre), Raquel (mujer) y narrador correctos; no hay palabras de Jesús",
-    "frase_clave": "✅ «De Egipto llamé a mi hijo»: literal, 5 palabras, se entiende razonablemente (no hay palabras de Jesús)",
-    "reflexion": "✅ 30 palabras, cálida y acorde con la lectura",
-    "tecnica": "✅ 95,3 s; LUFS -13,9",
-    "audio": "✅ más lento: fragmento 7 «Palabra del Señor» (6,8 c/s, corto, normal); más rápido: fragmento 2 (16,0 c/s)",
-    "imagenes": "✅ José, el ángel, María y el niño coherentes; fotogramas legibles (⚠️ imágenes de biblioteca de Jesús en la lectura)",
+    "frase_clave": "✅ «Levántate, toma al niño y a su madre»: literal, 8 palabras, dentro del fragmento del ángel; se entiende sola",
+    "reflexion": "✅ ~30 palabras, cálida, acorde con la lectura",
+    "tecnica": "✅ 95 s; LUFS -13,9",
+    "audio": "✅ más lento: fragmento 7 «Palabra del Señor» (6,8 c/s, corto, normal) y fragmento 8 reflexión (8,6 c/s, incluye cierre); más rápido: fragmento 2 (14,3 c/s)",
+    "imagenes": "⚠️ José, ángel y María coherentes (escenas 1 y 2); escena 3 con posible firma y halo; fotogramas legibles",
     "metadatos": "✅ fecha, cita y título (san Mateo) coherentes"
-  }
+  },
+  "repintar": [
+    {
+      "escena": 3,
+      "corregir": "No signature, no handwriting or marks in any corner; Rachel is an ordinary grieving Judean mother with a veil and no halo, clearly distinct from Mary"
+    }
+  ]
 }
