@@ -1,0 +1,139 @@
+{
+  "fecha": "2026-12-28",
+  "modo": "diario",
+  "cita": "Matthew 2:13-18",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/28.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._55.ogg",
+  "duracion_s": 102.7,
+  "imagenes": [
+    "dias/2026-12-28_e1.jpg",
+    "evangelistas/mateo.jpg",
+    "dias/2026-12-28_e1.jpg",
+    "biblioteca/D10",
+    "dias/2026-12-28_e2.jpg",
+    "biblioteca/D08",
+    "dias/2026-12-28_e3.jpg",
+    "biblioteca/D09",
+    "biblioteca/D02",
+    "evangelistas/mateo.jpg",
+    "biblioteca/R04",
+    "evangelistas/mateo.jpg"
+  ],
+  "frase_clave": "Out of Egypt I called my son.",
+  "reflexion": "God cares for you even in the midst of difficulty. Like Saint Joseph, trust fully in His providence and protect the presence of Jesus in your life; do you let Him guide you?",
+  "lufs": -14.1,
+  "gancho_segundos": 3.6,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-28-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "In a dim, quiet room, Saint Joseph sleeps peacefully while a luminous angel appears beside him, gesturing tenderly with a message of guidance.",
+      "busqueda": "Joseph dream angel",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Under a dark starry sky, Saint Joseph leads a donkey carrying the Virgin Mary, who lovingly cradles the infant Jesus wrapped in cloths.",
+      "busqueda": "flight to Egypt",
+      "personajes": [
+        "jesus",
+        "maria",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "In a gentle desert landscape at dusk, a sorrowful mother draped in deep blue robes weeps in tender prayer for her lost little ones.",
+      "busqueda": "Rachel weeping children",
+      "personajes": [
+        "mujer"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Matthew.",
+  "texto_evangelio": "At that time, now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.” He arose and took the young child and his mother by night and departed into Egypt, and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.” Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside, from two years old and under, according to the exact time which he had learned from the wise men. Then that which was spoken by Jeremiah the prophet was fulfilled, saying, “A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.2,
+      "texto": "A reading from the holy Gospel according to Matthew."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.06,
+      "texto": "At that time, now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 18.52,
+      "texto": "“Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 27.86,
+      "texto": "He arose and took the young child and his mother by night and departed into Egypt, and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 42.7,
+      "texto": "“Out of Egypt I called my son.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 45.37,
+      "texto": "Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside, from two years old and under, according to the exact time which he had learned from the wise men. Then that which was spoken by Jeremiah the prophet was fulfilled, saying,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 72.42,
+      "texto": "“A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 82.78,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 86.11,
+      "texto": "God cares for you even in the midst of difficulty. Like Saint Joseph, trust fully in His providence and protect the presence of Jesus in your life; do you let Him guide you?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-26T12:50:21+01:00",
+  "run": "51941691832",
+  "idioma": "en",
+  "libro": "Mateo",
+  "cita_es": "Mateo 2, 13-18",
+  "frase_es": "De Egipto llamé a mi hijo.",
+  "reflexion_es": "Dios cuida de ti incluso en medio de la dificultad. Como san José, confía plenamente en su providencia y protege siempre la presencia de Jesús en tu vida, ¿te dejas guiar por Él?",
+  "copiado_de": "2026-12-26T11:50:42+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
