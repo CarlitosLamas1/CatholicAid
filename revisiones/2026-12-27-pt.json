@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-27",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-25T10:41:24+01:00",
+  "revisado": "2026-12-25T11:32:48+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico al de Figueiredo revisado (Lucas 2,22.39-40)",
+    "voces": "✅ solo narrador, sin diálogos",
+    "frase_clave": "✅ literal, se entiende sola",
+    "reflexion": "✅ breve, cálida y acorde con la lectura",
+    "tecnica": "✅ 54.6 s; LUFS -14.0; gancho 4.2 s; karaoke activo",
+    "audio": "✅ más lento fragmento 5 (9,8 c/s); más rápido fragmento 1 (14,8 c/s)",
+    "imagenes": "✅ imágenes del español reutilizadas, coherentes; fotogramas legibles",
+    "metadatos": "✅ cita y título (san Lucas) coherentes"
+  }
+}
