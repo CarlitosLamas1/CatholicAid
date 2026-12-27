@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-27",
+  "idioma": "pt",
+  "dias": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "duracion_s": 610.9,
+  "titulo": "Evangelho da semana · de 21 a 27 de dezembro de 2026 | Os Evangelhos do dia lidos com várias vozes",
+  "capitulos": [
+    "0:00 Segunda 21 · Lucas 1,39-45 · “Bem-aventurada és tu, que acreditaste”",
+    "1:11 Terça 22 · Lucas 1,46-56 · “o Poderoso fez em mim grandes coisas”",
+    "2:41 Quarta 23 · Lucas 1,57-66 · “João é o seu nome”",
+    "4:24 Quinta 24 · Lucas 1,67-79 · “Bendito seja o Senhor, Deus de Israel”",
+    "5:59 Sexta 25 · Lucas 2,1-14 · “hoje, na cidade de Davi, nasceu para vocês um Salvador”",
+    "7:57 Sábado 26 · Mateus 10,17-22 · “Mas quem perseverar até o fim será salvo”",
+    "9:16 Domingo 27 · Lucas 2,22.39-40 · “O menino crescia e se fortalecia, cheio de sabedoria”"
+  ],
+  "youtube": {
+    "id": "vG62fQjktnM",
+    "url": "https://youtu.be/vG62fQjktnM",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-27T19:00:00Z",
+    "lista": {
+      "id": "PLGk6WPBk7z_c",
+      "titulo": "Evangelho da semana",
+      "url": "https://www.youtube.com/playlist?list=PLGk6WPBk7z_c"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}
