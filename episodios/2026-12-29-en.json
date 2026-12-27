@@ -1,0 +1,168 @@
+{
+  "fecha": "2026-12-29",
+  "modo": "diario",
+  "cita": "Luke 2:22-35",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/29.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 13,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 129.9,
+  "imagenes": [
+    "dias/2026-12-29_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-29_e1.jpg",
+    "biblioteca/D03",
+    "biblioteca/D02",
+    "biblioteca/D08",
+    "dias/2026-12-29_e2.jpg",
+    "biblioteca/D01",
+    "biblioteca/D09",
+    "dias/2026-12-29_e3.jpg",
+    "biblioteca/D07",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R05",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "my eyes have seen your salvation",
+  "reflexion": "Welcoming Jesus into your life fills you with deep peace, just like elderly Simeon. Do you open your heart today to be illuminated by His love?",
+  "lufs": -14.1,
+  "gancho_segundos": 3.3,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-29-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside the grand Temple of Jerusalem, Mary holds Baby Jesus lovingly beside Joseph, who carries two turtledoves in a small cage for the purification offering.",
+      "busqueda": "Presentation in Temple",
+      "personajes": [
+        "maria",
+        "jesus",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The elderly Simeon gently holds Baby Jesus up in his arms with tears of tender joy, looking up toward a soft beam of heavenly light inside the Temple.",
+      "busqueda": "Simeon holding Jesus",
+      "personajes": [
+        "hombre",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Simeon affectionately blesses Mary and Joseph inside the quiet Temple, speaking prophetically to Mary as she gazes thoughtfully at her child.",
+      "busqueda": "Simeon blesses Mary",
+      "personajes": [
+        "hombre",
+        "maria",
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to Luke.",
+  "texto_evangelio": "At that time, when the days of their purification according to the law of Moses were fulfilled, they brought him up to Jerusalem to present him to the Lord (as it is written in the law of the Lord, “Every male who opens the womb shall be called holy to the Lord”), and to offer a sacrifice according to that which is said in the law of the Lord, “A pair of turtledoves, or two young pigeons.” Behold, there was a man in Jerusalem whose name was Simeon. This man was righteous and devout, looking for the consolation of Israel, and the Holy Spirit was on him. It had been revealed to him by the Holy Spirit that he should not see death before he had seen the Lord’s Christ. He came in the Spirit into the temple. When the parents brought in the child, Jesus, that they might do concerning him according to the custom of the law, then he received him into his arms and blessed God, and said, “Now you are releasing your servant, Master, according to your word, in peace; for my eyes have seen your salvation, which you have prepared before the face of all peoples; a light for revelation to the nations, and the glory of your people Israel.” Joseph and his mother were marveling at the things which were spoken concerning him. Simeon blessed them, and said to Mary, his mother, “Behold, this child is appointed for the falling and the rising of many in Israel, and for a sign which is spoken against. Yes, a sword will pierce through your own soul, that the thoughts of many hearts may be revealed.”",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 3.9,
+      "texto": "A reading from the holy Gospel according to Luke."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 7.87,
+      "texto": "At that time, when the days of their purification according to the law of Moses were fulfilled, they brought him up to Jerusalem to present him to the Lord (as it is written in the law of the Lord,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 20.89,
+      "texto": "“Every male who opens the womb shall be called holy to the Lord”),"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 24.75,
+      "texto": "and to offer a sacrifice according to that which is said in the law of the Lord,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 1,
+      "inicio": 30.91,
+      "texto": "“A pair of turtledoves, or two young pigeons.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 34.02,
+      "texto": "Behold, there was a man in Jerusalem whose name was Simeon. This man was righteous and devout, looking for the consolation of Israel, and the Holy Spirit was on him. It had been revealed to him by the Holy Spirit that he should not see death before he had seen the Lord’s Christ. He came in the Spirit into the temple."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 57.74,
+      "texto": "When the parents brought in the child, Jesus, that they might do concerning him according to the custom of the law, then he received him into his arms and blessed God, and said,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 71.29,
+      "texto": "“Now you are releasing your servant, Master, according to your word, in peace; for my eyes have seen your salvation, which you have prepared before the face of all peoples; a light for revelation to the nations, and the glory of your people Israel.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 87.17,
+      "texto": "Joseph and his mother were marveling at the things which were spoken concerning him."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 93.02,
+      "texto": "Simeon blessed them, and said to Mary, his mother,"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 97.12,
+      "texto": "“Behold, this child is appointed for the falling and the rising of many in Israel, and for a sign which is spoken against. Yes, a sword will pierce through your own soul, that the thoughts of many hearts may be revealed.”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 112.22,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 115.34,
+      "texto": "Welcoming Jesus into your life fills you with deep peace, just like elderly Simeon. Do you open your heart today to be illuminated by His love?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-27T11:08:33+01:00",
+  "run": "52089812805",
+  "idioma": "en",
+  "libro": "Lucas",
+  "cita_es": "Lucas 2, 22-35",
+  "frase_es": "mis ojos han visto al Salvador que nos has dado",
+  "reflexion_es": "Acoger a Jesús en tu vida te llena de una paz profunda, como al anciano Simeón. ¿Le abres hoy tu corazón para dejarte iluminar por su amor?",
+  "copiado_de": "2026-12-27T09:35:17+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 13,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
