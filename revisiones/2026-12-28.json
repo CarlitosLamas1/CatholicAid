@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-28",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-26T11:50:42+01:00",
+  "revisado": "2026-12-26T12:32:30+01:00",
+  "motivos": [],
+  "avisos": [
+    "La imagen de Raquel (escena 3) sigue con un halo muy tenue y se parece algo a María; ya se repintó una vez, así que no se pide otra.",
+    "La frase clave es del profeta (no de Jesús), pero la lectura no trae palabras de Jesús y se entiende sola."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a texto_evangelio; cita Mateo 2, 13-18 coincide con citas.json.",
+    "voces": "✅ Ángel, profeta y Jeremías (citas) con la voz de 'hombre'; narración del narrador.",
+    "frase_clave": "⚠️ «De Egipto llamé a mi hijo.» literal, 5 palabras, sin palabras de Jesús en la lectura.",
+    "reflexion": "✅ Cálida, fiel a la lectura y a la doctrina (~35 palabras).",
+    "tecnica": "✅ 84,9 s; -13,8 LUFS; sincronía ok.",
+    "audio": "✅ Más lento: «Palabra del Señor.» 7,1 car/s (corto, normal); más rápido: 16,2 car/s.",
+    "imagenes": "⚠️ Escena 3 repintada: sin firma, Raquel con velo pero con halo tenue. Escenas 1 y 2 bien; coherencia aceptable. Fotogramas legibles.",
+    "metadatos": "✅ Fecha, cita y título (Mateo) coherentes."
+  }
+}

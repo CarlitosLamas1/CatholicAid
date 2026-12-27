@@ -1,82 +1,74 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-27",
   "idiomas": {
     "es": {
       "videos": 7,
-      "visitas": 8226,
-      "gustas": 337,
-      "comentarios": 19,
+      "visitas": 3517,
+      "gustas": 180,
+      "comentarios": 10,
       "mejor": {
-        "fecha": "2026-12-13",
-        "frase": "Enderezad el camino del Señor",
-        "visitas": 1974
+        "fecha": "2026-12-21",
+        "frase": "Dichosa tú, que has creído!",
+        "visitas": 1600
       }
     },
     "en": {
       "videos": 7,
-      "visitas": 1101,
-      "gustas": 76,
+      "visitas": 767,
+      "gustas": 82,
       "comentarios": 13,
       "mejor": {
-        "fecha": "2026-12-19",
-        "frase": "You will have joy and gladness",
-        "visitas": 397
+        "fecha": "2026-12-21",
+        "frase": "Blessed is she who believed",
+        "visitas": 210
       }
     },
     "pt": {
       "videos": 7,
-      "visitas": 940,
+      "visitas": 736,
       "gustas": 39,
-      "comentarios": 9,
+      "comentarios": 8,
       "mejor": {
-        "fecha": "2026-12-13",
-        "frase": "Endireitem o caminho do Senhor",
-        "visitas": 236
+        "fecha": "2026-12-25",
+        "frase": "hoje, na cidade de Davi, nasceu para vocês um Salvador",
+        "visitas": 153
       }
     }
   },
   "gancho": {
     "lados": {
       "3.0": {
-        "n": 1,
-        "mediana": 1974
-      },
-      "3.3": {
-        "n": 1,
-        "mediana": 103
+        "n": 3,
+        "mediana": 1600
       },
       "3.6": {
-        "n": 1,
-        "mediana": 1129
+        "n": 2,
+        "mediana": 806
       },
       "3.9": {
-        "n": 1,
-        "mediana": 557
+        "n": 2,
+        "mediana": 521
       },
       "4.2": {
-        "n": 4,
-        "mediana": 1296
+        "n": 3,
+        "mediana": 1402
       },
       "4.5": {
-        "n": 3,
-        "mediana": 1158
+        "n": 1,
+        "mediana": 1172
       },
       "4.8": {
         "n": 1,
-        "mediana": 1632
+        "mediana": 86
       },
       "5.0": {
         "n": 2,
-        "mediana": 358
+        "mediana": 470
       }
     },
     "ganador": null
   },
   "gancho_historial": [
-    {
-      "semana": "2026-W46",
-      "ganador": "2.8"
-    },
     {
       "semana": "2026-W47",
       "ganador": null
@@ -95,6 +87,10 @@
     },
     {
       "semana": "2026-W51",
+      "ganador": null
+    },
+    {
+      "semana": "2026-W52",
       "ganador": null
     }
   ]

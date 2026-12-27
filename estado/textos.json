@@ -1,4 +1,11 @@
 {
-  "fecha": "2026-12-26",
-  "problemas": []
+  "fecha": "2026-12-27",
+  "problemas": [
+    {
+      "fecha": "2027-01-01",
+      "idioma": "es",
+      "cita": "Lucas 2, 16-21",
+      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
+    }
+  ]
 }
