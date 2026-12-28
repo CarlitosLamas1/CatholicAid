@@ -1,0 +1,39 @@
+{
+  "domingo": "2026-12-27",
+  "idioma": "en",
+  "dias": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "duracion_s": 597.3,
+  "titulo": "Gospel of the week · December 21–27, 2026 | The daily Gospels read with several voices",
+  "capitulos": [
+    "0:00 Monday 21 · Luke 1:39-45 · “Blessed is she who believed”",
+    "1:12 Tuesday 22 · Luke 1:46-56 · “he who is mighty has done great things for me”",
+    "2:40 Wednesday 23 · Luke 1:57-66 · “His name is John”",
+    "4:15 Thursday 24 · Luke 1:67-79 · “Blessed be the Lord, the God of Israel”",
+    "5:53 Friday 25 · Luke 2:1-14 · “I bring you good news of great joy”",
+    "7:49 Saturday 26 · Matthew 10:17-22 · “he who endures to the end will be saved”",
+    "9:01 Sunday 27 · Luke 2:22, 39-40 · “The child was growing, and was becoming strong in spirit”"
+  ],
+  "youtube": {
+    "id": "HP5GBUIfkhg",
+    "url": "https://youtu.be/HP5GBUIfkhg",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-27T19:00:00Z",
+    "lista": {
+      "id": "PLbecoA0yrObk",
+      "titulo": "Gospel of the week",
+      "url": "https://www.youtube.com/playlist?list=PLbecoA0yrObk"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
+  }
+}

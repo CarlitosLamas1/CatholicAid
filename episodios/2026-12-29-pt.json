@@ -1,0 +1,156 @@
+{
+  "fecha": "2026-12-29",
+  "modo": "diario",
+  "cita": "Lucas 2,22-35",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/29.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.7-flash",
+  "voces": "gemini",
+  "peticiones_voz": 8,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 119.4,
+  "imagenes": [
+    "dias/2026-12-29_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-29_e1.jpg",
+    "biblioteca/D03",
+    "dias/2026-12-29_e2.jpg",
+    "biblioteca/D07",
+    "biblioteca/D06",
+    "dias/2026-12-29_e3.jpg",
+    "biblioteca/D09",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R05",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "os meus olhos viram a tua salvação",
+  "reflexion": "Acolher Jesus em sua vida enche você de uma paz profunda, como ao ancião Simeão. Você abre hoje o seu coração para se deixar iluminar por seu amor?",
+  "lufs": -14.0,
+  "gancho_segundos": 3.6,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-29-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside the grand Temple of Jerusalem, Mary holds Baby Jesus lovingly beside Joseph, who carries two turtledoves in a small cage for the purification offering.",
+      "busqueda": "Presentation Temple",
+      "personajes": [
+        "maria",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The elderly Simeon gently holds Baby Jesus up in his arms with tears of tender joy, looking up toward a soft beam of heavenly light inside the Temple.",
+      "busqueda": "Simeon Temple",
+      "personajes": [
+        "jesus",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Simeon affectionately blesses Mary and Joseph inside the quiet Temple, speaking prophetically to Mary as she gazes thoughtfully at her child.",
+      "busqueda": "Simeon prophecy Mary",
+      "personajes": [
+        "maria",
+        "jesus",
+        "hombre"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Naquele tempo, quando se completaram os dias da purificação de Maria, segundo a Lei de Moisés, levaram o menino a Jerusalém para apresentá-lo ao Senhor, conforme está escrito na Lei do Senhor: “Todo primogênito do sexo masculino será consagrado ao Senhor”, e para oferecer o sacrifício, como manda a Lei do Senhor: “um par de rolas ou dois pombinhos”. Havia em Jerusalém um homem chamado Simeão; era justo e piedoso, esperava a consolação de Israel, e o Espírito Santo estava nele. O Espírito Santo lhe tinha revelado que não morreria antes de ver o Cristo do Senhor. Movido pelo Espírito, foi ao Templo. Quando os pais levaram o menino Jesus para cumprir o que a Lei mandava a seu respeito, Simeão tomou-o nos braços e bendisse a Deus, dizendo: “Agora, Senhor, deixas o teu servo ir em paz, segundo a tua palavra, porque os meus olhos viram a tua salvação, que preparaste diante de todos os povos: luz para iluminar as nações e glória do teu povo, Israel”. O pai e a mãe de Jesus estavam admirados com o que se dizia dele. Simeão os abençoou e disse a Maria, sua mãe: “Eis que este menino está destinado a ser causa de queda e de reerguimento para muitos em Israel, e a ser sinal de contradição; e a ti, uma espada traspassará a tua alma, para que se revelem os pensamentos de muitos corações”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.2,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.31,
+      "texto": "Naquele tempo, quando se completaram os dias da purificação de Maria, segundo a Lei de Moisés, levaram o menino a Jerusalém para apresentá-lo ao Senhor, conforme está escrito na Lei do Senhor: “Todo primogênito do sexo masculino será consagrado ao Senhor”, e para oferecer o sacrifício, como manda a Lei do Senhor: “um par de rolas ou dois pombinhos”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 34.09,
+      "texto": "Havia em Jerusalém um homem chamado Simeão; era justo e piedoso, esperava a consolação de Israel, e o Espírito Santo estava nele. O Espírito Santo lhe tinha revelado que não morreria antes de ver o Cristo do Senhor. Movido pelo Espírito, foi ao Templo. Quando os pais levaram o menino Jesus para cumprir o que a Lei mandava a seu respeito, Simeão tomou-o nos braços e bendisse a Deus, dizendo:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 62.41,
+      "texto": "“Agora, Senhor, deixas o teu servo ir em paz, segundo a tua palavra, porque os meus olhos viram a tua salvação, que preparaste diante de todos os povos: luz para iluminar as nações e glória do teu povo, Israel”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 78.3,
+      "texto": "O pai e a mãe de Jesus estavam admirados com o que se dizia dele. Simeão os abençoou e disse a Maria, sua mãe:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 86.51,
+      "texto": "“Eis que este menino está destinado a ser causa de queda e de reerguimento para muitos em Israel, e a ser sinal de contradição; e a ti, uma espada traspassará a tua alma, para que se revelem os pensamentos de muitos corações”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 102.51,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 105.31,
+      "texto": "Acolher Jesus em sua vida enche você de uma paz profunda, como ao ancião Simeão. Você abre hoje o seu coração para se deixar iluminar por seu amor?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-27T11:02:03+01:00",
+  "run": "52089815456",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 2, 22-35",
+  "frase_es": "mis ojos han visto al Salvador que nos has dado",
+  "reflexion_es": "Acoger a Jesús en tu vida te llena de una paz profunda, como al anciano Simeón. ¿Le abres hoy tu corazón para dejarte iluminar por su amor?",
+  "copiado_de": "2026-12-27T09:35:17+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 8,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "QKWelTiG6uM",
+    "url": "https://youtu.be/QKWelTiG6uM",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-29T06:30:00Z",
+    "lista": {
+      "id": "PLC35zBQk7mN8",
+      "titulo": "Evangelho segundo São Lucas",
+      "url": "https://www.youtube.com/playlist?list=PLC35zBQk7mN8"
+    },
+    "lista_liturgica": {
+      "id": "PLA08L8CMCzF4",
+      "titulo": "Evangelho do dia · Natal",
+      "url": "https://www.youtube.com/playlist?list=PLA08L8CMCzF4"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}

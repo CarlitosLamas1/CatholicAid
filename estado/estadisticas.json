@@ -3,35 +3,35 @@
   "idiomas": {
     "es": {
       "videos": 7,
-      "visitas": 3517,
+      "visitas": 3557,
       "gustas": 180,
       "comentarios": 10,
       "mejor": {
         "fecha": "2026-12-21",
         "frase": "Dichosa tú, que has creído!",
-        "visitas": 1600
+        "visitas": 1601
       }
     },
     "en": {
       "videos": 7,
-      "visitas": 767,
-      "gustas": 82,
+      "visitas": 779,
+      "gustas": 83,
       "comentarios": 13,
       "mejor": {
         "fecha": "2026-12-21",
         "frase": "Blessed is she who believed",
-        "visitas": 210
+        "visitas": 211
       }
     },
     "pt": {
       "videos": 7,
-      "visitas": 736,
-      "gustas": 39,
+      "visitas": 741,
+      "gustas": 40,
       "comentarios": 8,
       "mejor": {
         "fecha": "2026-12-25",
         "frase": "hoje, na cidade de Davi, nasceu para vocês um Salvador",
-        "visitas": 153
+        "visitas": 155
       }
     }
   },
@@ -39,15 +39,15 @@
     "lados": {
       "3.0": {
         "n": 3,
-        "mediana": 1600
+        "mediana": 1601
       },
       "3.6": {
         "n": 2,
-        "mediana": 806
+        "mediana": 807
       },
       "3.9": {
         "n": 2,
-        "mediana": 521
+        "mediana": 522
       },
       "4.2": {
         "n": 3,
@@ -55,11 +55,11 @@
       },
       "4.5": {
         "n": 1,
-        "mediana": 1172
+        "mediana": 1173
       },
       "4.8": {
         "n": 1,
-        "mediana": 86
+        "mediana": 88
       },
       "5.0": {
         "n": 2,

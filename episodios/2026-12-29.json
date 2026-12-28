@@ -1,0 +1,164 @@
+{
+  "fecha": "2026-12-29",
+  "modo": "diario",
+  "cita": "Lucas 2, 22-35",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/29.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 8,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 114.3,
+  "imagenes": [
+    "dias/2026-12-29_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-29_e1.jpg",
+    "biblioteca/D03",
+    "dias/2026-12-29_e2.jpg",
+    "biblioteca/D04",
+    "biblioteca/D08",
+    "biblioteca/D06",
+    "dias/2026-12-29_e3.jpg",
+    "biblioteca/D01",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R05",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "mis ojos han visto al Salvador que nos has dado",
+  "reflexion": "Acoger a Jesús en tu vida te llena de una paz profunda, como al anciano Simeón. ¿Le abres hoy tu corazón para dejarte iluminar por su amor?",
+  "lufs": -13.9,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-29.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Inside the grand Temple of Jerusalem, Mary holds Baby Jesus lovingly beside Joseph, who carries two turtledoves in a small cage for the purification offering.",
+      "busqueda": "presentation temple jesus",
+      "personajes": [
+        "maria"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "The elderly Simeon gently holds Baby Jesus up in his arms with tears of tender joy, looking up toward a soft beam of heavenly light inside the Temple.",
+      "busqueda": "simeon baby jesus",
+      "personajes": [
+        "hombre",
+        "maria"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Simeon affectionately blesses Mary and Joseph inside the quiet Temple, speaking prophetically to Mary as she gazes thoughtfully at her child.",
+      "busqueda": "simeon blesses mary",
+      "personajes": [
+        "hombre",
+        "maria"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, cumplido asimismo el tiempo de la purificación de la madre, según la ley de Moisés, llevaron al niño a Jerusalén para presentarlo al Señor, como está escrito en la Ley del Señor: “Todo varón primogénito será consagrado al Señor”, y para presentar la ofrenda de un par de tórtolas o dos palominos, como está ordenado en la Ley del Señor. Había entonces en Jerusalén un hombre justo y temeroso de Dios, llamado Simeón, que esperaba la consolación de Israel, y el Espíritu Santo moraba en él. El Espíritu Santo le había revelado que no moriría antes de ver al Cristo del Señor. Así, movido por el Espíritu, vino al Templo. Y cuando los padres entraban con el niño Jesús para cumplir con él lo prescrito por la Ley, Simeón lo tomó en sus brazos, bendijo a Dios y dijo: “Ahora, Señor, puedes dejar a tu siervo irse en paz, según tu promesa, porque mis ojos han visto al Salvador que nos has dado, al cual has destinado para que, expuesto a la vista de todos los pueblos, sea luz que ilumine a los gentiles y gloria de tu pueblo Israel”. Su padre y su madre escuchaban con admiración las cosas que se decían de él. Simeón los bendijo y dijo a María, su madre: “Mira, este niño está destinado para caída y resurrección de muchos en Israel, y para ser blanco de contradicción, y a ti misma una espada te traspasará el alma, a fin de que sean descubiertos los pensamientos ocultos en el corazón de muchos”.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 9.4,
+      "texto": "En aquel tiempo, cumplido asimismo el tiempo de la purificación de la madre, según la ley de Moisés, llevaron al niño a Jerusalén para presentarlo al Señor, como está escrito en la Ley del Señor: “Todo varón primogénito será consagrado al Señor”,"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 25.51,
+      "texto": "y para presentar la ofrenda de un par de tórtolas o dos palominos, como está ordenado en la Ley del Señor. Había entonces en Jerusalén un hombre justo y temeroso de Dios, llamado Simeón, que esperaba la consolación de Israel, y el Espíritu Santo moraba en él. El Espíritu Santo le había revelado que no moriría antes de ver al Cristo del Señor. Así, movido por el Espíritu, vino al Templo. Y cuando los padres entraban con el niño Jesús para cumplir con él lo prescrito por la Ley, Simeón lo tomó en sus brazos, bendijo a Dios y dijo:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 2,
+      "inicio": 59.13,
+      "texto": "“Ahora, Señor, puedes dejar a tu siervo irse en paz, según tu promesa, porque mis ojos han visto al Salvador que nos has dado, al cual has destinado para que, expuesto a la vista de todos los pueblos, sea luz que ilumine a los gentiles y gloria de tu pueblo Israel”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 75.97,
+      "texto": "Su padre y su madre escuchaban con admiración las cosas que se decían de él. Simeón los bendijo y dijo a María, su madre:"
+    },
+    {
+      "personaje": "hombre",
+      "escena": 3,
+      "inicio": 84.02,
+      "texto": "“Mira, este niño está destinado para caída y resurrección de muchos en Israel, y para ser blanco de contradicción, y a ti misma una espada te traspasará el alma, a fin de que sean descubiertos los pensamientos ocultos en el corazón de muchos”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 99.64,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 102.24,
+      "texto": "Acoger a Jesús en tu vida te llena de una paz profunda, como al anciano Simeón. ¿Le abres hoy tu corazón para dejarte iluminar por su amor?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-27T09:35:17+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [
+    {
+      "nombre": "Simeon",
+      "aspecto": "An elderly Jewish patriarch with a long white beard, gentle eyes, wearing a traditional cream robe with a dark cloak."
+    },
+    {
+      "nombre": "Baby Jesus",
+      "aspecto": "A newborn infant swaddled in simple linen cloths."
+    },
+    {
+      "nombre": "Joseph",
+      "aspecto": "A respectful middle-aged man with a dark trimmed beard, wearing a rustic earth-toned tunic."
+    }
+  ],
+  "run": "52078747201",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 8,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "R9zy-uxSxHU",
+    "url": "https://youtu.be/R9zy-uxSxHU",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-29T06:30:00Z",
+    "lista": {
+      "id": "PLf0BS8AtTKag",
+      "titulo": "Evangelio según san Lucas",
+      "url": "https://www.youtube.com/playlist?list=PLf0BS8AtTKag"
+    },
+    "lista_liturgica": {
+      "id": "PLUmVKwUmNnNY",
+      "titulo": "Evangelio del día · Navidad",
+      "url": "https://www.youtube.com/playlist?list=PLUmVKwUmNnNY"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}
