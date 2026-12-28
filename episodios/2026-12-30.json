@@ -1,0 +1,125 @@
+{
+  "fecha": "2026-12-30",
+  "modo": "diario",
+  "cita": "Lucas 2, 36-40",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/30.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.7-flash",
+  "voces": "gemini",
+  "peticiones_voz": 6,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 74.1,
+  "imagenes": [
+    "dias/2026-12-30_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-30_e1.jpg",
+    "biblioteca/D08",
+    "dias/2026-12-30_e2.jpg",
+    "dias/2026-12-30_e3.jpg",
+    "biblioteca/D09",
+    "evangelistas/lucas.jpg",
+    "biblioteca/D10",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "el niño iba creciendo y fortaleciéndose, lleno de sabiduría",
+  "reflexion": "Como la anciana Ana, dedica tiempo cada día a la oración y busca al Señor en lo cotidiano. ¿Dejas que la gracia de Dios crezca y transforme hoy tu corazón?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-30.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "The venerable prophetess Anna is kneeling in fervent prayer within the quiet stone courts of the Temple, illuminated by warm candlelight.",
+      "busqueda": "prophetess Anna Temple",
+      "personajes": [
+        "isabel"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Anna joyfully approaches Mary holding the infant Jesus alongside Saint Joseph in the Temple, lifting her hands in grateful praise to God.",
+      "busqueda": "presentation in temple",
+      "personajes": [
+        "isabel",
+        "maria",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Mary and Saint Joseph journeying through the gentle rolling hills of Galilee toward Nazareth as the young child Jesus walks happily between them under a radiant sky.",
+      "busqueda": "Holy Family Nazareth",
+      "personajes": [
+        "maria",
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, vivía entonces una profetisa llamada Ana, hija de Fanuel, de la tribu de Aser, que era ya de edad muy avanzada, y que, casada desde su juventud, había vivido con su marido siete años. Y se había mantenido viuda hasta los ochenta y cuatro años de su edad, sin salir del Templo, sirviendo en él a Dios día y noche con ayunos y oraciones. Esta, sobreviniendo a la misma hora, alababa igualmente al Señor y hablaba de él a todos los que esperaban la redención de Israel. Y cuando cumplieron todas las cosas ordenadas en la Ley del Señor, María y José regresaron con el niño Jesús a Galilea, a su ciudad de Nazaret. Entre tanto, el niño iba creciendo y fortaleciéndose, lleno de sabiduría; y la gracia de Dios estaba en él.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.96,
+      "texto": "En aquel tiempo, vivía entonces una profetisa llamada Ana, hija de Fanuel, de la tribu de Aser, que era ya de edad muy avanzada, y que, casada desde su juventud, había vivido con su marido siete años. Y se había mantenido viuda hasta los ochenta y cuatro años de su edad, sin salir del Templo, sirviendo en él a Dios día y noche con ayunos y oraciones."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 32.23,
+      "texto": "Esta, sobreviniendo a la misma hora, alababa igualmente al Señor y hablaba de él a todos los que esperaban la redención de Israel."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 40.44,
+      "texto": "Y cuando cumplieron todas las cosas ordenadas en la Ley del Señor, María y José regresaron con el niño Jesús a Galilea, a su ciudad de Nazaret. Entre tanto, el niño iba creciendo y fortaleciéndose, lleno de sabiduría; y la gracia de Dios estaba en él."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 57.84,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 60.38,
+      "texto": "Como la anciana Ana, dedica tiempo cada día a la oración y busca al Señor en lo cotidiano. ¿Dejas que la gracia de Dios crezca y transforme hoy tu corazón?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-28T09:27:03+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [
+    {
+      "nombre": "Saint Joseph",
+      "aspecto": "A gentle, devout man in his late thirties with a neat brown beard, kind eyes, wearing a simple earth-toned tunic and mantle."
+    },
+    {
+      "nombre": "Anna the prophetess",
+      "aspecto": "A frail yet luminous elderly woman of eighty-four with silver hair covered by a dark veil, wearing a modest layered linen robe."
+    }
+  ],
+  "run": "52252993519",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 6,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
