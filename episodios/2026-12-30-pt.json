@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-12-30",
+  "modo": "diario",
+  "cita": "Lucas 2,36-40",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2026/12/30.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.7-flash",
+  "voces": "gemini",
+  "peticiones_voz": 6,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 77.8,
+  "imagenes": [
+    "dias/2026-12-30_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2026-12-30_e1.jpg",
+    "biblioteca/D04",
+    "dias/2026-12-30_e2.jpg",
+    "dias/2026-12-30_e3.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/D10",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "O menino crescia e se fortalecia, cheio de sabedoria",
+  "reflexion": "Como a idosa Ana, dedique tempo todos os dias à oração e busque ao Senhor no cotidiano. Você deixa a graça de Deus crescer e transformar hoje o seu coração?",
+  "lufs": -14.3,
+  "gancho_segundos": 4.2,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-30-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "The venerable prophetess Anna is kneeling in fervent prayer within the quiet stone courts of the Temple, illuminated by warm candlelight.",
+      "busqueda": "prophetess Anna",
+      "personajes": [
+        "isabel"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Anna joyfully approaches Mary holding the infant Jesus alongside Saint Joseph in the Temple, lifting her hands in grateful praise to God.",
+      "busqueda": "Anna presentation temple",
+      "personajes": [
+        "isabel",
+        "maria",
+        "jesus",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Mary and Saint Joseph journeying through the gentle rolling hills of Galilee toward Nazareth as the young child Jesus walks happily between them under a radiant sky.",
+      "busqueda": "return to Nazareth",
+      "personajes": [
+        "maria",
+        "hombre",
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Naquele tempo, havia também uma profetisa, Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; depois de casada, tinha vivido sete anos com o marido e ficara viúva; já tinha oitenta e quatro anos. Não se afastava do Templo, servindo a Deus noite e dia com jejuns e orações. Chegando naquela mesma hora, ela louvava a Deus e falava do menino a todos os que esperavam a redenção de Jerusalém. Depois de cumprirem tudo conforme a Lei do Senhor, voltaram para a Galileia, para Nazaré, a sua cidade. O menino crescia e se fortalecia, cheio de sabedoria, e a graça de Deus estava com ele.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.8,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.61,
+      "texto": "Naquele tempo, havia também uma profetisa, Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; depois de casada, tinha vivido sete anos com o marido e ficara viúva; já tinha oitenta e quatro anos. Não se afastava do Templo, servindo a Deus noite e dia com jejuns e orações."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 35.53,
+      "texto": "Chegando naquela mesma hora, ela louvava a Deus e falava do menino a todos os que esperavam a redenção de Jerusalém."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 43.95,
+      "texto": "Depois de cumprirem tudo conforme a Lei do Senhor, voltaram para a Galileia, para Nazaré, a sua cidade. O menino crescia e se fortalecia, cheio de sabedoria, e a graça de Deus estava com ele."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 59.24,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 62.21,
+      "texto": "Como a idosa Ana, dedique tempo todos os dias à oração e busque ao Senhor no cotidiano. Você deixa a graça de Deus crescer e transformar hoje o seu coração?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-28T10:21:34+01:00",
+  "run": "52262176816",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 2, 36-40",
+  "frase_es": "el niño iba creciendo y fortaleciéndose, lleno de sabiduría",
+  "reflexion_es": "Como la anciana Ana, dedica tiempo cada día a la oración y busca al Señor en lo cotidiano. ¿Dejas que la gracia de Dios crezca y transforme hoy tu corazón?",
+  "copiado_de": "2026-12-28T09:27:03+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 6,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
