@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-30",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-28T10:21:34+01:00",
+  "revisado": "2026-12-28T10:33:02+01:00",
+  "motivos": [],
+  "avisos": [
+    "Sobre la frase de Ana aparece un instante el retrato de Jesús (imagen de biblioteca); detalle menor, igual que en el español."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a Figueiredo revisado (Lucas 2,36-40), «Naquele tempo,» como inicio",
+    "voces": "✅ todo narrador, sin diálogos",
+    "frase_clave": "✅ literal, del evangelista (la lectura no tiene palabras de Jesús); se entiende sola",
+    "reflexion": "✅ portugués de Brasil, tratando de «você», cálida y correcta",
+    "tecnica": "✅ 77.8 s, -14.3 LUFS",
+    "audio": "✅ más lento: fragmento 4 («Palavra da Salvação») 6,7 c/s (corto, normal); más rápido: fragmento 2 13,8 c/s",
+    "imagenes": "✅ devocionales y coherentes (hoja de fotogramas revisada; subtítulos legibles)",
+    "metadatos": "✅ Lucas 2,36-40, evangelista san Lucas"
+  }
+}
