@@ -1,23 +1,5 @@
 {
   "vistos": {
-    "UgzrFawWChwhNCNaUYZ4AaABAg": {
-      "tipo": "responder",
-      "publicado": "2026-12-18T14:25:22+00:00",
-      "desde": "2026-12-18T15:27:07.968018+01:00",
-      "listo": "2026-12-18T17:36:22+00:00",
-      "motivo": "alabanza sencilla",
-      "respuesta": "Amén. Que el Señor, que entra en nuestra historia como lo vimos hoy en su genealogía, te bendiga y te acompañe. 🙏",
-      "por": "claude"
-    },
-    "UgxAhTVTS-8etifFNxx4AaABAg": {
-      "tipo": "responder",
-      "publicado": "2026-12-18T14:25:20+00:00",
-      "desde": "2026-12-18T15:27:07.968018+01:00",
-      "listo": "2026-12-18T19:23:20+00:00",
-      "motivo": "alabanza sencilla",
-      "respuesta": "Gloria a Él. Qué lección la de san José: confiar aun sin entenderlo todo. Gracias por acompañarnos cada día.",
-      "por": "claude"
-    },
     "UgzN7lsiODRfxYAkjDd4AaABAg": {
       "tipo": "ignorar",
       "publicado": "2026-12-20T22:41:27+00:00",
@@ -63,6 +45,12 @@
       "motivo": "solo «Amén»",
       "respuesta": "",
       "por": "claude"
+    },
+    "UgwPpyrwhWOb0TqWKPR4AaABAg": {
+      "tipo": "pendiente",
+      "publicado": "2026-12-28T12:52:20+00:00",
+      "desde": "2026-12-28T14:33:13.905786+01:00",
+      "listo": "2026-12-28T16:37:20+00:00"
     }
   },
   "respondidos": [
