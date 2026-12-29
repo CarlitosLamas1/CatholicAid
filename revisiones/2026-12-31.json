@@ -2,26 +2,18 @@
   "fecha": "2026-12-31",
   "ok": true,
   "por": "revisor",
-  "generado": "2026-12-29T09:27:44+01:00",
-  "revisado": "2026-12-29T09:32:53+01:00",
+  "generado": "2026-12-29T09:58:10+01:00",
+  "revisado": "2026-12-29T10:32:36+01:00",
   "motivos": [],
-  "avisos": [
-    "La imagen de la escena 2 (el Bautista) lleva una firma pintada abajo a la derecha; se repinta."
-  ],
+  "avisos": [],
   "puntos": {
     "fidelidad": "✅ texto idéntico a texto_evangelio",
-    "voces": "✅ narrador y bautista correctos (no hablan Jesús)",
+    "voces": "✅ narrador y bautista correctos",
     "frase_clave": "✅ literal, 12 palabras, se entiende sola",
-    "reflexion": "✅ 32 palabras, cálida y fiel a la lectura",
-    "tecnica": "✅ 135,2 s, -13,9 LUFS",
-    "audio": "✅ más lento: fragmento 7 (2,5 s, 7,1 c/s, corto); más rápido: fragmento 2 (15,9 c/s)",
-    "imagenes": "⚠️ firma pintada en escena 2; resto coherente; subtítulos legibles en la hoja de fotogramas",
+    "reflexion": "✅ 29 palabras, cálida y fiel",
+    "tecnica": "✅ 149,9 s, -14,0 LUFS",
+    "audio": "✅ más lento: fragmento 7 (2,5 s, 7,3 c/s, corto); más rápido: fragmento 6 (13,8 c/s)",
+    "imagenes": "✅ escena 2 repintada sin firma; coherentes; subtítulos legibles",
     "metadatos": "✅ Juan 1,1-18, título de san Juan"
-  },
-  "repintar": [
-    {
-      "escena": 2,
-      "corregir": "Remove any signature, mark or lettering from the painting; John the Baptist by the Jordan, same look"
-    }
-  ]
+  }
 }
