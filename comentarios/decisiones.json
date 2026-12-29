@@ -1,20 +1,4 @@
 {
-  "UgyCOctvMf4HIfcpSzd4AaABAg": {
-    "tipo": "ignorar",
-    "motivo": "Solo emojis",
-    "decidido": "2026-12-15T09:32:16+01:00"
-  },
-  "UgwWZxnOJ0_q6-RIN-d4AaABAg": {
-    "tipo": "responder",
-    "motivo": "bendición para su familia, sin duelo ni crisis",
-    "respuesta": "Amén. Que el Señor bendiga y cuide a tu familia, y que su paz llene vuestro hogar. Gracias por estar aquí cada día.",
-    "decidido": "2026-12-15T18:32:30.801951+01:00"
-  },
-  "UgwZJ90uCI9lI19klyx4AaABAg": {
-    "tipo": "ignorar",
-    "motivo": "solo emoji",
-    "decidido": "2026-12-16T10:32:28+01:00"
-  },
   "UgwrlolQj1a-nXkz2bV4AaABAg": {
     "tipo": "responder",
     "motivo": "oración de gratitud, sin crisis",
@@ -57,5 +41,16 @@
     "tipo": "ignorar",
     "motivo": "Solo «Amén» con emojis",
     "decidido": "2026-12-24T10:32:51+01:00"
+  },
+  "Ugy3iYV-0Gbqgddd6Qp4AaABAg": {
+    "tipo": "ignorar",
+    "motivo": "solo «Amén»",
+    "decidido": "2026-12-28T10:33:12+01:00"
+  },
+  "UgwPpyrwhWOb0TqWKPR4AaABAg": {
+    "tipo": "responder",
+    "motivo": "Muestra de confianza en Jesús",
+    "respuesta": "Qué hermosa confianza. Que Jesús te sostenga siempre, como cuidó de la Sagrada Familia. Gracias por acompañarnos cada día 🙏",
+    "decidido": "2026-12-28T15:35:00+01:00"
   }
 }

@@ -160,5 +160,20 @@
     "miniatura": "ok",
     "subtitulos": "ok",
     "miniatura_shorts": "ok"
-  }
+  },
+  "comentario_canal": {
+    "id": "UgzKvWfiNHyu40q9XxV4AaABAg",
+    "texto": "🕊️ ¿Le abres hoy tu corazón para dejarte iluminar por su amor?\n\nTe leemos en los comentarios 👇 Y si te ha ayudado, compártelo con quien lo necesite hoy.\n\n📿 Hoy se rezan los misterios dolorosos: tienes el Santo Rosario completo en la lista «Santo Rosario» del canal.",
+    "fecha": "2026-12-29T07:32:51+01:00"
+  },
+  "instagram": {
+    "id": "17920527126571560",
+    "enlace": "https://www.instagram.com/reel/DhhcDMJtCqW/"
+  },
+  "facebook": {
+    "id": "1698798285072852",
+    "enlace": "https://www.facebook.com/reel/1698798285072852"
+  },
+  "instagram_historia": "18121560845115817",
+  "telegram_youtube": true
 }

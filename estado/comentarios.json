@@ -1,32 +1,5 @@
 {
   "vistos": {
-    "Ugz9iU22nkC53yLhAT54AaABAg": {
-      "tipo": "ignorar",
-      "publicado": "2026-12-18T09:38:12+00:00",
-      "desde": "2026-12-18T11:33:22.450619+01:00",
-      "listo": "2026-12-18T12:03:12+00:00",
-      "motivo": "solo «Amén» repetido y emojis",
-      "respuesta": "",
-      "por": "claude"
-    },
-    "UgzrFawWChwhNCNaUYZ4AaABAg": {
-      "tipo": "responder",
-      "publicado": "2026-12-18T14:25:22+00:00",
-      "desde": "2026-12-18T15:27:07.968018+01:00",
-      "listo": "2026-12-18T17:36:22+00:00",
-      "motivo": "alabanza sencilla",
-      "respuesta": "Amén. Que el Señor, que entra en nuestra historia como lo vimos hoy en su genealogía, te bendiga y te acompañe. 🙏",
-      "por": "claude"
-    },
-    "UgxAhTVTS-8etifFNxx4AaABAg": {
-      "tipo": "responder",
-      "publicado": "2026-12-18T14:25:20+00:00",
-      "desde": "2026-12-18T15:27:07.968018+01:00",
-      "listo": "2026-12-18T19:23:20+00:00",
-      "motivo": "alabanza sencilla",
-      "respuesta": "Gloria a Él. Qué lección la de san José: confiar aun sin entenderlo todo. Gracias por acompañarnos cada día.",
-      "por": "claude"
-    },
     "UgzN7lsiODRfxYAkjDd4AaABAg": {
       "tipo": "ignorar",
       "publicado": "2026-12-20T22:41:27+00:00",
@@ -63,6 +36,24 @@
       "motivo": "Solo «Amén» con emojis",
       "respuesta": "",
       "por": "claude"
+    },
+    "Ugy3iYV-0Gbqgddd6Qp4AaABAg": {
+      "tipo": "ignorar",
+      "publicado": "2026-12-28T08:25:09+00:00",
+      "desde": "2026-12-28T09:33:18.348637+01:00",
+      "listo": "2026-12-28T13:22:09+00:00",
+      "motivo": "solo «Amén»",
+      "respuesta": "",
+      "por": "claude"
+    },
+    "UgwPpyrwhWOb0TqWKPR4AaABAg": {
+      "tipo": "responder",
+      "publicado": "2026-12-28T12:52:20+00:00",
+      "desde": "2026-12-28T14:33:13.905786+01:00",
+      "listo": "2026-12-28T16:37:20+00:00",
+      "motivo": "Muestra de confianza en Jesús",
+      "respuesta": "Qué hermosa confianza. Que Jesús te sostenga siempre, como cuidó de la Sagrada Familia. Gracias por acompañarnos cada día 🙏",
+      "por": "claude"
     }
   },
   "respondidos": [
@@ -85,7 +76,8 @@
     "UgwWZxnOJ0_q6-RIN-d4AaABAg",
     "UgwrlolQj1a-nXkz2bV4AaABAg",
     "UgzrFawWChwhNCNaUYZ4AaABAg",
-    "UgxAhTVTS-8etifFNxx4AaABAg"
+    "UgxAhTVTS-8etifFNxx4AaABAg",
+    "UgwPpyrwhWOb0TqWKPR4AaABAg"
   ],
   "recientes": [
     "Gracias por estar ahí cada día. Que la Palabra de Jesús te acompañe y te bendiga.",
@@ -107,10 +99,11 @@
     "Amén. Que el Señor bendiga y cuide a tu familia, y que su paz llene vuestro hogar. Gracias por estar aquí cada día.",
     "Amén. Qué hermosa manera de empezar el día con el Salmo del Pastor. Que el Señor sea tu luz y tu refugio hoy y siempre.",
     "Amén. Que el Señor, que entra en nuestra historia como lo vimos hoy en su genealogía, te bendiga y te acompañe. 🙏",
-    "Gloria a Él. Qué lección la de san José: confiar aun sin entenderlo todo. Gracias por acompañarnos cada día."
+    "Gloria a Él. Qué lección la de san José: confiar aun sin entenderlo todo. Gracias por acompañarnos cada día.",
+    "Qué hermosa confianza. Que Jesús te sostenga siempre, como cuidó de la Sagrada Familia. Gracias por acompañarnos cada día 🙏"
   ],
-  "dia": "2026-12-28",
+  "dia": "2026-12-29",
   "hoy": 0,
-  "ultima": "2026-12-18T20:23:51.641167+01:00",
-  "proxima": "2026-12-18T23:22:51.641183+01:00"
+  "ultima": "2026-12-28T17:42:51.406884+01:00",
+  "proxima": "2026-12-28T20:49:51.406906+01:00"
 }

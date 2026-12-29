@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-30",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-28T10:22:54+01:00",
+  "revisado": "2026-12-28T10:33:02+01:00",
+  "motivos": [],
+  "avisos": [
+    "Sobre la frase de Ana aparece un instante el retrato de Jesús (imagen de biblioteca); detalle menor, igual que en el español."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a World English Bible (Lucas 2,36-40), «At that time,» como inicio",
+    "voces": "✅ todo narrador, sin diálogos",
+    "frase_clave": "✅ literal, del evangelista (la lectura no tiene palabras de Jesús); se entiende sola",
+    "reflexion": "✅ 27 palabras en inglés, cálida y correcta",
+    "tecnica": "✅ 74.3 s, -13.9 LUFS",
+    "audio": "✅ más lento: fragmento 4 («The Gospel of the Lord») 7,5 c/s (corto, normal); más rápido: fragmento 2 15,4 c/s",
+    "imagenes": "✅ devocionales y coherentes (hoja de fotogramas revisada; subtítulos legibles)",
+    "metadatos": "✅ Lucas 2,36-40, evangelista san Lucas"
+  }
+}
