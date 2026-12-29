@@ -140,12 +140,20 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "repintar": [
     {
       "escena": 2,
       "corregir": "Remove any signature, mark or lettering from the painting; John the Baptist by the Jordan, same look"
     }
   ],
-  "repintados": 1
+  "repintados": 1,
+  "youtube": {
+    "id": "UWMfj_immtY",
+    "url": "https://youtu.be/UWMfj_immtY",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-31T06:30:00Z"
+  }
 }
