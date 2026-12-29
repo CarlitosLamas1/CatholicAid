@@ -175,5 +175,10 @@
     "enlace": "https://www.facebook.com/reel/1698798285072852"
   },
   "instagram_historia": "18121560845115817",
-  "telegram_youtube": true
+  "telegram_youtube": true,
+  "tiktok": {
+    "publish_id": "v_pub_file~v2-1.7724632820206929942",
+    "estado": "PUBLISH_COMPLETE",
+    "privacidad": "SELF_ONLY"
+  }
 }
