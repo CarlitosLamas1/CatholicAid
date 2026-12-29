@@ -154,6 +154,18 @@
     "privacyStatus": "private",
     "selfDeclaredMadeForKids": false,
     "containsSyntheticMedia": true,
-    "publishAt": "2026-12-31T06:30:00Z"
+    "publishAt": "2026-12-31T06:30:00Z",
+    "lista": {
+      "id": "PLWY8mAGRSDI4",
+      "titulo": "Evangelio según san Juan",
+      "url": "https://www.youtube.com/playlist?list=PLWY8mAGRSDI4"
+    },
+    "lista_liturgica": {
+      "id": "PLUmVKwUmNnNY",
+      "titulo": "Evangelio del día · Navidad",
+      "url": "https://www.youtube.com/playlist?list=PLUmVKwUmNnNY"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
   }
 }
