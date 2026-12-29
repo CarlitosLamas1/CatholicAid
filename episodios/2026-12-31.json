@@ -139,5 +139,12 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "repintar": [
+    {
+      "escena": 2,
+      "corregir": "Remove any signature, mark or lettering from the painting; John the Baptist by the Jordan, same look"
+    }
+  ],
+  "repintados": 1
 }
