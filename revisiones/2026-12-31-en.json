@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-31",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-29T10:52:45+01:00",
+  "revisado": "2026-12-29T11:33:01+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a la versión revisada de Juan 1,1-18 (solo se añade la fórmula final).",
+    "voces": "✅ Narrador y Bautista (entre comillas) correctos.",
+    "frase_clave": "✅ Literal, 8 palabras, se entiende sola.",
+    "reflexion": "✅ Cálida, fiel a la doctrina, 30 palabras.",
+    "tecnica": "✅ 158.1 s, -14.1 LUFS.",
+    "audio": "✅ Velocidades 6,1–12,7 c/s; ningún fragmento anómalo.",
+    "imagenes": "✅ Imágenes del español del día (e1–e4) y de biblioteca; coherentes, devocionales; subtítulos legibles.",
+    "metadatos": "✅ Cita Juan 1,1-18 coherente con el evangelista; gancho 3.9 s; karaoke activo."
+  }
+}
