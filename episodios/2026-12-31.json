@@ -8,26 +8,27 @@
   "voces": "gemini",
   "peticiones_voz": 9,
   "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
-  "duracion_s": 135.2,
+  "duracion_s": 149.9,
   "imagenes": [
     "dias/2026-12-31_e1.jpg",
     "evangelistas/juan.jpg",
     "dias/2026-12-31_e1.jpg",
     "biblioteca/D10",
     "dias/2026-12-31_e2.jpg",
-    "biblioteca/D05",
-    "biblioteca/D03",
+    "biblioteca/D04",
     "dias/2026-12-31_e3.jpg",
-    "dias/2026-12-31_e4.jpg",
+    "biblioteca/D03",
     "biblioteca/D02",
+    "dias/2026-12-31_e4.jpg",
     "biblioteca/D09",
+    "biblioteca/D06",
     "evangelistas/juan.jpg",
     "biblioteca/R01",
     "evangelistas/juan.jpg"
   ],
   "frase_clave": "Y el Verbo se hizo carne y habitó en medio de nosotros",
-  "reflexion": "Dios no se ha quedado lejos, sino que ha querido compartir tu propia vida haciéndose uno de nosotros. ¿Le abres hoy el corazón para dejarte iluminar por su amor y su gracia?",
-  "lufs": -13.9,
+  "reflexion": "Dios no se ha quedado lejos: se ha hecho uno de nosotros para llenar tu vida de luz y de esperanza. ¿Le abres hoy la puerta de tu corazón?",
+  "lufs": -14.0,
   "gancho_segundos": 5.0,
   "subtitulos_karaoke": true,
   "miniatura": "miniatura.jpg",
@@ -35,22 +36,22 @@
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "A radiant, divine beam of light pierces through primeval darkness, gently illuminating the dawn of creation.",
+      "descripcion": "Divine celestial light pierces through deep cosmic darkness, casting brilliant, peaceful golden rays over the quiet waters.",
       "busqueda": "creation light",
       "personajes": []
     },
     {
       "numero": 2,
-      "descripcion": "John the Baptist stands by the sunlit banks of the Jordan river, raising his hand toward heaven with earnest devotion as he testifies to the coming light.",
-      "busqueda": "john the baptist",
+      "descripcion": "John the Baptist stands in the luminous desert by the Jordan River, pointing toward heaven with earnest devotion and humble hope.",
+      "busqueda": "John the Baptist",
       "personajes": [
         "bautista"
       ]
     },
     {
       "numero": 3,
-      "descripcion": "The Virgin Mary cradles the newborn Infant Jesus in the soft warmth of the manger, looking upon Him with profound tenderness and adoration.",
-      "busqueda": "nativity",
+      "descripcion": "The Virgin Mary tenderly cradles the newborn baby Jesus, gazing upon Him with immense love amidst a soft, holy golden glow.",
+      "busqueda": "Nativity",
       "personajes": [
         "jesus",
         "maria"
@@ -58,8 +59,8 @@
     },
     {
       "numero": 4,
-      "descripcion": "John the Baptist joyfully points towards Jesus, who approaches surrounded by gentle morning light with a serene and loving presence.",
-      "busqueda": "john points christ",
+      "descripcion": "John the Baptist joyfully proclaims and gestures toward Jesus, who approaches in gentle majesty full of divine grace and truth.",
+      "busqueda": "behold the lamb",
       "personajes": [
         "bautista",
         "jesus"
@@ -78,57 +79,57 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 9.32,
+      "inicio": 10.0,
       "texto": "En el principio era el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios. Él estaba en el principio en Dios. Por él fueron hechas todas las cosas; y sin él no se ha hecho cosa alguna de cuantas han sido hechas: en él estaba la vida, y la vida era la luz de los hombres; y esta luz resplandece en medio de las tinieblas, y las tinieblas no la han recibido."
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 33.82,
-      "texto": "Hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fue hecho por él, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, les dio poder de llegar a ser hijos de Dios; los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios."
+      "inicio": 39.1,
+      "texto": "Hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 75.49,
-      "texto": "Y el Verbo se hizo carne y habitó en medio de nosotros; y nosotros hemos visto su gloria, gloria cual la del Unigénito del Padre, lleno de gracia y de verdad."
+      "inicio": 55.32,
+      "texto": "El Verbo era la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fue hecho por él, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, les dio poder de llegar a ser hijos de Dios; los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios. Y el Verbo se hizo carne y habitó en medio de nosotros; y nosotros hemos visto su gloria, gloria cual la del Unigénito del Padre, lleno de gracia y de verdad."
     },
     {
       "personaje": "narrador",
       "escena": 4,
-      "inicio": 85.8,
+      "inicio": 99.88,
       "texto": "De él da testimonio Juan, y clama, diciendo:"
     },
     {
       "personaje": "bautista",
       "escena": 4,
-      "inicio": 89.01,
+      "inicio": 104.1,
       "texto": "“He aquí aquel de quien yo os decía: ‘El que ha de venir después de mí, ha sido preferido a mí; por cuanto era antes que yo’ ”."
     },
     {
       "personaje": "narrador",
       "escena": 4,
-      "inicio": 99.6,
+      "inicio": 114.32,
       "texto": "De su plenitud hemos participado todos nosotros, y recibido una gracia por otra gracia. Porque la Ley fue dada por Moisés; mas la gracia y la verdad vinieron por Jesucristo. A Dios nadie le ha visto jamás: el Hijo unigénito, que está en el seno del Padre, es quien le ha hecho conocer."
     },
     {
       "personaje": "narrador",
       "escena": 4,
-      "inicio": 118.79,
+      "inicio": 134.99,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 4,
-      "inicio": 121.31,
-      "texto": "Dios no se ha quedado lejos, sino que ha querido compartir tu propia vida haciéndose uno de nosotros. ¿Le abres hoy el corazón para dejarte iluminar por su amor y su gracia?",
+      "inicio": 137.45,
+      "texto": "Dios no se ha quedado lejos: se ha hecho uno de nosotros para llenar tu vida de luz y de esperanza. ¿Le abres hoy la puerta de tu corazón?",
       "reflexion": true
     }
   ],
-  "generado": "2026-12-29T09:27:44+01:00",
+  "generado": "2026-12-29T09:58:10+01:00",
   "estilo_imagenes": "oleo",
   "reparto_visual": [],
-  "run": "52477973905",
+  "run": "52482571443",
   "modelos_voz": [
     "gemini-2.5-flash-preview-tts"
   ],
@@ -139,7 +140,7 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "repintar": [
     {
       "escena": 2,
