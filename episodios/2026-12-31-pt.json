@@ -144,5 +144,13 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente"
+  "revision": "ok",
+  "youtube": {
+    "id": "EIsb-LLrh_4",
+    "url": "https://youtu.be/EIsb-LLrh_4",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-31T06:30:00Z"
+  }
 }
