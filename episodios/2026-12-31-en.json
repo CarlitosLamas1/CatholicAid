@@ -1,0 +1,148 @@
+{
+  "fecha": "2026-12-31",
+  "modo": "diario",
+  "cita": "John 1:1-18",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/31.html",
+  "texto_fuente": "World English Bible, Catholic Edition (public domain), original text",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 158.1,
+  "imagenes": [
+    "dias/2026-12-31_e1.jpg",
+    "evangelistas/juan.jpg",
+    "dias/2026-12-31_e1.jpg",
+    "biblioteca/D10",
+    "dias/2026-12-31_e2.jpg",
+    "biblioteca/D01",
+    "dias/2026-12-31_e3.jpg",
+    "biblioteca/D03",
+    "biblioteca/D09",
+    "dias/2026-12-31_e4.jpg",
+    "biblioteca/D05",
+    "biblioteca/D08",
+    "evangelistas/juan.jpg",
+    "biblioteca/R01",
+    "evangelistas/juan.jpg"
+  ],
+  "frase_clave": "The Word became flesh and lived among us.",
+  "reflexion": "God has not stayed far away; He became one of us to fill your life with light and hope. Will you open the door of your heart to Him today?",
+  "lufs": -14.1,
+  "gancho_segundos": 3.9,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-31-en.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Divine celestial light pierces through deep cosmic darkness, casting brilliant, peaceful golden rays over the quiet waters.",
+      "busqueda": "creation divine light",
+      "personajes": []
+    },
+    {
+      "numero": 2,
+      "descripcion": "John the Baptist stands in the luminous desert by the Jordan River, pointing toward heaven with earnest devotion and humble hope.",
+      "busqueda": "John the Baptist",
+      "personajes": [
+        "bautista"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The Virgin Mary tenderly cradles the newborn baby Jesus, gazing upon Him with immense love amidst a soft, holy golden glow.",
+      "busqueda": "nativity virgin child",
+      "personajes": [
+        "maria",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "John the Baptist joyfully proclaims and gestures toward Jesus, who approaches in gentle majesty full of divine grace and truth.",
+      "busqueda": "John points Jesus",
+      "personajes": [
+        "bautista",
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "A reading from the holy Gospel according to John.",
+  "texto_evangelio": "In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made through him. Without him, nothing was made that has been made. In him was life, and the life was the light of men. The light shines in the darkness, and the darkness hasn’t overcome it. There came a man sent from God, whose name was John. The same came as a witness, that he might testify about the light, that all might believe through him. He was not the light, but was sent that he might testify about the light. The true light that enlightens everyone was coming into the world. He was in the world, and the world was made through him, and the world didn’t recognize him. He came to his own, and those who were his own didn’t receive him. But as many as received him, to them he gave the right to become God’s children, to those who believe in his name: who were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth. John testified about him. He cried out, saying, “This was he of whom I said, ‘He who comes after me has surpassed me, for he was before me.’” From his fullness we all received grace upon grace. For the law was given through Moses. Grace and truth were realized through Jesus Christ. No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 4.5,
+      "texto": "A reading from the holy Gospel according to John."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 8.9,
+      "texto": "In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made through him. Without him, nothing was made that has been made. In him was life, and the life was the light of men. The light shines in the darkness, and the darkness hasn’t overcome it."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 38.38,
+      "texto": "There came a man sent from God, whose name was John. The same came as a witness, that he might testify about the light, that all might believe through him. He was not the light, but was sent that he might testify about the light."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 57.68,
+      "texto": "The true light that enlightens everyone was coming into the world. He was in the world, and the world was made through him, and the world didn’t recognize him. He came to his own, and those who were his own didn’t receive him. But as many as received him, to them he gave the right to become God’s children, to those who believe in his name: who were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 102.57,
+      "texto": "John testified about him. He cried out, saying,"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 4,
+      "inicio": 107.14,
+      "texto": "“This was he of whom I said, ‘He who comes after me has surpassed me, for he was before me.’”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 116.15,
+      "texto": "From his fullness we all received grace upon grace. For the law was given through Moses. Grace and truth were realized through Jesus Christ. No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 137.88,
+      "texto": "The Gospel of the Lord."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 141.23,
+      "texto": "God has not stayed far away; He became one of us to fill your life with light and hope. Will you open the door of your heart to Him today?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-29T10:52:45+01:00",
+  "run": "52492075007",
+  "idioma": "en",
+  "libro": "Juan",
+  "cita_es": "Juan 1, 1-18",
+  "frase_es": "Y el Verbo se hizo carne y habitó en medio de nosotros",
+  "reflexion_es": "Dios no se ha quedado lejos: se ha hecho uno de nosotros para llenar tu vida de luz y de esperanza. ¿Le abres hoy la puerta de tu corazón?",
+  "copiado_de": "2026-12-29T09:58:10+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
