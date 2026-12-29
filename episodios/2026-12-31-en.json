@@ -162,7 +162,8 @@
       "titulo": "Daily Gospel · Christmas",
       "url": "https://www.youtube.com/playlist?list=PLU6DBdUyyM-g"
     },
-    "miniatura": "error 403: { \"error\": { \"code\": 403, \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\", \"errors\": [ { \"message\": \"The thumbnail can't be set for the s",
-    "subtitulos": "ok"
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
   }
 }
