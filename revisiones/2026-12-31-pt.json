@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-31",
+  "idioma": "pt",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-29T10:50:41+01:00",
+  "revisado": "2026-12-29T11:33:01+01:00",
+  "motivos": [],
+  "avisos": [
+    "En el fotograma de los 105 s del vídeo en portugués la pantalla sale negra (mientras se lee «João dá testemunho dele e clama»); puede ser una transición, pero conviene mirarlo."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a la versión revisada de Juan 1,1-18 (solo se añade la fórmula final).",
+    "voces": "✅ Narrador y Bautista (entre comillas) correctos.",
+    "frase_clave": "✅ Literal, 10 palabras, se entiende sola.",
+    "reflexion": "✅ Cálida, fiel a la doctrina, 25 palabras.",
+    "tecnica": "✅ 163.8 s, -14.0 LUFS.",
+    "audio": "✅ Velocidades 6,1–12,7 c/s; ningún fragmento anómalo.",
+    "imagenes": "⚠️ Imágenes correctas, pero en el fotograma de 105 s la pantalla está negra (posible transición o imagen que falta).",
+    "metadatos": "✅ Cita Juan 1,1-18 coherente con el evangelista; gancho 4.5 s; karaoke activo."
+  }
+}
