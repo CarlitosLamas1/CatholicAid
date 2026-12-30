@@ -1,0 +1,22 @@
+{
+  "fecha": "2027-01-01",
+  "idioma": "en",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-30T09:55:43+01:00",
+  "revisado": "2026-12-30T10:32:41+01:00",
+  "motivos": [],
+  "avisos": [
+    "La sincronía de subtítulos del narrador no se pudo comprobar al oído (se regrabó por bordes); si el sistema lo rehace solo, es normal."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio (Lucas 2, 16-21, WEB)",
+    "voces": "✅ todo narrador; no hay palabras de Jesús ni de otros personajes",
+    "frase_clave": "✅ literal, mismo pasaje que el español, se entiende sola",
+    "reflexion": "✅ 29 palabras, cálida y fiel a la lectura",
+    "tecnica": "✅ 71.1 s; -14.2 LUFS",
+    "audio": "✅ más lento: «The Gospel of the Lord.» 7,1 car/s (fragmento corto, normal); sin valores anómalos",
+    "imagenes": "✅ reutilizadas del español, devocionales y coherentes; los fotogramas se leen bien",
+    "metadatos": "✅ fecha, cita y título de Lucas coherentes"
+  }
+}
