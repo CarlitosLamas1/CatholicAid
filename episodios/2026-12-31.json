@@ -1,0 +1,172 @@
+{
+  "fecha": "2026-12-31",
+  "modo": "diario",
+  "cita": "Juan 1, 1-18",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/31.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+  "duracion_s": 149.9,
+  "imagenes": [
+    "dias/2026-12-31_e1.jpg",
+    "evangelistas/juan.jpg",
+    "dias/2026-12-31_e1.jpg",
+    "biblioteca/D10",
+    "dias/2026-12-31_e2.jpg",
+    "biblioteca/D04",
+    "dias/2026-12-31_e3.jpg",
+    "biblioteca/D03",
+    "biblioteca/D02",
+    "dias/2026-12-31_e4.jpg",
+    "biblioteca/D09",
+    "biblioteca/D06",
+    "evangelistas/juan.jpg",
+    "biblioteca/R01",
+    "evangelistas/juan.jpg"
+  ],
+  "frase_clave": "Y el Verbo se hizo carne y habitó en medio de nosotros",
+  "reflexion": "Dios no se ha quedado lejos: se ha hecho uno de nosotros para llenar tu vida de luz y de esperanza. ¿Le abres hoy la puerta de tu corazón?",
+  "lufs": -14.0,
+  "gancho_segundos": 5.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2026-12-31.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "Divine celestial light pierces through deep cosmic darkness, casting brilliant, peaceful golden rays over the quiet waters.",
+      "busqueda": "creation light",
+      "personajes": []
+    },
+    {
+      "numero": 2,
+      "descripcion": "John the Baptist stands in the luminous desert by the Jordan River, pointing toward heaven with earnest devotion and humble hope.",
+      "busqueda": "John the Baptist",
+      "personajes": [
+        "bautista"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The Virgin Mary tenderly cradles the newborn baby Jesus, gazing upon Him with immense love amidst a soft, holy golden glow.",
+      "busqueda": "Nativity",
+      "personajes": [
+        "jesus",
+        "maria"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "John the Baptist joyfully proclaims and gestures toward Jesus, who approaches in gentle majesty full of divine grace and truth.",
+      "busqueda": "behold the lamb",
+      "personajes": [
+        "bautista",
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "Comienzo del santo evangelio según san Juan.",
+  "texto_evangelio": "En el principio era el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios. Él estaba en el principio en Dios. Por él fueron hechas todas las cosas; y sin él no se ha hecho cosa alguna de cuantas han sido hechas: en él estaba la vida, y la vida era la luz de los hombres; y esta luz resplandece en medio de las tinieblas, y las tinieblas no la han recibido. Hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fue hecho por él, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, les dio poder de llegar a ser hijos de Dios; los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios. Y el Verbo se hizo carne y habitó en medio de nosotros; y nosotros hemos visto su gloria, gloria cual la del Unigénito del Padre, lleno de gracia y de verdad. De él da testimonio Juan, y clama, diciendo: “He aquí aquel de quien yo os decía: ‘El que ha de venir después de mí, ha sido preferido a mí; por cuanto era antes que yo’ ”. De su plenitud hemos participado todos nosotros, y recibido una gracia por otra gracia. Porque la Ley fue dada por Moisés; mas la gracia y la verdad vinieron por Jesucristo. A Dios nadie le ha visto jamás: el Hijo unigénito, que está en el seno del Padre, es quien le ha hecho conocer.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.6,
+      "texto": "Comienzo del santo evangelio según san Juan."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.0,
+      "texto": "En el principio era el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios. Él estaba en el principio en Dios. Por él fueron hechas todas las cosas; y sin él no se ha hecho cosa alguna de cuantas han sido hechas: en él estaba la vida, y la vida era la luz de los hombres; y esta luz resplandece en medio de las tinieblas, y las tinieblas no la han recibido."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 39.1,
+      "texto": "Hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 55.32,
+      "texto": "El Verbo era la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fue hecho por él, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, les dio poder de llegar a ser hijos de Dios; los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios. Y el Verbo se hizo carne y habitó en medio de nosotros; y nosotros hemos visto su gloria, gloria cual la del Unigénito del Padre, lleno de gracia y de verdad."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 99.88,
+      "texto": "De él da testimonio Juan, y clama, diciendo:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 4,
+      "inicio": 104.1,
+      "texto": "“He aquí aquel de quien yo os decía: ‘El que ha de venir después de mí, ha sido preferido a mí; por cuanto era antes que yo’ ”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 114.32,
+      "texto": "De su plenitud hemos participado todos nosotros, y recibido una gracia por otra gracia. Porque la Ley fue dada por Moisés; mas la gracia y la verdad vinieron por Jesucristo. A Dios nadie le ha visto jamás: el Hijo unigénito, que está en el seno del Padre, es quien le ha hecho conocer."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 134.99,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 137.45,
+      "texto": "Dios no se ha quedado lejos: se ha hecho uno de nosotros para llenar tu vida de luz y de esperanza. ¿Le abres hoy la puerta de tu corazón?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-29T09:58:10+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [],
+  "run": "52482571443",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "repintar": [
+    {
+      "escena": 2,
+      "corregir": "Remove any signature, mark or lettering from the painting; John the Baptist by the Jordan, same look"
+    }
+  ],
+  "repintados": 1,
+  "youtube": {
+    "id": "UWMfj_immtY",
+    "url": "https://youtu.be/UWMfj_immtY",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2026-12-31T06:30:00Z",
+    "lista": {
+      "id": "PLWY8mAGRSDI4",
+      "titulo": "Evangelio según san Juan",
+      "url": "https://www.youtube.com/playlist?list=PLWY8mAGRSDI4"
+    },
+    "lista_liturgica": {
+      "id": "PLUmVKwUmNnNY",
+      "titulo": "Evangelio del día · Navidad",
+      "url": "https://www.youtube.com/playlist?list=PLUmVKwUmNnNY"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}
