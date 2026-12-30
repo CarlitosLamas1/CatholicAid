@@ -133,6 +133,14 @@
     ],
     "ok": false
   },
-  "revision": "pendiente",
-  "rehechos": 1
+  "revision": "ok",
+  "rehechos": 1,
+  "youtube": {
+    "id": "aoLL9UAjjFE",
+    "url": "https://youtu.be/aoLL9UAjjFE",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2027-01-01T06:30:00Z"
+  }
 }
