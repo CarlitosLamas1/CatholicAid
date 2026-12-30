@@ -114,21 +114,14 @@
       "reflexion": true
     }
   ],
-  "generado": "2026-12-30T09:55:43+01:00",
-  "run": "52712678352",
+  "generado": "2026-12-30T10:40:27+01:00",
+  "run": "52722060701",
   "idioma": "en",
   "libro": "Lucas",
   "cita_es": "Lucas 2, 16-21",
   "frase_es": "María, por su parte, conservaba todas estas cosas, meditándolas en su corazón.",
   "reflexion_es": "Aprende de María a guardar silencio y meditar en tu corazón lo que Dios hace en tu vida. ¿Le dejas espacio al Señor hoy para hablarte?",
   "copiado_de": "2026-12-30T09:27:33+01:00",
-  "cupo_agotado": [
-    "gemini-3.7-flash",
-    "gemini-3.8-flash"
-  ],
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview"
-  ],
   "sincronia": {
     "frases_oidas": 7,
     "frases_por_pausas": [],
@@ -140,6 +133,6 @@
     ],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
