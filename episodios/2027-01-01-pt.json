@@ -1,0 +1,136 @@
+{
+  "fecha": "2027-01-01",
+  "modo": "diario",
+  "cita": "Lucas 2,16-21",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2027/01/01.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 69.2,
+  "imagenes": [
+    "dias/2027-01-01_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2027-01-01_e1.jpg",
+    "biblioteca/D07",
+    "dias/2027-01-01_e2.jpg",
+    "dias/2027-01-01_e3.jpg",
+    "dias/2027-01-01_e4.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R02",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "Maria, porém, guardava todas estas coisas, meditando-as no seu coração.",
+  "reflexion": "Aprenda com Maria a guardar silêncio e meditar em seu coração o que Deus faz em sua vida. Você deixa espaço para o Senhor lhe falar hoje?",
+  "lufs": -14.2,
+  "gancho_segundos": 4.8,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2027-01-01-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "In a rustic, warm stable bathed in gentle candlelight, humble shepherds kneel reverently around the newborn baby Jesus in the manger, as Mary and Joseph watch over him lovingly.",
+      "busqueda": "shepherds baby manger",
+      "personajes": [
+        "jesus",
+        "maria",
+        "multitud"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Mary sits quietly beside the peacefully sleeping infant Jesus, her hands gently folded over her heart with a tender expression of prayerful contemplation.",
+      "busqueda": "Mary praying baby",
+      "personajes": [
+        "maria",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Under a vast starry sky over the Judean hills, joyful shepherds walk together, raising their hands toward heaven in heartfelt gratitude and praise.",
+      "busqueda": "shepherds praising sky",
+      "personajes": [
+        "multitud"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "In a warm temple setting, an elderly priest reverently holds the infant Jesus, while Mary and Joseph stand close by with devotion and reverence.",
+      "busqueda": "infant Jesus temple",
+      "personajes": [
+        "jesus",
+        "maria",
+        "hombre"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas.",
+  "texto_evangelio": "Naquele tempo, foram às pressas e encontraram Maria, José e o menino deitado na manjedoura. Ao vê-lo, contaram o que lhes tinha sido dito a respeito deste menino. E todos os que ouviram ficaram admirados com o que os pastores diziam. Maria, porém, guardava todas estas coisas, meditando-as no seu coração. Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham ouvido e visto, conforme lhes tinha sido dito. Completados os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como o anjo o tinha chamado antes de ser concebido no ventre.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.4,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.59,
+      "texto": "Naquele tempo, foram às pressas e encontraram Maria, José e o menino deitado na manjedoura. Ao vê-lo, contaram o que lhes tinha sido dito a respeito deste menino. E todos os que ouviram ficaram admirados com o que os pastores diziam."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 28.17,
+      "texto": "Maria, porém, guardava todas estas coisas, meditando-as no seu coração."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 34.02,
+      "texto": "Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham ouvido e visto, conforme lhes tinha sido dito."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 42.62,
+      "texto": "Completados os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como o anjo o tinha chamado antes de ser concebido no ventre."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 52.73,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 55.64,
+      "texto": "Aprenda com Maria a guardar silêncio e meditar em seu coração o que Deus faz em sua vida. Você deixa espaço para o Senhor lhe falar hoje?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-30T09:51:11+01:00",
+  "run": "52712681815",
+  "idioma": "pt",
+  "libro": "Lucas",
+  "cita_es": "Lucas 2, 16-21",
+  "frase_es": "María, por su parte, conservaba todas estas cosas, meditándolas en su corazón.",
+  "reflexion_es": "Aprende de María a guardar silencio y meditar en tu corazón lo que Dios hace en tu vida. ¿Le dejas espacio al Señor hoy para hablarte?",
+  "copiado_de": "2026-12-30T09:27:33+01:00",
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
