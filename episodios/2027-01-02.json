@@ -224,6 +224,14 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
-  "rehechos": 1
+  "revision": "ok",
+  "rehechos": 1,
+  "youtube": {
+    "id": "JlpGuY6OfBo",
+    "url": "https://youtu.be/JlpGuY6OfBo",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2027-01-02T06:30:00Z"
+  }
 }
