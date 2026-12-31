@@ -1,0 +1,22 @@
+{
+  "fecha": "2027-01-02",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-31T09:47:11+01:00",
+  "revisado": "2026-12-31T10:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "Mientras suena «Le dijeron:» sale una imagen de biblioteca de Jesús rezando, aunque en esta lectura Jesús no aparece (aprobada de biblioteca, no impide publicar).",
+    "El registro marca sincronia.ok = false (un corte del narrador sin poder escucharse, ya regrabado por bordes): publicar.py puede rehacerlo una vez por su cuenta."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio (comprobado con script); cita Juan 1, 19-28 coincide con citas.json",
+    "voces": "✅ Bautista y fariseos correctos; sin Jesús en la lectura; todas las claves existen",
+    "frase_clave": "✅ «Enderezad el camino del Señor» (5 palabras), literal, dicha por el Bautista (no hay palabras de Jesús)",
+    "reflexion": "✅ 25 palabras, cálida y doctrinalmente correcta",
+    "tecnica": "✅ 108 s, -13,9 LUFS",
+    "audio": "✅ más lento 3,6 car/s (“No”., 1,4 s, normal); más rápido 17,6 car/s; ningún anómalo",
+    "imagenes": "✅ e1–e3 acuarela coherentes (Bautista y fariseos con mismo aspecto); hoja de fotogramas legible",
+    "metadatos": "✅ fecha, cita y título (san Juan) coherentes"
+  }
+}
