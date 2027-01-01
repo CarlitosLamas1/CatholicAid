@@ -144,5 +144,21 @@
     ],
     "ok": false
   },
-  "revision": "pendiente"
+  "revision": "rechazada",
+  "repintar": [
+    {
+      "escena": 1,
+      "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): El Verbo (prólogo) se representa con Jesús en la imagen e1: adecuado al texto."
+    },
+    {
+      "escena": 2,
+      "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): Las imágenes pintadas e2 y e3 parecen llevar una firma o garabato muy pequeño abajo a la derecha; es casi imperceptible, no se pide repintar."
+    },
+    {
+      "escena": 3,
+      "corregir": "Fix the problem the reviewer found in the previous version (in Spanish): Las imágenes pintadas e2 y e3 parecen llevar una firma o garabato muy pequeño abajo a la derecha; es casi imperceptible, no se pide repintar."
+    }
+  ],
+  "repintados": 1,
+  "rehechos": 1
 }
