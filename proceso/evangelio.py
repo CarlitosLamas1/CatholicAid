@@ -241,7 +241,15 @@ def obtener_evangelio(fecha):
                    if re.match(r"(Lectura|Comienzo|Conclusión|Final) del santo evangelio", p, re.I)), "")
     cita = next((p for p in parrafos
                  if len(p) < 60 and re.match(r"^[1-3]?\s?[A-ZÁÉÍÓÚ][a-záéíóú]+\s+\d+\s*,", p)), "")
-    cuerpo = [p for p in parrafos if p not in (titulo, cita)]
+    original = titulo
+    if not cita and titulo:
+        # 01/01/2027: en enero Vatican News pone la cita en la misma línea del título
+        # («Lectura del santo evangelio según san Juan 1, 1-18»): se separan.
+        m = re.search(r"\b(?:san|santo)\s+((?:[1-3]\s?)?[A-ZÁÉÍÓÚ][a-záéíóú]+)\s+(\d+\s*,.*)$", titulo)
+        if m:
+            cita = f"{m.group(1)} {m.group(2).strip().rstrip('.')}"
+            titulo = titulo[:m.end(1)]
+    cuerpo = [p for p in parrafos if p not in (original, cita)]
     if not cuerpo or not cita:
         raise RuntimeError(f"Formato inesperado en {url}: {parrafos[:3]}")
     titulo = (titulo or "Lectura del santo evangelio").rstrip(". ")
