@@ -8,27 +8,27 @@
   "voces": "gemini",
   "peticiones_voz": 9,
   "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
-  "duracion_s": 170.0,
+  "duracion_s": 166.6,
   "imagenes": [
     "dias/2027-01-03_e1.jpg",
     "evangelistas/juan.jpg",
     "dias/2027-01-03_e1.jpg",
     "biblioteca/D10",
-    "biblioteca/D07",
+    "biblioteca/D02",
     "dias/2027-01-03_e2.jpg",
-    "biblioteca/D03",
+    "biblioteca/D05",
     "biblioteca/D01",
-    "biblioteca/D08",
+    "biblioteca/D03",
     "dias/2027-01-03_e3.jpg",
     "dias/2027-01-03_e4.jpg",
-    "biblioteca/D04",
-    "biblioteca/D09",
+    "biblioteca/D08",
+    "biblioteca/D07",
     "evangelistas/juan.jpg",
     "biblioteca/R04",
     "evangelistas/juan.jpg"
   ],
   "frase_clave": "Y el Verbo se hizo carne y habitó en medio de nosotros",
-  "reflexion": "Dios no se ha quedado lejos: se ha hecho hombre para caminar a tu lado y llenarte de su luz y de su paz. ¿Le abres hoy las puertas de tu corazón?",
+  "reflexion": "Dios no se ha quedado lejos, sino que ha querido compartir tu vida haciéndose uno de nosotros. ¿Le abres hoy tu corazón para acoger su presencia y su paz?",
   "lufs": -14.0,
   "gancho_segundos": 5.0,
   "subtitulos_karaoke": true,
@@ -37,22 +37,22 @@
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "Divine golden rays break through deep cosmic darkness, filling the universe with primeval and transcendent warmth.",
-      "busqueda": "creation light",
+      "descripcion": "A radiant and celestial beam of divine light shines through the deep darkness over the peaceful dawn of creation.",
+      "busqueda": "creation divine light",
       "personajes": []
     },
     {
       "numero": 2,
-      "descripcion": "John the Baptist stands by the sunlit banks of the Jordan river, looking upward with ardent devotion as he witnesses to the coming light.",
-      "busqueda": "John the Baptist",
+      "descripcion": "John the Baptist stands in the Judean desert with raised hands, witnessing faithfully to the heavenly light with a look of deep devotion.",
+      "busqueda": "John Baptist wilderness",
       "personajes": [
         "bautista"
       ]
     },
     {
       "numero": 3,
-      "descripcion": "The Virgin Mary tenderly embraces the newborn infant Jesus in an intimate, softly lit sanctuary overflowing with heavenly grace.",
-      "busqueda": "Nativity Mary Child",
+      "descripcion": "The Virgin Mary lovingly cradles the infant Jesus in the quiet warmth of Bethlehem, surrounded by a soft, sacred glow.",
+      "busqueda": "nativity Christ child",
       "personajes": [
         "maria",
         "jesus"
@@ -60,9 +60,10 @@
     },
     {
       "numero": 4,
-      "descripcion": "Jesus Christ stands serenely with an expression of infinite love, gently raising His hand in blessing as divine radiance surrounds Him.",
-      "busqueda": "Christ blessing",
+      "descripcion": "John the Baptist joyfully points with reverence toward Jesus walking along the riverbank under luminous morning skies.",
+      "busqueda": "Baptist points Christ",
       "personajes": [
+        "bautista",
         "jesus"
       ]
     }
@@ -79,72 +80,68 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 10.6,
+      "inicio": 9.67,
       "texto": "En el principio era el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios. Él estaba en el principio en Dios. Por él fueron hechas todas las cosas; y sin él no se ha hecho cosa alguna de cuantas han sido hechas: en él estaba la vida, y la vida era la luz de los hombres; y esta luz resplandece en medio de las tinieblas, y las tinieblas no la han recibido."
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 46.68,
+      "inicio": 41.88,
       "texto": "Hubo un hombre enviado por Dios, que se llamaba Juan. Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: no era él la luz, sino quien debía dar testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fue hecho por él, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, les dio poder de llegar a ser hijos de Dios; los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 96.88,
+      "inicio": 93.21,
       "texto": "Y el Verbo se hizo carne y habitó en medio de nosotros; y nosotros hemos visto su gloria, gloria cual la del Unigénito del Padre, lleno de gracia y de verdad."
     },
     {
       "personaje": "narrador",
       "escena": 4,
-      "inicio": 111.02,
+      "inicio": 106.95,
       "texto": "De él da testimonio Juan, y clama, diciendo:"
     },
     {
       "personaje": "bautista",
       "escena": 4,
-      "inicio": 115.01,
+      "inicio": 110.55,
       "texto": "“He aquí aquel de quien yo os decía: ‘El que ha de venir después de mí, ha sido preferido a mí; por cuanto era antes que yo’ ”."
     },
     {
       "personaje": "narrador",
       "escena": 4,
-      "inicio": 126.73,
+      "inicio": 122.51,
       "texto": "De su plenitud hemos participado todos nosotros, y recibido una gracia por otra gracia. Porque la Ley fue dada por Moisés; mas la gracia y la verdad vinieron por Jesucristo. A Dios nadie le ha visto jamás: el Hijo unigénito, que está en el seno del Padre, es quien le ha hecho conocer."
     },
     {
       "personaje": "narrador",
       "escena": 4,
-      "inicio": 151.84,
+      "inicio": 149.39,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 4,
-      "inicio": 154.61,
-      "texto": "Dios no se ha quedado lejos: se ha hecho hombre para caminar a tu lado y llenarte de su luz y de su paz. ¿Le abres hoy las puertas de tu corazón?",
+      "inicio": 151.85,
+      "texto": "Dios no se ha quedado lejos, sino que ha querido compartir tu vida haciéndose uno de nosotros. ¿Le abres hoy tu corazón para acoger su presencia y su paz?",
       "reflexion": true
     }
   ],
-  "generado": "2027-01-01T23:00:30+01:00",
+  "generado": "2027-01-01T23:57:04+01:00",
   "estilo_imagenes": "oleo",
   "reparto_visual": [],
-  "run": "53202840829",
+  "run": "53209954656",
   "modelos_voz": [
     "gemini-2.5-flash-preview-tts"
   ],
   "sincronia": {
     "frases_oidas": 9,
     "frases_por_pausas": [],
-    "cortes_sin_oir": [
-      "narrador"
-    ],
-    "regrabados_por_bordes": [
-      "narrador"
-    ],
-    "ok": false
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "repintar": [
     {
       "escena": 1,
@@ -160,5 +157,11 @@
     }
   ],
   "repintados": 1,
-  "rehechos": 1
+  "rehechos": 1,
+  "cupo_agotado": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "reserva_pago": [
+    "gemini-2.5-flash-preview-tts"
+  ]
 }
