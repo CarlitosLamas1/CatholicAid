@@ -1,0 +1,180 @@
+{
+  "fecha": "2027-01-01",
+  "modo": "diario",
+  "cita": "Lucas 2, 16-21",
+  "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2027/01/01.html",
+  "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 7,
+  "musica": "Frederic_Chopin_-_nocturne_no._2_in_e_flat_major,_op._62.ogg",
+  "duracion_s": 66.4,
+  "imagenes": [
+    "dias/2027-01-01_e1.jpg",
+    "evangelistas/lucas.jpg",
+    "dias/2027-01-01_e1.jpg",
+    "dias/2027-01-01_e2.jpg",
+    "dias/2027-01-01_e3.jpg",
+    "dias/2027-01-01_e4.jpg",
+    "evangelistas/lucas.jpg",
+    "biblioteca/R02",
+    "evangelistas/lucas.jpg"
+  ],
+  "frase_clave": "María, por su parte, conservaba todas estas cosas, meditándolas en su corazón.",
+  "reflexion": "Aprende de María a guardar silencio y meditar en tu corazón lo que Dios hace en tu vida. ¿Le dejas espacio al Señor hoy para hablarte?",
+  "lufs": -13.9,
+  "gancho_segundos": 5.0,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2027-01-01.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "In a rustic, warm stable bathed in gentle candlelight, humble shepherds kneel reverently around the newborn baby Jesus in the manger, as Mary and Joseph watch over him lovingly.",
+      "busqueda": "adoration shepherds",
+      "personajes": [
+        "maria",
+        "jesus",
+        "hombre"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Mary sits quietly beside the peacefully sleeping infant Jesus, her hands gently folded over her heart with a tender expression of prayerful contemplation.",
+      "busqueda": "Mary meditating",
+      "personajes": [
+        "maria",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "Under a vast starry sky over the Judean hills, joyful shepherds walk together, raising their hands toward heaven in heartfelt gratitude and praise.",
+      "busqueda": "shepherds praising",
+      "personajes": [
+        "hombre"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "In a warm temple setting, an elderly priest reverently holds the infant Jesus, while Mary and Joseph stand close by with devotion and reverence.",
+      "busqueda": "circumcision child Jesus",
+      "personajes": [
+        "maria",
+        "jesus",
+        "hombre"
+      ]
+    }
+  ],
+  "titulo": "Lectura del santo evangelio según san Lucas.",
+  "texto_evangelio": "En aquel tiempo, fueron, pues, a toda prisa y hallaron a María y a José, y al niño recostado en el pesebre. Y al verlo, se certificaron de todo lo que se les había dicho acerca de este niño. Y todos los que lo oyeron se maravillaron de lo que los pastores les contaban. María, por su parte, conservaba todas estas cosas, meditándolas en su corazón. Y los pastores se volvieron glorificando y alabando a Dios por todas las cosas que habían oído y visto, según se les había anunciado. Cuando se cumplieron los ocho días para circuncidar al niño, le pusieron por nombre Jesús, el que le había puesto el ángel antes de ser concebido.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.6,
+      "texto": "Lectura del santo evangelio según san Lucas."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.58,
+      "texto": "En aquel tiempo, fueron, pues, a toda prisa y hallaron a María y a José, y al niño recostado en el pesebre. Y al verlo, se certificaron de todo lo que se les había dicho acerca de este niño."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 23.54,
+      "texto": "Y todos los que lo oyeron se maravillaron de lo que los pastores les contaban. María, por su parte, conservaba todas estas cosas, meditándolas en su corazón."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 34.19,
+      "texto": "Y los pastores se volvieron glorificando y alabando a Dios por todas las cosas que habían oído y visto, según se les había anunciado."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 42.6,
+      "texto": "Cuando se cumplieron los ocho días para circuncidar al niño, le pusieron por nombre Jesús, el que le había puesto el ángel antes de ser concebido."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 52.01,
+      "texto": "Palabra del Señor."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 54.51,
+      "texto": "Aprende de María a guardar silencio y meditar en tu corazón lo que Dios hace en tu vida. ¿Le dejas espacio al Señor hoy para hablarte?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2026-12-30T09:27:33+01:00",
+  "estilo_imagenes": "oleo",
+  "reparto_visual": [
+    {
+      "nombre": "Joseph",
+      "aspecto": "Mature man in his forties with gentle features, short curly brown hair and beard, wearing a simple earthy brown tunic and ochre mantle."
+    },
+    {
+      "nombre": "Shepherd",
+      "aspecto": "Weathered middle-aged man with kind crinkled eyes, dark curly hair and beard, dressed in a simple wool tunic and rough sheepskin vest."
+    },
+    {
+      "nombre": "Priest",
+      "aspecto": "Venerable elderly man with a long flowing white beard and hair, wearing dignified traditional off-white and blue linen vestments."
+    }
+  ],
+  "run": "52708171859",
+  "modelos_voz": [
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "sincronia": {
+    "frases_oidas": 7,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "xoFpVclOVE8",
+    "url": "https://youtu.be/xoFpVclOVE8",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2027-01-01T06:30:00Z",
+    "lista": {
+      "id": "PLf0BS8AtTKag",
+      "titulo": "Evangelio según san Lucas",
+      "url": "https://www.youtube.com/playlist?list=PLf0BS8AtTKag"
+    },
+    "lista_liturgica": {
+      "id": "PLUmVKwUmNnNY",
+      "titulo": "Evangelio del día · Navidad",
+      "url": "https://www.youtube.com/playlist?list=PLUmVKwUmNnNY"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  },
+  "comentario_canal": {
+    "id": "UgwL44QdkafmwFZDa0x4AaABAg",
+    "texto": "🕊️ ¿Le dejas espacio al Señor hoy para hablarte?\n\nTe leemos en los comentarios 👇 Y si te ha ayudado, compártelo con quien lo necesite hoy.\n\n📿 Hoy se rezan los misterios dolorosos: tienes el Santo Rosario completo en la lista «Santo Rosario» del canal.",
+    "fecha": "2027-01-01T07:32:46+01:00"
+  },
+  "instagram": {
+    "id": "18241427476328870",
+    "enlace": "https://www.instagram.com/reel/DhpKbhivWK5/"
+  },
+  "facebook": {
+    "id": "1611076191045777",
+    "enlace": "https://www.facebook.com/reel/1611076191045777"
+  },
+  "instagram_historia": "18125809547074660",
+  "telegram_youtube": true
+}

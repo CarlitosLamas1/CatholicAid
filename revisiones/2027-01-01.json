@@ -1,0 +1,19 @@
+{
+  "fecha": "2027-01-01",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-30T09:27:33+01:00",
+  "revisado": "2026-12-30T09:45:00+01:00",
+  "motivos": [],
+  "avisos": [],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio (Lucas 2, 16-21)",
+    "voces": "✅ todo narrador; no hay palabras de Jesús ni de otros personajes",
+    "frase_clave": "✅ literal, 12 palabras, se entiende sola (no hay palabras de Jesús en la lectura)",
+    "reflexion": "✅ ~25 palabras, cálida y fiel a la lectura",
+    "tecnica": "✅ 66,4 s; -13,9 LUFS",
+    "audio": "✅ más lento: «Palabra del Señor.» 7,2 car/s (fragmento corto, normal); más rápido: 15,8 car/s",
+    "imagenes": "✅ devocionales y coherentes; María, José y el pastor consistentes; los fotogramas se leen bien",
+    "metadatos": "✅ fecha, cita y título de Lucas coherentes"
+  }
+}

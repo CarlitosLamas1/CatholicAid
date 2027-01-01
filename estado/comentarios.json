@@ -1,33 +1,5 @@
 {
   "vistos": {
-    "UgzN7lsiODRfxYAkjDd4AaABAg": {
-      "tipo": "ignorar",
-      "publicado": "2026-12-20T22:41:27+00:00",
-      "desde": "2026-12-21T00:03:31.513994+01:00",
-      "listo": "2026-12-20T23:59:27+00:00",
-      "motivo": "Solo «Amén» con emoji",
-      "respuesta": "",
-      "por": "claude"
-    },
-    "UgwzFyCu2GHHmWwX__N4AaABAg": {
-      "tipo": "ignorar",
-      "publicado": "2026-12-21T03:47:14+00:00",
-      "desde": "2026-12-21T05:33:14.860298+01:00",
-      "listo": "2026-12-21T07:33:14+00:00",
-      "motivo": "Solo «Amén» con emojis",
-      "respuesta": "",
-      "por": "claude"
-    },
-    "Ugyj2cSJml9kuD5iZ4J4AaABAg": {
-      "tipo": "delicado",
-      "publicado": "2026-12-21T10:08:05+00:00",
-      "desde": "2026-12-21T11:33:40.389988+01:00",
-      "listo": "2026-12-21T11:47:05+00:00",
-      "motivo": "Petición de oración por el viaje de su hija",
-      "respuesta": "",
-      "por": "claude",
-      "avisado": true
-    },
     "UgzhMNwvmo8hGBtRNm94AaABAg": {
       "tipo": "ignorar",
       "publicado": "2026-12-24T08:49:17+00:00",
@@ -61,6 +33,15 @@
       "desde": "2026-12-29T15:33:02.636703+01:00",
       "listo": "2026-12-29T17:40:44+00:00",
       "motivo": "«Amén» con emojis, sin nada que contestar",
+      "respuesta": "",
+      "por": "claude"
+    },
+    "UgzuKFn-u24MDS6cUQZ4AaABAg": {
+      "tipo": "ignorar",
+      "publicado": "2026-12-31T20:05:57+00:00",
+      "desde": "2026-12-31T21:32:50.711174+01:00",
+      "listo": "2026-12-31T21:12:57+00:00",
+      "motivo": "solo «Amén», sin más",
       "respuesta": "",
       "por": "claude"
     }
@@ -111,7 +92,7 @@
     "Gloria a Él. Qué lección la de san José: confiar aun sin entenderlo todo. Gracias por acompañarnos cada día.",
     "Qué hermosa confianza. Que Jesús te sostenga siempre, como cuidó de la Sagrada Familia. Gracias por acompañarnos cada día 🙏"
   ],
-  "dia": "2026-12-30",
+  "dia": "2027-01-01",
   "hoy": 0,
   "ultima": "2026-12-28T17:42:51.406884+01:00",
   "proxima": "2026-12-28T20:49:51.406906+01:00"

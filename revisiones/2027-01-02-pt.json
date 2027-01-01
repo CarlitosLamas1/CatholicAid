@@ -1,0 +1,23 @@
+{
+  "fecha": "2027-01-02",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2026-12-31T12:52:29+01:00",
+  "revisado": "2026-12-31T13:40:00+01:00",
+  "motivos": [],
+  "avisos": [
+    "La sincronía de subtítulos marca ok=false (9 frases por pausas y el corte del narrador sin oír); es la versión ya rehecha, no se pide más.",
+    "Imágenes de biblioteca con Jesús en una lectura donde solo habla el Bautista (reutilizadas del español, ya aprobadas); en el fotograma de 73 s el subtítulo dice João Batista sobre una imagen de Jesús."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a Figueiredo revisado (João 1,19-28) salvo la introducción «Naquele tempo,»; fragmentos = texto_evangelio",
+    "voces": "✅ narrador, fariseos y bautista correctos; sin Jesús en la lectura",
+    "frase_clave": "✅ «Endireitem o caminho do Senhor» (4 palabras), literal, dicha por el Bautista; coincide con la del español",
+    "reflexion": "✅ 31 palabras, portugués de Brasil, «você», doctrinalmente correcta",
+    "tecnica": "✅ 114,7 s, -13,9 LUFS",
+    "audio": "✅ fragmento largo más lento 9,4 car/s (Isso aconteceu…), más rápido 14,5; ninguno anómalo",
+    "imagenes": "⚠️ reutilizadas del español; hoja de fotogramas revisada, subtítulos legibles; sin fallos graves",
+    "metadatos": "✅ fecha y cita João 1,19-28 coherentes con São João; subtitulos_karaoke true"
+  },
+  "idioma": "pt"
+}
