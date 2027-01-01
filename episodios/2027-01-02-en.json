@@ -14,12 +14,12 @@
     "dias/2027-01-02_e1.jpg",
     "evangelistas/juan.jpg",
     "dias/2027-01-02_e1.jpg",
-    "biblioteca/D08",
+    "biblioteca/D05",
     "dias/2027-01-02_e2.jpg",
-    "biblioteca/D06",
+    "biblioteca/D10",
     "dias/2027-01-02_e3.jpg",
     "biblioteca/D04",
-    "biblioteca/D10",
+    "biblioteca/D07",
     "evangelistas/juan.jpg",
     "biblioteca/R03",
     "evangelistas/juan.jpg"
@@ -203,16 +203,13 @@
       "reflexion": true
     }
   ],
-  "generado": "2027-01-01T09:19:10+01:00",
-  "run": "53110471363",
+  "generado": "2027-01-01T09:48:38+01:00",
+  "run": "53113657783",
   "libro": "Juan",
   "cita_es": "Juan 1, 19-28",
   "frase_es": "Enderezad el camino del Señor",
   "reflexion_es": "Juan el Bautista sabía bien quién era y cuál era su misión: señalar a Cristo. Abre hoy tu corazón con humildad para dejarle pasar y transformar tu vida. ¿Le reconoces a tu lado?",
   "copiado_de": "2026-12-31T10:51:59+01:00",
-  "modelos_voz": [
-    "gemini-3.1-flash-tts-preview"
-  ],
   "sincronia": {
     "frases_oidas": 22,
     "frases_por_pausas": [
@@ -224,6 +221,6 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
