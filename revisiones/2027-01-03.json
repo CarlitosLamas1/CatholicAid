@@ -1,0 +1,23 @@
+{
+  "fecha": "2027-01-03",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2027-01-01T23:00:30+01:00",
+  "revisado": "2027-01-01T23:32:32+01:00",
+  "motivos": [],
+  "avisos": [
+    "La sincronía de subtítulos no es del todo fiable (no se pudo escuchar el corte del narrador); el sistema puede rehacer el vídeo una vez.",
+    "Las imágenes pintadas e2 y e3 parecen llevar una firma o garabato muy pequeño abajo a la derecha; es casi imperceptible, no se pide repintar.",
+    "El Verbo (prólogo) se representa con Jesús en la imagen e1: adecuado al texto."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio (script); cita Juan 1, 1-18 coincide con citas.json",
+    "voces": "✅ narrador y bautista correctos; sin palabras de Jesús; claves existen",
+    "frase_clave": "✅ «Y el Verbo se hizo carne y habitó en medio de nosotros» (11 palabras), literal, se entiende sola",
+    "reflexion": "✅ 28 palabras, cálida y doctrinalmente correcta",
+    "tecnica": "✅ 170,0 s (<180), -14,0 LUFS",
+    "audio": "✅ más lento en fragmento largo 10,0 car/s (frag. 1, 36 s); más rápido 13,2 car/s; ninguno anómalo; ⚠️ sincronia.ok = false",
+    "imagenes": "⚠️ coherentes, devocionales y legibles en la hoja de fotogramas; firma diminuta en e2/e3",
+    "metadatos": "✅ fecha, cita y título (san Juan) coherentes"
+  }
+}
