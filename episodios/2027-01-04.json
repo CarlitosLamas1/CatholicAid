@@ -4,26 +4,26 @@
   "cita": "Juan 1, 35-42",
   "fuente": "https://www.vaticannews.va/es/evangelio-de-hoy/2027/01/04.html",
   "texto_fuente": "Torres Amat (1836), versión revisada por CatholicAid",
-  "guion": "gemini-3.6-flash",
+  "guion": "gemini-3.7-flash",
   "voces": "gemini",
-  "peticiones_voz": 15,
+  "peticiones_voz": 17,
   "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
-  "duracion_s": 96.6,
+  "duracion_s": 95.8,
   "imagenes": [
     "dias/2027-01-04_e1.jpg",
     "evangelistas/juan.jpg",
     "dias/2027-01-04_e1.jpg",
-    "biblioteca/D01",
-    "biblioteca/D07",
+    "biblioteca/D05",
     "dias/2027-01-04_e2.jpg",
-    "biblioteca/G07",
+    "biblioteca/D01",
     "dias/2027-01-04_e3.jpg",
+    "biblioteca/D02",
     "evangelistas/juan.jpg",
     "biblioteca/R05",
     "evangelistas/juan.jpg"
   ],
   "frase_clave": "Venid y lo veréis.",
-  "reflexion": "Jesús te invita hoy a compartir su vida y a descubrir dónde habita su amor. ¿Te atreves a seguir sus pasos y dejarte transformar por su mirada?",
+  "reflexion": "Jesús te invita hoy a acercarte y compartir tu vida con Él. Abre el corazón a su llamada, ¿te animas a seguirle de verdad?",
   "lufs": -14.0,
   "gancho_segundos": 3.0,
   "subtitulos_karaoke": true,
@@ -32,7 +32,7 @@
   "escenas": [
     {
       "numero": 1,
-      "descripcion": "John the Baptist stands by the Jordan river outdoors under sunlight, extending his arm towards Jesus who walks nearby, while two disciples listen intently.",
+      "descripcion": "By the tranquil riverbank, John the Baptist points with reverence towards Jesus walking by in the distance, while two young disciples listen with eager devotion.",
       "busqueda": "Lamb of God",
       "personajes": [
         "bautista",
@@ -42,8 +42,8 @@
     },
     {
       "numero": 2,
-      "descripcion": "Inside a simple, warm home, Jesus sits together with Andrew and another disciple in peaceful fellowship, sharing food and gentle conversation late in the day.",
-      "busqueda": "disciples with Jesus",
+      "descripcion": "Jesus turns with a warm, welcoming smile and an open hand toward Andrew and the other disciple under the golden afternoon light.",
+      "busqueda": "disciples follow Jesus",
       "personajes": [
         "jesus",
         "apostol"
@@ -51,8 +51,8 @@
     },
     {
       "numero": 3,
-      "descripcion": "Andrew joyously presents his brother Simon to Jesus, who gazes into Simon's eyes with deep love and places a welcoming hand upon his shoulder.",
-      "busqueda": "Jesus and Peter",
+      "descripcion": "In a humble interior, Jesus looks with profound affection and authority into Simon Peter's eyes, placing a hand on his shoulder as Andrew looks on happily.",
+      "busqueda": "Jesus calls Peter",
       "personajes": [
         "jesus",
         "pedro",
@@ -72,104 +72,118 @@
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 7.64,
+      "inicio": 8.02,
       "texto": "En aquel tiempo, al día siguiente estaba otra vez Juan allí con dos de sus discípulos. Y viendo a Jesús que pasaba, dijo:"
     },
     {
       "personaje": "bautista",
       "escena": 1,
-      "inicio": 17.68,
+      "inicio": 18.27,
       "texto": "“Ved el Cordero de Dios”."
     },
     {
       "personaje": "narrador",
       "escena": 1,
-      "inicio": 20.76,
-      "texto": "Los dos discípulos, al oírle hablar así, se fueron en pos de Jesús. Jesús se volvió y, viendo que le seguían, les dijo:"
+      "inicio": 21.1,
+      "texto": "Los dos discípulos, al oírle hablar así, se fueron en pos de Jesús."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 26.82,
+      "texto": "Jesús se volvió y, viendo que le seguían, les dijo:"
     },
     {
       "personaje": "jesus",
-      "escena": 1,
-      "inicio": 29.67,
+      "escena": 2,
+      "inicio": 31.43,
       "texto": "“¿Qué buscáis?”."
     },
     {
       "personaje": "narrador",
-      "escena": 1,
-      "inicio": 31.27,
+      "escena": 2,
+      "inicio": 33.0,
       "texto": "Ellos respondieron:"
     },
     {
       "personaje": "apostol",
-      "escena": 1,
-      "inicio": 32.86,
+      "escena": 2,
+      "inicio": 34.43,
       "texto": "“Rabí —que quiere decir maestro—, ¿dónde vives?”."
     },
     {
       "personaje": "narrador",
-      "escena": 1,
-      "inicio": 36.41,
+      "escena": 2,
+      "inicio": 38.06,
       "texto": "Les dijo:"
     },
     {
       "personaje": "jesus",
-      "escena": 1,
-      "inicio": 37.37,
+      "escena": 2,
+      "inicio": 38.96,
       "texto": "“Venid y lo veréis”."
     },
     {
       "personaje": "narrador",
       "escena": 2,
-      "inicio": 39.65,
-      "texto": "Fueron, pues, y vieron dónde vivía, y se quedaron con él aquel día; era como la hora décima. Uno de los dos que, habiendo oído lo que dijo Juan, siguieron a Jesús, era Andrés, hermano de Simón Pedro. El primero a quien este encontró fue a su hermano Simón, y le dijo:"
+      "inicio": 40.67,
+      "texto": "Fueron, pues, y vieron dónde vivía, y se quedaron con él aquel día; era como la hora décima. Uno de los dos que, habiendo oído lo que dijo Juan, siguieron a Jesús, era Andrés, hermano de Simón Pedro."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 58.1,
+      "texto": "El primero a quien este encontró fue a su hermano Simón, y le dijo:"
     },
     {
       "personaje": "apostol",
-      "escena": 2,
-      "inicio": 59.98,
+      "escena": 3,
+      "inicio": 63.04,
       "texto": "“Hemos encontrado al Mesías —que quiere decir el Cristo—”;"
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 63.81,
+      "inicio": 66.65,
       "texto": "y lo llevó a Jesús. Y Jesús, fijando los ojos en él, dijo:"
     },
     {
       "personaje": "jesus",
       "escena": 3,
-      "inicio": 69.17,
+      "inicio": 72.24,
       "texto": "“Tú eres Simón, hijo de Jonás; tú serás llamado Cefas, que quiere decir Pedro, piedra”."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 76.85,
+      "inicio": 80.01,
       "texto": "Palabra del Señor."
     },
     {
       "personaje": "narrador",
       "escena": 3,
-      "inicio": 79.36,
-      "texto": "Jesús te invita hoy a compartir su vida y a descubrir dónde habita su amor. ¿Te atreves a seguir sus pasos y dejarte transformar por su mirada?",
+      "inicio": 82.54,
+      "texto": "Jesús te invita hoy a acercarte y compartir tu vida con Él. Abre el corazón a su llamada, ¿te animas a seguirle de verdad?",
       "reflexion": true
     }
   ],
-  "generado": "2027-01-02T09:41:19+01:00",
+  "generado": "2027-01-02T10:54:33+01:00",
   "estilo_imagenes": "oleo",
   "reparto_visual": [],
-  "run": "53269685542",
+  "run": "53278935666",
   "cupo_agotado": [
-    "gemini-2.5-flash-preview-tts"
+    "gemini-2.5-flash-preview-tts",
+    "gemini-3.7-flash"
   ],
   "reserva_pago": [
-    "gemini-2.5-flash-preview-tts"
+    "gemini-2.5-flash-preview-tts",
+    "gemini-3.7-flash"
   ],
   "modelos_voz": [
     "gemini-2.5-flash-preview-tts"
   ],
   "sincronia": {
-    "frases_oidas": 15,
+    "frases_oidas": 17,
     "frases_por_pausas": [],
     "cortes_sin_oir": [
       "narrador"
@@ -177,6 +191,6 @@
     "regrabados_por_bordes": [],
     "ok": false
   },
-  "revision": "rechazada",
+  "revision": "pendiente",
   "rehechos": 1
 }
