@@ -1,4 +1,23 @@
 {
-  "fecha": "2027-01-01",
-  "problemas": []
+  "fecha": "2027-01-02",
+  "problemas": [
+    {
+      "fecha": "2027-01-07",
+      "idioma": "es",
+      "cita": "Mateo 4, 12-17. 23-25",
+      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
+    },
+    {
+      "fecha": "2027-01-08",
+      "idioma": "es",
+      "cita": "Marcos 6, 34-44",
+      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
+    },
+    {
+      "fecha": "2027-01-09",
+      "idioma": "es",
+      "cita": "Marcos 6, 45-52",
+      "motivo": "falta la versión revisada de algún versículo (se usaría el Torres Amat de 1836 tal cual)"
+    }
+  ]
 }

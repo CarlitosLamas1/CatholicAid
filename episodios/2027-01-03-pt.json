@@ -1,0 +1,175 @@
+{
+  "fecha": "2027-01-03",
+  "modo": "diario",
+  "cita": "João 1,1-18",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2027/01/03.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.6-flash",
+  "voces": "gemini",
+  "peticiones_voz": 9,
+  "musica": "Chopin_-_Nocturne-op-55-no-1.ogg",
+  "duracion_s": 162.7,
+  "imagenes": [
+    "dias/2027-01-03_e1.jpg",
+    "evangelistas/juan.jpg",
+    "dias/2027-01-03_e1.jpg",
+    "biblioteca/D10",
+    "dias/2027-01-03_e2.jpg",
+    "biblioteca/D08",
+    "dias/2027-01-03_e3.jpg",
+    "biblioteca/D03",
+    "biblioteca/D05",
+    "dias/2027-01-03_e4.jpg",
+    "biblioteca/D07",
+    "biblioteca/D06",
+    "evangelistas/juan.jpg",
+    "biblioteca/R04",
+    "evangelistas/juan.jpg"
+  ],
+  "frase_clave": "E o Verbo se fez carne e habitou entre nós",
+  "reflexion": "Deus não ficou longe, mas quis partilhar a sua vida tornando-se um de nós. Você abre hoje o seu coração para acolher a sua presença e a sua paz?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2027-01-03-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "A radiant and celestial beam of divine light shines through the deep darkness over the peaceful dawn of creation.",
+      "busqueda": "creation divine light",
+      "personajes": []
+    },
+    {
+      "numero": 2,
+      "descripcion": "John the Baptist stands in the Judean desert with raised hands, witnessing faithfully to the heavenly light with a look of deep devotion.",
+      "busqueda": "John Baptist desert",
+      "personajes": [
+        "bautista"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "The Virgin Mary lovingly cradles the infant Jesus in the quiet warmth of Bethlehem, surrounded by a soft, sacred glow.",
+      "busqueda": "Mary infant Jesus",
+      "personajes": [
+        "maria",
+        "jesus"
+      ]
+    },
+    {
+      "numero": 4,
+      "descripcion": "John the Baptist joyfully points with reverence toward Jesus walking along the riverbank under luminous morning skies.",
+      "busqueda": "John points Jesus",
+      "personajes": [
+        "bautista",
+        "jesus"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São João.",
+  "texto_evangelio": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por meio dele, e sem ele nada foi feito de tudo o que existe. Nele estava a vida, e a vida era a luz dos homens. A luz brilha nas trevas, e as trevas não a compreenderam. Houve um homem enviado por Deus, que se chamava João. Ele veio como testemunha, para dar testemunho da luz, a fim de que todos acreditassem por meio dele. Ele não era a luz, mas veio para dar testemunho da luz. Era a luz verdadeira, que ilumina todo homem que vem a este mundo. Ele estava no mundo, e o mundo foi feito por meio dele, mas o mundo não o conheceu. Veio para o que era seu, e os seus não o receberam. Mas a todos os que o receberam deu o poder de se tornarem filhos de Deus: aos que creem no seu nome, os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus. E o Verbo se fez carne e habitou entre nós; e nós vimos a sua glória, glória como do Filho unigênito do Pai, cheio de graça e de verdade. João dá testemunho dele e clama: “Este é aquele de quem eu disse: ‘Aquele que vem depois de mim passou à minha frente, porque existia antes de mim’”. E da sua plenitude todos nós recebemos graça sobre graça. Porque a Lei foi dada por meio de Moisés; a graça e a verdade vieram por meio de Jesus Cristo. Ninguém jamais viu a Deus; o Filho unigênito, que está no seio do Pai, foi quem o deu a conhecer.",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São João."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.79,
+      "texto": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por meio dele, e sem ele nada foi feito de tudo o que existe. Nele estava a vida, e a vida era a luz dos homens. A luz brilha nas trevas, e as trevas não a compreenderam."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 38.74,
+      "texto": "Houve um homem enviado por Deus, que se chamava João. Ele veio como testemunha, para dar testemunho da luz, a fim de que todos acreditassem por meio dele. Ele não era a luz, mas veio para dar testemunho da luz. Era a luz verdadeira, que ilumina todo homem que vem a este mundo."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 63.21,
+      "texto": "Ele estava no mundo, e o mundo foi feito por meio dele, mas o mundo não o conheceu. Veio para o que era seu, e os seus não o receberam. Mas a todos os que o receberam deu o poder de se tornarem filhos de Deus: aos que creem no seu nome, os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus. E o Verbo se fez carne e habitou entre nós; e nós vimos a sua glória, glória como do Filho unigênito do Pai, cheio de graça e de verdade."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 104.5,
+      "texto": "João dá testemunho dele e clama:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 4,
+      "inicio": 107.99,
+      "texto": "“Este é aquele de quem eu disse: ‘Aquele que vem depois de mim passou à minha frente, porque existia antes de mim’”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 116.58,
+      "texto": "E da sua plenitude todos nós recebemos graça sobre graça. Porque a Lei foi dada por meio de Moisés; a graça e a verdade vieram por meio de Jesus Cristo. Ninguém jamais viu a Deus; o Filho unigênito, que está no seio do Pai, foi quem o deu a conhecer."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 141.6,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 4,
+      "inicio": 144.98,
+      "texto": "Deus não ficou longe, mas quis partilhar a sua vida tornando-se um de nós. Você abre hoje o seu coração para acolher a sua presença e a sua paz?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2027-01-02T09:22:36+01:00",
+  "run": "53269691283",
+  "idioma": "pt",
+  "libro": "Juan",
+  "cita_es": "Juan 1, 1-18",
+  "frase_es": "Y el Verbo se hizo carne y habitó en medio de nosotros",
+  "reflexion_es": "Dios no se ha quedado lejos, sino que ha querido compartir tu vida haciéndose uno de nosotros. ¿Le abres hoy tu corazón para acoger su presencia y su paz?",
+  "copiado_de": "2027-01-01T23:57:04+01:00",
+  "cupo_agotado": [
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 9,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "ok",
+  "youtube": {
+    "id": "u1szFanB9wE",
+    "url": "https://youtu.be/u1szFanB9wE",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2027-01-03T06:30:00Z",
+    "lista": {
+      "id": "PLCtk33wSVjlM",
+      "titulo": "Evangelho segundo São João",
+      "url": "https://www.youtube.com/playlist?list=PLCtk33wSVjlM"
+    },
+    "lista_liturgica": {
+      "id": "PLA08L8CMCzF4",
+      "titulo": "Evangelho do dia · Natal",
+      "url": "https://www.youtube.com/playlist?list=PLA08L8CMCzF4"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok",
+    "miniatura_shorts": "ok"
+  }
+}

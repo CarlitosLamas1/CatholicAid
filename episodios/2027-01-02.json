@@ -246,5 +246,20 @@
     "miniatura": "ok",
     "subtitulos": "ok",
     "miniatura_shorts": "ok"
-  }
+  },
+  "comentario_canal": {
+    "id": "Ugy7ICXH8C9eO47S1Mx4AaABAg",
+    "texto": "🕊️ ¿Le reconoces a tu lado?\n\nTe leemos en los comentarios 👇 Y si te ha ayudado, compártelo con quien lo necesite hoy.\n\n📿 Hoy se rezan los misterios gozosos: tienes el Santo Rosario completo en la lista «Santo Rosario» del canal.",
+    "fecha": "2027-01-02T07:33:16+01:00"
+  },
+  "instagram": {
+    "id": "18156191713565211",
+    "enlace": "https://www.instagram.com/reel/DhrvLAqBC5I/"
+  },
+  "facebook": {
+    "id": "2218830365505638",
+    "enlace": "https://www.facebook.com/reel/2218830365505638"
+  },
+  "instagram_historia": "18126708559948018",
+  "telegram_youtube": true
 }

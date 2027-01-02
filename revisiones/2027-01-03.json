@@ -1,0 +1,22 @@
+{
+  "fecha": "2027-01-03",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2027-01-01T23:57:04+01:00",
+  "revisado": "2027-01-02T00:32:39+01:00",
+  "motivos": [],
+  "avisos": [
+    "La frase clave es del narrador (el prólogo no tiene palabras de Jesús), literal y se entiende sola.",
+    "Varias imágenes de biblioteca muestran a Jesús durante el prólogo; es simbólico y están aprobadas."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a texto_evangelio (script); cita Juan 1, 1-18 coincide con citas.json",
+    "voces": "✅ narrador y Bautista (Jn 1,15) correctos",
+    "frase_clave": "✅ «Y el Verbo se hizo carne y habitó en medio de nosotros» (11 palabras), literal",
+    "reflexion": "✅ cálida y doctrinalmente correcta",
+    "tecnica": "✅ 166,6 s, -14,0 LUFS",
+    "audio": "✅ más lento 7,3 car/s («Palabra del Señor», 2,5 s, corto y normal); largos 10,4–12,9 car/s; ningún anómalo; sincronia.ok",
+    "imagenes": "✅ e2 (Bautista) coherente; hoja de fotogramas legible",
+    "metadatos": "✅ fecha, cita y título (san Juan) coherentes"
+  }
+}

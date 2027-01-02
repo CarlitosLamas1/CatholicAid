@@ -1,0 +1,22 @@
+{
+  "fecha": "2027-01-03",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2027-01-02T09:22:36+01:00",
+  "revisado": "2027-01-02T09:32:53+01:00",
+  "motivos": [],
+  "avisos": [
+    "Las imágenes de 'Jesús' aparecen en escenas del Prólogo (el Verbo); es aceptable por el texto, pero algunas escenas son de biblioteca y no siempre encajan con la lectura."
+  ],
+  "puntos": {
+    "fidelidad": "✅ texto idéntico a la Biblia revisada",
+    "voces": "✅ narrador y Bautista (Jn 1,15) correctos; Jesús no habla",
+    "frase_clave": "✅ literal, del texto, se entiende sola",
+    "reflexion": "✅ cálida y fiel a la doctrina",
+    "tecnica": "✅ 161-163 s, -14 LUFS",
+    "audio": "✅ más rápido 13.5 c/s (Bautista), más lento 5.9 c/s (cierre corto); sin anomalías",
+    "imagenes": "✅ devocionales y apropiadas; subtítulos legibles en los fotogramas",
+    "metadatos": "✅ cita Juan 1 y título del evangelista coherentes"
+  },
+  "idioma": "pt"
+}
