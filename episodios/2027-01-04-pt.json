@@ -1,0 +1,202 @@
+{
+  "fecha": "2027-01-04",
+  "modo": "diario",
+  "cita": "João 1,35-42",
+  "fuente": "https://www.vaticannews.va/pt/evangelho-do-dia/2027/01/04.html",
+  "texto_fuente": "Bíblia do Pe. Antônio Pereira de Figueiredo (domínio público), revisada e atualizada por CatolicAid",
+  "guion": "gemini-3.8-flash",
+  "voces": "gemini",
+  "peticiones_voz": 18,
+  "musica": "Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+  "duracion_s": 107.1,
+  "imagenes": [
+    "dias/2027-01-04_e1.jpg",
+    "evangelistas/juan.jpg",
+    "dias/2027-01-04_e1.jpg",
+    "biblioteca/D01",
+    "dias/2027-01-04_e2.jpg",
+    "biblioteca/D05",
+    "biblioteca/D08",
+    "dias/2027-01-04_e3.jpg",
+    "biblioteca/D07",
+    "evangelistas/juan.jpg",
+    "biblioteca/R05",
+    "evangelistas/juan.jpg"
+  ],
+  "frase_clave": "Tu és Simão, filho de João; tu te chamarás Cefas",
+  "reflexion": "Jesus convida você hoje a se aproximar e partilhar sua vida com Ele. Abra o coração ao chamado dele: você se anima a segui-lo de verdade?",
+  "lufs": -14.0,
+  "gancho_segundos": 4.5,
+  "subtitulos_karaoke": true,
+  "miniatura": "miniatura.jpg",
+  "fotogramas": "fotogramas/2027-01-04-pt.jpg",
+  "escenas": [
+    {
+      "numero": 1,
+      "descripcion": "By the tranquil riverbank, John the Baptist points with reverence towards Jesus walking by in the distance, while two young disciples listen with eager devotion.",
+      "busqueda": "Lamb of God",
+      "personajes": [
+        "bautista",
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 2,
+      "descripcion": "Jesus turns with a warm, welcoming smile and an open hand toward Andrew and the other disciple under the golden afternoon light.",
+      "busqueda": "calling disciples",
+      "personajes": [
+        "jesus",
+        "apostol"
+      ]
+    },
+    {
+      "numero": 3,
+      "descripcion": "In a humble interior, Jesus looks with profound affection and authority into Simon Peter's eyes, placing a hand on his shoulder as Andrew looks on happily.",
+      "busqueda": "calling Peter",
+      "personajes": [
+        "jesus",
+        "pedro",
+        "apostol"
+      ]
+    }
+  ],
+  "titulo": "Proclamação do Evangelho de Jesus Cristo segundo São João.",
+  "texto_evangelio": "No dia seguinte, João estava lá outra vez com dois dos seus discípulos. E, vendo Jesus que passava, disse: “Eis o Cordeiro de Deus”. Os dois discípulos ouviram-no dizer isso e seguiram Jesus. Jesus voltou-se e, vendo que o seguiam, disse-lhes: “O que vocês procuram?”. Eles lhe disseram: “Rabi (que quer dizer Mestre), onde moras?”. Jesus lhes respondeu: “Venham e vejam”. Eles foram, viram onde ele morava e ficaram com ele aquele dia. Era mais ou menos a hora décima. André, irmão de Simão Pedro, era um dos dois que tinham ouvido o que João dissera e tinham seguido Jesus. Ele encontrou primeiro o seu irmão Simão e lhe disse: “Encontramos o Messias” (que quer dizer Cristo). E levou-o a Jesus. Jesus olhou para ele e disse: “Tu és Simão, filho de João; tu te chamarás Cefas” (que quer dizer Pedro).",
+  "fragmentos": [
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 5.1,
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo São João."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 10.19,
+      "texto": "No dia seguinte, João estava lá outra vez com dois dos seus discípulos. E, vendo Jesus que passava, disse:"
+    },
+    {
+      "personaje": "bautista",
+      "escena": 1,
+      "inicio": 18.97,
+      "texto": "“Eis o Cordeiro de Deus”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 1,
+      "inicio": 21.86,
+      "texto": "Os dois discípulos ouviram-no dizer isso e seguiram Jesus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 27.8,
+      "texto": "Jesus voltou-se e, vendo que o seguiam, disse-lhes:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 33.0,
+      "texto": "“O que vocês procuram?”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 35.2,
+      "texto": "Eles lhe disseram:"
+    },
+    {
+      "personaje": "apostol",
+      "escena": 2,
+      "inicio": 36.78,
+      "texto": "“Rabi (que quer dizer Mestre), onde moras?”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 41.3,
+      "texto": "Jesus lhes respondeu:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 2,
+      "inicio": 43.56,
+      "texto": "“Venham e vejam”."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 2,
+      "inicio": 45.87,
+      "texto": "Eles foram, viram onde ele morava e ficaram com ele aquele dia. Era mais ou menos a hora décima. André, irmão de Simão Pedro, era um dos dois que tinham ouvido o que João dissera e tinham seguido Jesus."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 62.99,
+      "texto": "Ele encontrou primeiro o seu irmão Simão e lhe disse:"
+    },
+    {
+      "personaje": "apostol",
+      "escena": 3,
+      "inicio": 67.48,
+      "texto": "“Encontramos o Messias”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 69.74,
+      "texto": "(que quer dizer Cristo). E levou-o a Jesus. Jesus olhou para ele e disse:"
+    },
+    {
+      "personaje": "jesus",
+      "escena": 3,
+      "inicio": 79.14,
+      "texto": "“Tu és Simão, filho de João; tu te chamarás Cefas”"
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 85.21,
+      "texto": "(que quer dizer Pedro)."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 88.03,
+      "texto": "Palavra da Salvação."
+    },
+    {
+      "personaje": "narrador",
+      "escena": 3,
+      "inicio": 91.11,
+      "texto": "Jesus convida você hoje a se aproximar e partilhar sua vida com Ele. Abra o coração ao chamado dele: você se anima a segui-lo de verdade?",
+      "reflexion": true
+    }
+  ],
+  "generado": "2027-01-02T12:07:10+01:00",
+  "run": "53286226498",
+  "idioma": "pt",
+  "libro": "Juan",
+  "cita_es": "Juan 1, 35-42",
+  "frase_es": "Venid y lo veréis.",
+  "reflexion_es": "Jesús te invita hoy a acercarte y compartir tu vida con Él. Abre el corazón a su llamada, ¿te animas a seguirle de verdad?",
+  "copiado_de": "2027-01-02T10:54:33+01:00",
+  "cupo_agotado": [
+    "gemini-3.8-flash"
+  ],
+  "reserva_pago": [
+    "gemini-3.8-flash"
+  ],
+  "modelos_voz": [
+    "gemini-3.1-flash-tts-preview (pago)"
+  ],
+  "sincronia": {
+    "frases_oidas": 18,
+    "frases_por_pausas": [],
+    "cortes_sin_oir": [],
+    "regrabados_por_bordes": [],
+    "ok": true
+  },
+  "revision": "pendiente"
+}
