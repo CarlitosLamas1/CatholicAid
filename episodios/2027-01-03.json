@@ -141,7 +141,7 @@
     "regrabados_por_bordes": [],
     "ok": true
   },
-  "revision": "pendiente",
+  "revision": "ok",
   "repintar": [
     {
       "escena": 1,
@@ -163,5 +163,13 @@
   ],
   "reserva_pago": [
     "gemini-2.5-flash-preview-tts"
-  ]
+  ],
+  "youtube": {
+    "id": "m0M36dBFvZ0",
+    "url": "https://youtu.be/m0M36dBFvZ0",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "publishAt": "2027-01-03T06:30:00Z"
+  }
 }
