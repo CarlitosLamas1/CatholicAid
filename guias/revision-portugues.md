@@ -33,3 +33,4 @@ no se publica (`texto_figueiredo` lo comprueba).
 - 19/12/2026 (revisor portugués): Lucas 1,67-79; Lucas 2,1-40; Mateo 10,17-22; Mateo 2,13-18 (lecturas del 24 al 29/12 y siguientes). El OCR de Lucas 2,7-40 faltaba (y 2,1-6 venía mezclado con notas): redactado desde la Vulgata/Figueiredo; conviene repasarlo.
 - 26/12/2026 (revisor portugués): Juan 1,1-5.9-18 (lectura del 31/12; Juan 1,10 faltaba en el OCR, mezclado con el 9).
 - 01/01/2027 (revisor portugués): Juan 1,35-51; Mateo 2,1-12; Mateo 4,12-17.23-25; Marcos 6,34-52; Marcos 1,9-11.14-20 y _inicios de Juan 1,35/1,43, Mateo 2,1 y Marcos 1,7 (lecturas del 4 al 11/01).
+- 02/01/2027 (revisor portugués): Marcos 1,21-28 (lectura del 12/01; 1,22-28 faltaban en el OCR, redactados desde la Vulgata/Figueiredo).
