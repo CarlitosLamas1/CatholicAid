@@ -205,6 +205,18 @@
     "privacyStatus": "private",
     "selfDeclaredMadeForKids": false,
     "containsSyntheticMedia": true,
-    "publishAt": "2027-01-04T06:30:00Z"
+    "publishAt": "2027-01-04T06:30:00Z",
+    "lista": {
+      "id": "PLCtk33wSVjlM",
+      "titulo": "Evangelho segundo São João",
+      "url": "https://www.youtube.com/playlist?list=PLCtk33wSVjlM"
+    },
+    "lista_liturgica": {
+      "id": "PLA08L8CMCzF4",
+      "titulo": "Evangelho do dia · Natal",
+      "url": "https://www.youtube.com/playlist?list=PLA08L8CMCzF4"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
   }
 }
