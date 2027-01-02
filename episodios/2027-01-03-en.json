@@ -157,6 +157,18 @@
     "privacyStatus": "private",
     "selfDeclaredMadeForKids": false,
     "containsSyntheticMedia": true,
-    "publishAt": "2027-01-03T06:30:00Z"
+    "publishAt": "2027-01-03T06:30:00Z",
+    "lista": {
+      "id": "PLMn1-r3oj1Sg",
+      "titulo": "Gospel according to St. John",
+      "url": "https://www.youtube.com/playlist?list=PLMn1-r3oj1Sg"
+    },
+    "lista_liturgica": {
+      "id": "PLU6DBdUyyM-g",
+      "titulo": "Daily Gospel · Christmas",
+      "url": "https://www.youtube.com/playlist?list=PLU6DBdUyyM-g"
+    },
+    "miniatura": "ok",
+    "subtitulos": "ok"
   }
 }
