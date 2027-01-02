@@ -2,21 +2,21 @@
   "fecha": "2027-01-04",
   "ok": true,
   "por": "revisor",
-  "generado": "2027-01-02T09:41:19+01:00",
-  "revisado": "2027-01-02T10:32:29+01:00",
+  "generado": "2027-01-02T10:54:33+01:00",
+  "revisado": "2027-01-02T11:32:35+01:00",
   "motivos": [],
   "avisos": [
-    "La sincronía de subtítulos no es fiable del todo (un corte del narrador no se pudo escuchar): el sistema puede rehacer el vídeo una vez por su cuenta.",
+    "La sincronía de subtítulos no es del todo fiable (un corte del narrador no se pudo escuchar); el vídeo ya se rehízo una vez.",
     "Frase clave corta pero se entiende sola («Venid y lo veréis.»)."
   ],
   "puntos": {
-    "fidelidad": "✅ texto idéntico al evangelio (Juan 1,35-42)",
-    "voces": "✅ Bautista, Jesús y apóstol correctos",
-    "frase_clave": "✅ literal de Jesús, 4 palabras",
-    "reflexion": "✅ ~27 palabras, cálida y fiel a la lectura",
-    "tecnica": "✅ 96,6 s, -14,0 LUFS",
-    "audio": "✅ más lento: 7,2 c/s (fragmento corto «Palabra del Señor»); más rápido: 15,1 c/s",
-    "imagenes": "✅ 3 imágenes del día devocionales y coherentes; fotogramas legibles",
-    "metadatos": "✅ fecha, cita y título (san Juan) coherentes"
+    "fidelidad": "✅ Texto idéntico a Juan 1,35-42 revisado (solo añade «En aquel tiempo,»).",
+    "voces": "✅ Bautista, apóstol y Jesús correctos.",
+    "frase_clave": "⚠️ Literal, de Jesús, 4 palabras; se entiende sola.",
+    "reflexion": "✅ Cálida, 24 palabras, sin doctrina dudosa.",
+    "tecnica": "✅ 95,8 s; -14,0 LUFS.",
+    "audio": "✅ Más lento: fragmento 15 (7,1 car/s, 2,5 s); más rápido: fragmento 12 (16,1 car/s).",
+    "imagenes": "✅ Tres escenas devocionales, Jesús coherente; subtítulos legibles en la hoja de fotogramas.",
+    "metadatos": "✅ Juan 1,35-42, título de san Juan."
   }
 }
