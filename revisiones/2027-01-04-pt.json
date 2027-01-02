@@ -1,0 +1,22 @@
+{
+  "fecha": "2027-01-04",
+  "ok": true,
+  "por": "revisor",
+  "generado": "2027-01-02T12:07:10+01:00",
+  "revisado": "2027-01-02T12:32:31+01:00",
+  "idioma": "pt",
+  "motivos": [],
+  "avisos": [
+    "La frase clave en portugués («Tu és Simão…») no es el mismo pasaje que la del español («Venid y lo veréis»); probablemente «Venham e vejam» quedaba demasiado corta. No impide publicar."
+  ],
+  "puntos": {
+    "fidelidad": "✅ Texto idéntico a Figueiredo revisado, João 1,35-42",
+    "voces": "✅ Jesús, Bautista y apóstol correctos",
+    "frase_clave": "⚠️ Literal y de Jesús, pero distinta de la del español",
+    "reflexion": "✅ Portugués de Brasil, 24 palabras",
+    "tecnica": "✅ 107,1 s, -14,0 LUFS",
+    "audio": "✅ más lento 6,5 c/s (Palavra da Salvação, corto); más rápido 12,1 c/s",
+    "imagenes": "✅ coherentes, sin fallos graves; fotogramas legibles",
+    "metadatos": "✅ cita y evangelista coherentes"
+  }
+}
